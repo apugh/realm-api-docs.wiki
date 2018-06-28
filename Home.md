@@ -19,7 +19,7 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 * [Hi-Rez API Terms of Use Agreement](http://www.hirezstudios.com/wp-content/themes/hi-rez-studios/pdf/api-terms-of-use-agreement.pdf)
 
-* [SMITE, Paladins, & Realm API Developer Collaboration - Podio](https://podio.com/hirezstudioscom/smite-api-developer-collaboration "SMITE, Paladins, & Realm API Developer Collaboration")
+* [Realm Royale API Developer Collaboration - Podio](https://podio.com/hirezstudioscom/smite-api-developer-collaboration "SMITE, Paladins, & Realm API Developer Collaboration")
 
 * [API Press package](http://www.hirezstudios.com/press)
 

@@ -8,23 +8,47 @@
 # Connectivity
 
 ### Create Session
-/**createsession**[ResponseFormat]/{developerId}/{signature}/{timestamp}
-
+/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}
+<br/>
 A required step to Authenticate the developerId/signature for further API use.
+
+<table>
+  <tr>
+    <th> Parameter </th>
+    <th> Description </th>
+    <th> Example </th>
+  </tr>
+  <tr>
+    <td> ResponseFormat </td>
+    <td> JSON or XML </td>
+    <td> json </td>
+  </tr>
+  <tr>
+    <td> devID </td>
+    <td> Your devID from your application request </td>
+    <td> 1004 </td>
+  </tr>
+  <tr>
+    <td> signature </td>
+    <td> A combination of devID, your authKey, the request method (without the response type), and the current UTC timestamp formatted to 'YYYYMMDDHHmmss' </td>
+    <td> c332691773af33948c9ddb12e5fb444f </td>
+  </tr>
+  <tr>
+    <td> timestamp </td>
+    <td> The current UTC timestamp formatted to 'YYYYMMDDHHmmss' </td>
+    <td> 20180628012612 </td>
+  </tr>
+</table>
+
 <br/><br/>
 **Request**: http://api.realmroyale.com/realmapi.svc/createsessionjson/1004/c332691773af33948c9ddb12e5fb444f/20180628012612
 
 **Response**: JSON
 ``` json
 {
-    "Active_Sessions": 1,
-    "Concurrent_Sessions": 50,
-    "Request_Limit_Daily": 7500,
-    "Session_Cap": 500,
-    "Session_Time_Limit": 15,
-    "Total_Requests_Today": 9,
-    "Total_Sessions_Today": 7,
-    "ret_msg": null
+    "ret_msg": "Approved",
+    "session_id": "1465AFCA32DBDB800CEF8C72F296C52C",
+    "timestamp": "6/28/2018 1:26:12 AM"
 }
 ```
 ***

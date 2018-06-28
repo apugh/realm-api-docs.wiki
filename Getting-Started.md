@@ -27,13 +27,20 @@ Use your personal credentials to access the api via a Representational State Tra
 
 Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsAPI and RealmRoyaleAPI, across all supported platforms.
 
+## Methods
+BaseURLEndpoint/Method[ResponseFormat]/Params
+
+The url format for calling a method from the api is http://api.realmroyale.com/realmapi.svc / + the pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML).
+
 ## Sessions
 
-To begin using the API, you will first need to establish a valid Session. To do so you will start a session (via the createsession method) and receive a SessionId. Sessions are used for authentication, security, monitoring, and throttling.
+To begin using the API, you will first need to establish a valid Session. To do so you will start a session (via the [CreateSession](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method) and receive a SessionId. Sessions are used for authentication, security, monitoring, and throttling.
 
 Once you obtain a SessionId, you will pass it to other methods for authentication.
 
 Each session only lasts for 15 minutes and must be recreated afterward.
+
+The sessionId is contained in an element called “session_id”. This parameter is needed to call the other methods.
 
 ## Signature
 Actually the authKey isn't passed directly, but instead embedded and hashed in another parameter (signature).

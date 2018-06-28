@@ -23,7 +23,7 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 * [API Press package](http://www.hirezstudios.com/press)
 
-* [Realm Royale Game](https://store.steampowered.com/app/813820/Realm_Royale "Game")
+* [Realm Royale](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Game")
 
 * [Realm Royale Creator Kit](https://hirezstudios.app.box.com/s/s8o9y27h9ptl68dsiazkddgpiru15aoz "Creator Kit")
 

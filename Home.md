@@ -11,12 +11,23 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 # External Links
 
+* [GitHub Repository](https://github.com/apugh/realm-api-proposal)
+
+* [Development Credentials Application Form](https://fs12.formsite.com/HiRez/form48/secure_index.html)
+
 * [Realm Royale](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Game")
 
-* [Podio](https://podio.com/hirezstudioscom/smite-api-developer-collaboration "SMITE, Paladins, & Realm API Developer Collaboration")
+* [SMITE, Paladins, & Realm API Developer Collaboration - Podio](https://podio.com/hirezstudioscom/smite-api-developer-collaboration "SMITE, Paladins, & Realm API Developer Collaboration")
 
-* [API Dev Guide](https://docs.google.com/document/d/1OFS-3ocSx-1Rvg4afAnEHlT3917MAK_6eJTR6rzr-BM/edit)
+* [Official Hi-Rez API Documentation](https://docs.google.com/document/d/1OFS-3ocSx-1Rvg4afAnEHlT3917MAK_6eJTR6rzr-BM/edit)
 
 * [API Press package](http://www.hirezstudios.com/press)
 
-* [API Terms of Use Agreement](http://www.hirezstudios.com/hi-rez/legal)
+* [Hi-Rez API Terms of Use Agreement](http://www.hirezstudios.com/wp-content/themes/hi-rez-studios/pdf/api-terms-of-use-agreement.pdf)
+
+
+
+    
+    Development Credentials Application Form
+    Official Hi-Rez API Documentation
+    Hi-Rez API Terms of Use Agreement

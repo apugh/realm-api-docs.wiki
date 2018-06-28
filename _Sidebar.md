@@ -1,4 +1,5 @@
 [Home](https://github.com/apugh/realm-api-proposal/wiki)
++ [External links](https://github.com/apugh/realm-api-proposal/wiki#external-links)
 
 [Getting started](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started)
 

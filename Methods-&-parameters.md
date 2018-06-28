@@ -12,10 +12,7 @@
 
 A required step to Authenticate the developerId/signature for further API use.
 
-**Request**:
-````
-http://api.realmroyale.com/realmapi.svc/createsessionJson/1004/c332691773af33948c9ddb12e5fb444f/20180628012612
-````
+**Request**: http://api.realmroyale.com/realmapi.svc/createsessionJson/1004/c332691773af33948c9ddb12e5fb444f/20180628012612
 
 **Response**: JSON
 ``` json
@@ -36,10 +33,7 @@ http://api.realmroyale.com/realmapi.svc/createsessionJson/1004/c332691773af33948
 
 A quick way of validating access to the Realm Royale API.
 
-**Request**:
-````
-http://api.realmroyale.com/realmapi.svc/pingjson
-````
+**Request**: http://api.realmroyale.com/realmapi.svc/pingjson
 
 **Response**: TEXT PLAIN
 ````
@@ -51,10 +45,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - ] - Ping successful. Server Date:6/28/2018 2:06:
 
 A means of validating that a session is established.
 
-**Request**:
-````
-http://api.realmroyale.com/realmapi.svc/testsessionjson/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
-````
+**Request**: http://api.realmroyale.com/realmapi.svc/testsessionjson/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
 
 **Response**: TEXT PLAIN
 ````

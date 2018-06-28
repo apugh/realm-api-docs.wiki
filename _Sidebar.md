@@ -26,3 +26,8 @@
 + [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
 
 + [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
+
++ [Get Player Stats](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-stats)
+
++ [Get Player Match History](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history)
+

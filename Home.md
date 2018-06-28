@@ -2,7 +2,15 @@
 
 The purpose of this document is to provide [Realm Royale](https://store.steampowered.com/app/813820/Realm_Royale) API Developers with the necessary information to access and utilize the API methods.
 
+
+# Contributing
+
+Needlsess to say, this Wiki is open to users' contributions.
+
+By contributing contents to this Wiki you shall implicitly accept that others might reuse these contents in other projects without restrictions.
+
 # External Links
+
 * [Realm Royale](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Game")
 
 * [Podio](https://podio.com/hirezstudioscom/smite-api-developer-collaboration "SMITE, Paladins, & Realm API Developer Collaboration")

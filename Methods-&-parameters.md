@@ -80,3 +80,11 @@ This was a successful test with the following parameters added: developer: 1004 
 
 ### Get Player
 /**getPlayer**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}/{player}/hirez
+
+
+### Get Player Stats
+/**getPlayerStats**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}/{player}
+
+
+### Get Player Match History
+/**getPlayerMatchHistory**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}/{player}

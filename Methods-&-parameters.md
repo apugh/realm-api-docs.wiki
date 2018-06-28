@@ -3,7 +3,13 @@
 1. [Create Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session)
 2. [Ping](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ping)
 3. [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
-4. [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
+4. [Get Leaderboard](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-leaderboard)
+5. [Get Match Details](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-details)
+6. [Get Match Ids By Queue](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue)
+7. [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
+8. [Get Player Match History](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history)
+9. [Get Player Stats](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-stats)
+
 
 # Connectivity
 

@@ -27,11 +27,20 @@ Each session only lasts for 15 minutes and must be recreated afterward.
 
 To throttle API Developer access various limits have been setup to prevent over use of the API (either intentional, more likely unintentional “over use”).
 
-* Concurrent Sessions:  50
-* Daily Sessions: 500
-* Session Time:  15 minutes
-* Daily Request:  7500
-
+<table>
+  <tr>
+    <th> Concurrent Sessions </th>
+    <th> Daily Sessions </th>
+    <th> Session Time </th>
+    <th> Daily Request </th>
+  </tr>
+  <tr>
+    <td> 50 </td>
+    <td> 500 </td>
+    <td> 15 minutes </td>
+    <td> 7500 </td>
+  </tr>
+</table>
 
 ## Request Endpoint
 To retrieve all information from the Realm Royale API, you will need to append all requests to the Realm Royale API endpoint, and all requests must begin with the method you're wanting to access concatenated with the response type you're wanting.

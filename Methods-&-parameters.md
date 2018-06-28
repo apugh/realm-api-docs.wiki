@@ -30,12 +30,12 @@ A required step to Authenticate the developerId/signature for further API use.
   </tr>
   <tr>
     <td> signature </td>
-    <td> The [Signature](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp) for CreateSession method </td>
+    <td> A combination of your devID, your devAuth, "createsession", and the current timestamp </td>
     <td> c332691773af33948c9ddb12e5fb444f </td>
   </tr>
   <tr>
     <td> timestamp </td>
-    <td> The current [timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp) </td>
+    <td> The current timestamp </td>
     <td> 20180628012612 </td>
   </tr>
 </table>

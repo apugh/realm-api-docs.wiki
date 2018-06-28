@@ -15,17 +15,16 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 * [Development Credentials Application Form](https://fs12.formsite.com/HiRez/form48/secure_index.html)
 
+* [Official Hi-Rez API Documentation](https://docs.google.com/document/d/1OFS-3ocSx-1Rvg4afAnEHlT3917MAK_6eJTR6rzr-BM/edit)
+
+* [Hi-Rez API Terms of Use Agreement](http://www.hirezstudios.com/wp-content/themes/hi-rez-studios/pdf/api-terms-of-use-agreement.pdf)
+
+* [SMITE, Paladins, & Realm API Developer Collaboration - Podio](https://podio.com/hirezstudioscom/smite-api-developer-collaboration "SMITE, Paladins, & Realm API Developer Collaboration")
+
+* [API Press package](http://www.hirezstudios.com/press)
+
 * [Realm Royale Game](https://store.steampowered.com/app/813820/Realm_Royale "Game")
 
 * [Realm Royale Creator Kit](https://hirezstudios.app.box.com/s/s8o9y27h9ptl68dsiazkddgpiru15aoz "Creator Kit")
 
 * [Realm Royale Discord Server](https://discord.gg/WdfhRBz "Discord Server")
-
-* [SMITE, Paladins, & Realm API Developer Collaboration - Podio](https://podio.com/hirezstudioscom/smite-api-developer-collaboration "SMITE, Paladins, & Realm API Developer Collaboration")
-
-* [Official Hi-Rez API Documentation](https://docs.google.com/document/d/1OFS-3ocSx-1Rvg4afAnEHlT3917MAK_6eJTR6rzr-BM/edit)
-
-* [API Press package](http://www.hirezstudios.com/press)
-
-* [Hi-Rez API Terms of Use Agreement](http://www.hirezstudios.com/wp-content/themes/hi-rez-studios/pdf/api-terms-of-use-agreement.pdf)
-

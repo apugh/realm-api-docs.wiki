@@ -80,7 +80,7 @@ This was a successful test with the following parameters added: developer: 1004 
 
 ### Get Player
 /**getPlayer**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}/hirez
-http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/{devId}/{signature}/{session}/{timestamp}/{player}/hirez
+http://api.realmroyale.com/realmapi.svc/getPlayerJSON/{devId}/{signature}/{session}/{timestamp}/{player}/hirez
 
 ### Get Player Stats
 /**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}

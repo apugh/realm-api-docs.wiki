@@ -9,6 +9,10 @@
 
 + [Sessions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions)
 
++ [Signature](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature)
+
++ [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp)
+
 + [API Access Limit](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#api-access-limits)
 
 + [Request Endpoint](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#request-endpoint)

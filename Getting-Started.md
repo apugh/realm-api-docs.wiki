@@ -1,3 +1,8 @@
+## Registration
+
+To register to become developer, go [here](https://fs12.formsite.com/HiRez/form48/secure_index.html) to register.
+If your application is accepted you will receive custom credentials to access the API.
+
 ## Credentials
 
 To access the APIs you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).

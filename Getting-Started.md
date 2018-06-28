@@ -39,8 +39,28 @@ Each session only lasts for 15 minutes and must be recreated afterward.
 
 A combination of devID, your authKey, the request method (without the response type), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
 
+##### C# Sample:
+```csharp
+public static string GetMD5Hash (string input) {
+	using (var md5 = System.Security.Cryptography.MD5.Create ()) {
+		var bytes = md5.ComputeHash (System.Text.Encoding.UTF8.GetBytes (input));
+		var stringBuilder = new System.Text.StringBuilder ();
+		foreach (byte b in bytes)
+			stringBuilder.Append (b.ToString ("x2").ToLower ());
+	                
+		return stringBuilder.ToString ();
+	}
+}
+public string generateSignature (devId, method, authKey, timestamp) {
+	return GetMD5Hash (devKey + method + authKey + timestamp);
+}
+var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
+```
+
+
+
 ##### Javascript Sample:
-```Js
+```js
 const md5 = require ('md5');
 
 function generateSignature (devId, method, authKey, timestamp) {

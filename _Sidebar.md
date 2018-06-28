@@ -4,4 +4,21 @@
 
 * [Registration](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#registration)
 
+* [Credentials](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials)
+
+* [Sessions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions)
+
+* [API Access Limit](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#api-access-limits)
+
+* [Request Endpoint](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#request-endpoint)
+
 [Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters)
+
+* [Create Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session)
+
+* [Ping](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ping)
+
+* [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
+
+* [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
+

@@ -1,0 +1,36 @@
+## Credentials
+
+To access the APIs you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).
+
+The process of obtaining credentials should be a one-time activity.
+
+
+Here are the credentials for a sample account:
+
+**DevId**: 1004
+
+**AuthKey**: 23DF3C7E9BD14D84BF892AD206B6755C
+
+Use your personal credentials to access the api via a Representational State Transfer (REST) web service hosted at api.realmroyale.com
+Note that the same DevId/AuthKey combination should work for both SmiteAPI and PaladinsAPI, across all supported platforms.
+
+## Sessions
+
+To begin using the API, you will first need to establish a valid Session. To do so you will start a session (via the createsession method) and receive a SessionId. Sessions are used for authentication, security, monitoring, and throttling.
+
+Once you obtain a SessionId, you will pass it to other methods for authentication.
+
+Each session only lasts for 15 minutes and must be recreated afterward.
+
+## API Access Limits
+
+To throttle API Developer access various limits have been setup to prevent over use of the API (either intentional, more likely unintentional “over use”).
+
+* Concurrent Sessions:  50
+* Daily Sessions: 500
+* Session Time:  15 minutes
+* Daily Reques:  7500
+
+
+## Platform Endpoint Base URLs
+Realm Royale PC:     <b>http://api.realmroyale.com/realmapi.svc</b>

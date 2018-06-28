@@ -30,7 +30,7 @@ A required step to Authenticate the developerId/signature for further API use.
   </tr>
   <tr>
     <td> signature </td>
-    <td> A combination of your devID, your devAuth, "createsession", and the current timestamp </td>
+    <td> The signature of "createsession" method </td>
     <td> c332691773af33948c9ddb12e5fb444f </td>
   </tr>
   <tr>

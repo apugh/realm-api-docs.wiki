@@ -25,19 +25,21 @@ A required step to Authenticate the developerId/signature for further API use.
 ```
 
 ### Ping
-**/ping**[ResponseFormat]
+**Request**: /**ping**[ResponseFormat]
 
 A quick way of validating access to the Hi-Rez API.
 
+**Response**: TEXT PLAIN
 ````
 "RealmAPI (ver 1.0.0.0) [PATCH - ] - Ping successful. Server Date:6/28/2018 2:06:40 PM"
 ````
 
 ### Test Session
-**/testsession**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}
+**Request**: /**testsession**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}
 
 A means of validating that a session is established.
 
+**Response**: TEXT PLAIN
 ````
 "This was a successful test with the following parameters added: developer: 1004 time: 5/11/2018 11:12:26 AM signature: c332691773af33948c9ddb12e5fb444f session: 1465AFCA32DBDB800CEF8C72F296C52C"
 ````
@@ -46,4 +48,4 @@ A means of validating that a session is established.
 
 ### Get Player
 
-**/getPlayer**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}/{player}/hirez
+**Request**: /**getPlayer**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}/{player}/hirez

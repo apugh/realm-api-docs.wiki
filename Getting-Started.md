@@ -39,11 +39,29 @@ Each session only lasts for 15 minutes and must be recreated afterward.
 
 A combination of devID, your authKey, the request method (without the response type), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
 
+##### Javascript Sample:
+```Js
+const md5 = require ('md5');
+
+function generateSignature (devId, method, authKey, timestamp) {
+  return md5 (`${devId}${method}${apiKey}${timestamp}`);
+}
+var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
+```
 
 ## Timestamp
 
 The current UTC timestamp formatted to 'YYYYMMDDHHmmss'.
 
+##### Javascript Sample:
+```Js
+const moment = require ('moment');
+
+function getTimeStamp () {
+  return moment.utc ().format ('YYYYMMDDHHmmss');
+}
+var timestamp = getTimeStamp ();
+```
 
 ## API Access Limits
 

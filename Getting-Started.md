@@ -47,7 +47,6 @@ private static string GetMD5Hash (string input) {
 		var stringBuilder = new System.Text.StringBuilder ();
 		foreach (byte b in bytes)
 			stringBuilder.Append (b.ToString ("x2").ToLower ());
-	                
 		return stringBuilder.ToString ();
 	}
 }
@@ -62,11 +61,20 @@ var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892
 ##### Javascript Sample:
 ```js
 const md5 = require ('md5');
-
 function generateSignature (devId, method, authKey, timestamp) {
 	return md5 (`${devId}${method}${apiKey}${timestamp}`);
 }
 var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
+```
+
+##### Python Sample:
+```python
+from hashlib import md5 as getMD5Hash
+def __encode__ (string: str, encodeType: str = "utf-8"):
+	return str (string).encode (encodeType)
+def generateSignature (devId, method, authKey, timestamp):
+	return getMD5Hash (__encode__ (devId) + __encode__ (method) + __encode__ (authKey) + __encode__ (timestamp)).hexdigest ()
+signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
 ```
 
 ## Timestamp
@@ -84,13 +92,11 @@ var timestamp = getTimeStamp ();
 ##### Javascript Sample:
 ```js
 const moment = require ('moment');
-
 function getTimeStamp () {
 	return moment.utc ().format ('YYYYMMDDHHmmss');
 }
 var timestamp = getTimeStamp ();
 ```
-
 
 ##### Python Sample:
 ```Python

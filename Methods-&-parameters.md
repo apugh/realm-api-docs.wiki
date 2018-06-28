@@ -1,19 +1,19 @@
 # Contents
-1. [Ping](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ping)
-2. [Create Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session)
+1. [Create Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session)
+2. [Ping](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ping)
 3. [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
 4. [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
 # Connectivity
-
-### Ping
-**/ping**[ResponseFormat]
-
-A quick way of validating access to the Hi-Rez API.
 
 ### Create Session
 **/createsession**[ResponseFormat]/{developerId}/{signature}/{timestamp}
 
 A required step to Authenticate the developerId/signature for further API use.
+
+### Ping
+**/ping**[ResponseFormat]
+
+A quick way of validating access to the Hi-Rez API.
 
 ### Test Session
 **/testsession**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}

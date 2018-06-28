@@ -79,12 +79,13 @@ This was a successful test with the following parameters added: developer: 1004 
 # APIs
 
 ### Get Player
-/**getPlayer**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}/{player}/hirez
-
+/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}/hirez
+http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/{devId}/{signature}/{session}/{timestamp}/{player}/hirez
 
 ### Get Player Stats
-/**getPlayerStats**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}/{player}
-
+/**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}
+http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/{devId}/{signature}/{session}/{timestamp}/{player}
 
 ### Get Player Match History
-/**getPlayerMatchHistory**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}/{player}
+/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}
+http://api.realmroyale.com/realmapi.svc/getPlayerMatchHistoryJSON/{devId}/{signature}/{session}/{timestamp}/{player}

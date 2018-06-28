@@ -63,6 +63,16 @@ function getTimeStamp () {
 var timestamp = getTimeStamp ();
 ```
 
+
+##### Python Sample:
+```Python
+from datetime datetime
+
+def getTimeStamp (self, format = "%Y%m%d%H%M%S"):
+        return datetime.utcnow ().strftime (format)
+timeStamp = getTimeStamp ()
+```
+
 ## API Access Limits
 
 To throttle API Developer access various limits have been setup to prevent over use of the API (either intentional, more likely unintentional “over use”).

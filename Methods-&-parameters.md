@@ -56,7 +56,23 @@ A required step to Authenticate the developerId/signature for further API use.
 /**ping**[ResponseFormat]
 
 A quick way of validating access to the Realm Royale API.
+<br/>
+<table>
+  <tr>
+    <th> Parameter </th>
+    <th> Description </th>
+    <th> Example </th>
+  </tr>
+  <tr>
+  <tr>
+    <td> ResponseFormat </td>
+    <td> JSON or XML </td>
+    <td> json </td>
+  </tr>
+  <tr>
+</table>
 <br/><br/>
+
 **Request**: http://api.realmroyale.com/realmapi.svc/pingjson
 
 **Response**: TEXT PLAIN
@@ -65,10 +81,43 @@ RealmAPI (ver 1.0.0.0) [PATCH - ] - Ping successful. Server Date:6/28/2018 1:26:
 ````
 ***
 ### Test Session
-/**testsession**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}
-
+/**testsession**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}
+<br/>
 A means of validating that a session is established.
+<table>
+  <tr>
+    <th> Parameter </th>
+    <th> Description </th>
+    <th> Example </th>
+  </tr>
+  <tr>
+    <td> ResponseFormat </td>
+    <td> JSON or XML </td>
+    <td> json </td>
+  </tr>
+  <tr>
+    <td> devID </td>
+    <td> Your devID from your application request </td>
+    <td> 1004 </td>
+  </tr>
+  <tr>
+    <td> signature </td>
+    <td> The signature of "testsession" method </td>
+    <td> c332691773af33948c9ddb12e5fb444f </td>
+  </tr>
+  <tr>
+    <td> session </td>
+    <td> A valid session_id </td>
+    <td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+  </tr>
+  <tr>
+    <td> timestamp </td>
+    <td> The current timestamp </td>
+    <td> 20180628012612 </td>
+  </tr>
+</table>
 <br/><br/>
+
 **Request**: http://api.realmroyale.com/realmapi.svc/testsessionjson/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
 
 **Response**: TEXT PLAIN

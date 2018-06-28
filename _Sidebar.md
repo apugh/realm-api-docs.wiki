@@ -31,3 +31,8 @@
 
 + [Get Player Match History](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history)
 
++ [Get Leaderboard](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-leaderboard)
+
++ [Get Match Ids By Queue](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue)
+
++ [Get Match Details](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-details)

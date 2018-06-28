@@ -6,10 +6,11 @@
 # Connectivity
 
 ### Create Session
-**/createsession**[ResponseFormat]/{developerId}/{signature}/{timestamp}
+**Request**: /**createsession**[ResponseFormat]/{developerId}/{signature}/{timestamp}
 
 A required step to Authenticate the developerId/signature for further API use.
 
+**Response**: JSON
 ``` js
 {
     "Active_Sessions": 1,

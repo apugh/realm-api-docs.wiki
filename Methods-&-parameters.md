@@ -8,9 +8,11 @@
 # Connectivity
 
 ### Create Session
+/**createsession**[ResponseFormat]/{developerId}/{signature}/{timestamp}
+
 A required step to Authenticate the developerId/signature for further API use.
 
-**Request**: /**createsession**[ResponseFormat]/{developerId}/{signature}/{timestamp}
+**Request**: /createsessionJson/1004/c332691773af33948c9ddb12e5fb444f/20180628012612
 
 **Response**: JSON
 ``` json
@@ -27,9 +29,11 @@ A required step to Authenticate the developerId/signature for further API use.
 ```
 
 ### Ping
+/**ping**[ResponseFormat]
+
 A quick way of validating access to the Realm Royale API.
 
-**Request**: /**ping**[ResponseFormat]
+**Request**: /pingJson
 
 **Response**: TEXT PLAIN
 ````
@@ -37,9 +41,11 @@ RealmAPI (ver 1.0.0.0) [PATCH - ] - Ping successful. Server Date:6/28/2018 2:06:
 ````
 
 ### Test Session
+/**testsession**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}
+
 A means of validating that a session is established.
 
-**Request**: /**testsession**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}
+**Request**: /testsessionJson/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
 
 **Response**: TEXT PLAIN
 ````
@@ -49,5 +55,4 @@ This was a successful test with the following parameters added: developer: 1004 
 # APIs
 
 ### Get Player
-
-**Request**: /**getPlayer**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}/{player}/hirez
+/**getPlayer**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}/{player}/hirez

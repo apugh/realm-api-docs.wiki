@@ -1,14 +1,16 @@
+# **THIS DOCUMENATION WILL CONSUME A JSON RESPONSE.**
 # Contents
 1. [Create Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session)
 2. [Ping](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ping)
 3. [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
 4. [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
+
 # Connectivity
 
 ### Create Session
-**Request**: /**createsession**[ResponseFormat]/{developerId}/{signature}/{timestamp}
-
 A required step to Authenticate the developerId/signature for further API use.
+
+**Request**: /**createsession**[ResponseFormat]/{developerId}/{signature}/{timestamp}
 
 **Response**: JSON
 ``` js
@@ -25,9 +27,9 @@ A required step to Authenticate the developerId/signature for further API use.
 ```
 
 ### Ping
-**Request**: /**ping**[ResponseFormat]
+A quick way of validating access to the Realm Royale API.
 
-A quick way of validating access to the Hi-Rez API.
+**Request**: /**ping**[ResponseFormat]
 
 **Response**: TEXT PLAIN
 ````
@@ -35,9 +37,9 @@ A quick way of validating access to the Hi-Rez API.
 ````
 
 ### Test Session
-**Request**: /**testsession**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}
-
 A means of validating that a session is established.
+
+**Request**: /**testsession**[ResponseFormat]/{developerId}/{signature}/{session}/{timestamp}
 
 **Response**: TEXT PLAIN
 ````

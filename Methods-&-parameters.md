@@ -1,4 +1,4 @@
-# **THIS DOCUMENATION WILL CONSUME A JSON RESPONSE.**
+# **THIS DOCUMENTATION WILL CONSUME A JSON RESPONSE.**
 # Contents
 1. [Create Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session)
 2. [Ping](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ping)

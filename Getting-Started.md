@@ -7,9 +7,16 @@ The process of obtaining credentials should be a one-time activity.
 
 Here are the credentials for a sample account:
 
-**DevId**: 1004
-
-**AuthKey**: 23DF3C7E9BD14D84BF892AD206B6755C
+<table>
+  <tr>
+    <th> DevId </th>
+    <th> AuthKey </th>
+  </tr>
+  <tr>
+    <td> 1004 </td>
+    <td> 23DF3C7E9BD14D84BF892AD206B6755C </td>
+  </tr>
+</table>
 
 Use your personal credentials to access the api via a Representational State Transfer (REST) web service hosted at api.realmroyale.com
 

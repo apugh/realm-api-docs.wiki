@@ -12,6 +12,7 @@ Here are the credentials for a sample account:
 **AuthKey**: 23DF3C7E9BD14D84BF892AD206B6755C
 
 Use your personal credentials to access the api via a Representational State Transfer (REST) web service hosted at api.realmroyale.com
+
 Note that the same DevId/AuthKey combination should work for both SmiteAPI and PaladinsAPI, across all supported platforms.
 
 ## Sessions

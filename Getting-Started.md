@@ -45,7 +45,7 @@ The sessionId is contained in an element called “session_id”. This parameter
 ## Signature
 Actually the authKey isn't passed directly, but instead embedded and hashed in another parameter (signature).
 
-This hash is a combination of devID, your authKey, the request method (without the response type), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
+It's a combination of devID, authKey, method (without the response type), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
 
 ##### C# Sample:
 ```csharp

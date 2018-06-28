@@ -94,7 +94,7 @@ var timestamp = getTimeStamp ();
 
 ##### Python Sample:
 ```Python
-def getTimeStamp (self, format = "%Y%m%d%H%M%S"):
+def getTimeStamp (format = "%Y%m%d%H%M%S"):
 	from datetime import datetime
 	return datetime.utcnow ().strftime (format)
 timeStamp = getTimeStamp ()

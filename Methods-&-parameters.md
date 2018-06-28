@@ -12,7 +12,7 @@
 
 A required step to Authenticate the developerId/signature for further API use.
 
-**Request**: http://api.realmroyale.com/realmapi.svc/createsessionJson/1004/c332691773af33948c9ddb12e5fb444f/20180628012612
+**Request**: http://api.realmroyale.com/realmapi.svc/createsessionjson/1004/c332691773af33948c9ddb12e5fb444f/20180628012612
 
 **Response**: JSON
 ``` json

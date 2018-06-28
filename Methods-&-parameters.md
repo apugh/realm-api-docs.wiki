@@ -129,12 +129,30 @@ This was a successful test with the following parameters added: developer: 1004 
 
 ### Get Player
 /**getPlayer**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}/hirez
+
 http://api.realmroyale.com/realmapi.svc/getPlayerJSON/{devId}/{signature}/{session}/{timestamp}/{player}/hirez
 
 ### Get Player Stats
 /**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}
+
 http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/{devId}/{signature}/{session}/{timestamp}/{player}
 
 ### Get Player Match History
 /**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}
+
 http://api.realmroyale.com/realmapi.svc/getPlayerMatchHistoryJSON/{devId}/{signature}/{session}/{timestamp}/{player}
+
+### Get Leaderboard
+/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{queue}/{ranking_criteria}
+
+http://api.realmroyale.com/realmapi.svc/getLeaderboardJSON/{devId}/{signature}/{session}/{timestamp}/{queue}/{ranking_criteria}
+
+### Get Match IDs By Queue
+/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{queue}/{date}/{hour}
+
+http://api.realmroyale.com/realmapi.svc/getMatchIDsByQueueJSON/{devId}/{signature}/{session}/{timestamp}/{queue}/{date}/{hour}
+
+### Get Match Details
+/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{matchId}
+
+http://api.realmroyale.com/realmapi.svc/getMatchDetailsJSON/{devId}/{signature}/{session}/{timestamp}/{matchId}

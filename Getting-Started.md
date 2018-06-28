@@ -29,7 +29,7 @@ To throttle API Developer access various limits have been setup to prevent over 
 * Concurrent Sessions:  50
 * Daily Sessions: 500
 * Session Time:  15 minutes
-* Daily Reques:  7500
+* Daily Request:  7500
 
 
 ## Platform Endpoint Base URLs

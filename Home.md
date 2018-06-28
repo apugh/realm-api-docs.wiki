@@ -25,9 +25,3 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 * [Hi-Rez API Terms of Use Agreement](http://www.hirezstudios.com/wp-content/themes/hi-rez-studios/pdf/api-terms-of-use-agreement.pdf)
 
-
-
-    
-    Development Credentials Application Form
-    Official Hi-Rez API Documentation
-    Hi-Rez API Terms of Use Agreement

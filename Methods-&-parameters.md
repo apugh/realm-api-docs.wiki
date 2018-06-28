@@ -1,3 +1,8 @@
+# Contents
+1. [Ping](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ping)
+2. [Create Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session)
+3. [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
+4. [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
 # Connectivity
 
 ### Ping

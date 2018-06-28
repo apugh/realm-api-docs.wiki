@@ -51,5 +51,16 @@ To throttle API Developer access various limits have been setup to prevent over 
 
 ## Request Endpoint
 To retrieve all information from the Realm Royale API, you will need to append all requests to the Realm Royale API endpoint, and all requests must begin with the method you're wanting to access concatenated with the response type you're wanting.
-
-Realm Royale PC:     <b>http://api.realmroyale.com/realmapi.svc</b>
+   
+<table>
+  <tr>
+    <th> PC </th>
+    <th> PS4 </th>
+    <th> XBOX </th>
+  </tr>
+  <tr>
+    <td> http://api.realmroyale.com/realmapi.svc </td>
+    <td> No yet </td>
+    <td> No yet </td>
+  </tr>
+</table>

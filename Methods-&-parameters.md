@@ -57,6 +57,8 @@ A required step to Authenticate the developerId/signature for further API use.
     "timestamp": "6/28/2018 1:26:12 AM"
 }
 ```
+
+The sessionId is contained in an element called “session_id”. This parameter is needed to call the other methods.
 ***
 ### Ping
 /**ping**[ResponseFormat]

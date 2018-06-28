@@ -36,8 +36,9 @@ Once you obtain a SessionId, you will pass it to other methods for authenticatio
 Each session only lasts for 15 minutes and must be recreated afterward.
 
 ## Signature
+Actually the authKey isn't passed directly, but instead embedded and hashed in another parameter (signature).
 
-A combination of devID, your authKey, the request method (without the response type), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
+This hash is a combination of devID, your authKey, the request method (without the response type), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
 
 ##### C# Sample:
 ```csharp

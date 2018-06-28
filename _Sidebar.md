@@ -12,7 +12,7 @@
 
 + [Request Endpoint](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#request-endpoint)
 
-[Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters)
+[Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#contents)
 
 + [Create Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session)
 

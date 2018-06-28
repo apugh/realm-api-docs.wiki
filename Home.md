@@ -28,3 +28,5 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 * [Realm Royale Creator Kit](https://hirezstudios.app.box.com/s/s8o9y27h9ptl68dsiazkddgpiru15aoz "Creator Kit")
 
 * [Realm Royale Discord Server](https://discord.gg/WdfhRBz "Discord Server")
+
+* [Realm Royale Reddit](https://www.reddit.com/r/RealmRoyale "Reddit")

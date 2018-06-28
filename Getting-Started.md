@@ -35,6 +35,16 @@ Once you obtain a SessionId, you will pass it to other methods for authenticatio
 
 Each session only lasts for 15 minutes and must be recreated afterward.
 
+## Signature
+
+A combination of devID, your authKey, the request method (without the response type), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
+
+
+## Timestamp
+
+The current UTC timestamp formatted to 'YYYYMMDDHHmmss'.
+
+
 ## API Access Limits
 
 To throttle API Developer access various limits have been setup to prevent over use of the API (either intentional, more likely unintentional “over use”).

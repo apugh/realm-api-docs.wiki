@@ -41,7 +41,7 @@ A combination of devID, your authKey, the request method (without the response t
 
 ##### C# Sample:
 ```csharp
-public static string GetMD5Hash (string input) {
+private static string GetMD5Hash (string input) {
 	using (var md5 = System.Security.Cryptography.MD5.Create ()) {
 		var bytes = md5.ComputeHash (System.Text.Encoding.UTF8.GetBytes (input));
 		var stringBuilder = new System.Text.StringBuilder ();
@@ -64,7 +64,7 @@ var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892
 const md5 = require ('md5');
 
 function generateSignature (devId, method, authKey, timestamp) {
-  return md5 (`${devId}${method}${apiKey}${timestamp}`);
+	return md5 (`${devId}${method}${apiKey}${timestamp}`);
 }
 var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
 ```
@@ -73,12 +73,20 @@ var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892
 
 The current UTC timestamp formatted to 'YYYYMMDDHHmmss'.
 
+##### C# Sample:
+```csharp
+public static string getTimeStamp (string format = "yyyyMMddHHmmss") {
+	return System.DateTime.UtcNow.ToString (format); 
+}
+var timestamp = getTimeStamp ();
+```
+
 ##### Javascript Sample:
-```Js
+```js
 const moment = require ('moment');
 
 function getTimeStamp () {
-  return moment.utc ().format ('YYYYMMDDHHmmss');
+	return moment.utc ().format ('YYYYMMDDHHmmss');
 }
 var timestamp = getTimeStamp ();
 ```
@@ -86,10 +94,9 @@ var timestamp = getTimeStamp ();
 
 ##### Python Sample:
 ```Python
-from datetime datetime
-
 def getTimeStamp (self, format = "%Y%m%d%H%M%S"):
-        return datetime.utcnow ().strftime (format)
+	from datetime import datetime
+	return datetime.utcnow ().strftime (format)
 timeStamp = getTimeStamp ()
 ```
 

@@ -637,7 +637,7 @@ This was a successful test with the following parameters added: developer: 1004 
           "kills_player": 2,
           "kills_bot": 1,
           "assists": 1,
-          "deaths", 1,
+          "deaths": 1,
           "damage_player": 3361,
           "healing_player": 249.999985,            
           "duration_secs": 1422,

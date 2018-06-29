@@ -1,11 +1,10 @@
 ## Registration
+>To register to become developer, go [here](https://fs12.formsite.com/HiRez/form48/secure_index.html) to register.
 
-To register to become developer, go [here](https://fs12.formsite.com/HiRez/form48/secure_index.html) to register.
 If your application is accepted you will receive custom credentials to access the API.
 
 ## Credentials
-
-To access the APIs you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).
+>To access the APIs you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).
 
 The process of obtaining credentials should be a one-time activity.
 
@@ -53,19 +52,21 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
   </tr>
 </table>
 
-URI: http://api.realmroyale.com/realmapi.svc/createsessionjson/{devID}/{signature}/{timestamp}
+##### URI example:
+````
+http://api.realmroyale.com/realmapi.svc/createsessionjson/{devID}/{signature}/{timestamp}
+````
 ## Sessions
+>To begin using the API, you will first need to establish a valid Session.
 
-To begin using the API, you will first need to establish a valid Session. To do so you will start a session (via the [CreateSession](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method) and receive a SessionId. Sessions are used for authentication, security, monitoring, and throttling.
+To do so you will start a session (via the [CreateSession](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method) and receive a SessionId. Sessions are used for authentication, security, monitoring, and throttling.
 
 Once you obtain a SessionId, you will pass it to other methods for authentication.
 
 Each session only lasts for 15 minutes and must be recreated afterward.
 
-The sessionId is contained in an element called “session_id”. This parameter is needed to call the other methods.
-
 ## Signature
-Actually the authKey isn't passed directly, but instead embedded and hashed in another parameter (signature).
+>Actually the authKey isn't passed directly, but instead embedded and hashed in another parameter (signature).
 
 It's a combination of devID, authKey, method (without the response type), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
 
@@ -85,8 +86,6 @@ public string generateSignature (devId, method, authKey, timestamp) {
 }
 var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
 ```
-
-
 
 ##### Javascript Sample:
 ```js
@@ -108,8 +107,7 @@ signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD20
 ```
 
 ## Timestamp
-
-The current UTC timestamp formatted to 'YYYYMMDDHHmmss'.
+>The current UTC timestamp formatted to 'YYYYMMDDHHmmss'.
 
 ##### C# Sample:
 ```csharp
@@ -137,8 +135,7 @@ timeStamp = getTimeStamp ()
 ```
 
 ## API Access Limits
-
-To throttle API Developer access various limits have been setup to prevent over use of the API (either intentional, more likely unintentional “over use”).
+>To throttle API Developer access various limits have been setup to prevent over use of the API (either intentional, more likely unintentional “over use”).
 
 <table>
   <tr>
@@ -156,7 +153,7 @@ To throttle API Developer access various limits have been setup to prevent over 
 </table>
 
 ## Request Endpoint
-To retrieve all information from the Realm Royale API, you will need to append all requests to the Realm Royale API endpoint, and all requests must begin with the method you're wanting to access concatenated with the response type you're wanting.
+>To retrieve all information from the Realm Royale API, you will need to append all requests to the Realm Royale API endpoint, and all requests must begin with the method you're wanting to access concatenated with the response type you're wanting.
    
 <table>
   <tr>

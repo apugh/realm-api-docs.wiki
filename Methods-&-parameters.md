@@ -31,7 +31,7 @@
 	</tr>
 </table>
 
-The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions) is contained in an element called “<i>session_id</i>”. This parameter is needed to call the other methods.
+The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions) is contained in an element called “<i>``session_id``</i>”. This parameter is needed to call the other methods.
 
 <br/><br/>
 **Requesting JSON**: http://api.realmroyale.com/realmapi.svc/CreateSessionJSON/1004/de9a8114c56e02abd057a0f2d9671b7d/20180628012612

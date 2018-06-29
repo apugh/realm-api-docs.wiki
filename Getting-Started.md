@@ -28,7 +28,7 @@ Use your personal credentials to access the api via a Representational State Tra
 Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsAPI and RealmRoyaleAPI, across all supported platforms.
 
 ## Methods
-<i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i>
+><i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i>
 
 <table>
   <tr>

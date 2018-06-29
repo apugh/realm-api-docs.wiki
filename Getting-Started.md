@@ -52,10 +52,7 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
   </tr>
 </table>
 
-##### URI example:
-````
-http://api.realmroyale.com/realmapi.svc/createsessionjson/{devID}/{signature}/{timestamp}
-````
+##### URI example: http://api.realmroyale.com/realmapi.svc/createsessionjson/{devID}/{signature}/{timestamp}
 ## Sessions
 >To begin using the API, you will first need to establish a valid Session.
 

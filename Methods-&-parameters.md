@@ -1,5 +1,3 @@
-# **THIS DOCUMENTATION WILL CONSUME A JSON RESPONSE.**
-
 # Connectivity
 
 ### Create Session
@@ -33,8 +31,10 @@
 	</tr>
 </table>
 
+The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions) is contained in an element called “<i>session_id</i>”. This parameter is needed to call the other methods.
+
 <br/><br/>
-**Request**: http://api.realmroyale.com/realmapi.svc/createsessionjson/1004/de9a8114c56e02abd057a0f2d9671b7d/20180628012612
+**Requesting as JSON**: http://api.realmroyale.com/realmapi.svc/createsessionjson/1004/de9a8114c56e02abd057a0f2d9671b7d/20180628012612
 
 **Response**: JSON
 ``` json
@@ -45,7 +45,17 @@
 }
 ```
 
-The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions) is contained in an element called “<i>session_id</i>”. This parameter is needed to call the other methods.
+**Requesting as XML**: http://api.realmroyale.com/realmapi.svc/createsessionxml/1004/de9a8114c56e02abd057a0f2d9671b7d/20180628012612
+
+
+**Response**: XML
+``` XML
+<Session>
+	<ret_msg>Approved</ret_msg>
+	<session_id>1465AFCA32DBDB800CEF8C72F296C52C</session_id>
+	<timestamp>6/28/2018 1:26:12 AM</timestamp>
+</Session>
+```
 ***
 ### Ping
 >/**ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.

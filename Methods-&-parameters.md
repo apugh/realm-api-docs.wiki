@@ -364,7 +364,83 @@ This was a successful test with the following parameters added: developer: 1004 
 ### Get Player Match History
 >/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns high level data regarding matches played in the past 30 days. Limited to the 50 most recent matches.
 
-http://api.realmroyale.com/realmapi.svc/getPlayerMatchHistoryJSON/{devId}/{signature}/{session_id}/{timestamp}/{player}
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> Your devID from your application request </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The signature of "getplayer" method </td>
+		<td> c332691773af33948c9ddb12e5fb444f </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid session_id </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current timestamp </td>
+		<td> 20180628012612 </td>
+	</tr>
+	<tr>
+		<td> player </td>
+		<td> playerId </td>
+		<td> 123 </td>
+	</tr>
+</table>
+
+**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerMatchHistoryJSON/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
+
+**Response**: JSON
+```json
+{
+  "name": "RealmHero",
+  "id": 123,
+  "matches": [{
+      "match_id": 526153,
+      "match_datetime": "6\/14\/2018 5:14:27 PM",
+      "match_duration_secs": 1243,
+      "map_game": "LIVE Royale Map",
+      "match_queue_name": "Duo",
+      "match_queue_id": 475,
+      "class_name": "Mage",
+      "class_id": 2285,
+      "team_id": 123828,
+      "region": "Brazil",
+      "gold": 0,
+      "kills": 1,
+      "creeps": 1,
+      "assists": 0,
+      "deaths": 1,
+      "minutes": 8,
+      "time_in_match_seconds": 513,
+      "placement": 17,
+      "damage": 2295,
+      "damage_taken": 1949,
+      "healing_player": 325,
+      "healing_player_self": 308,
+      "healing_bot": 0,          
+      "killing_spree_max": 1,
+      "damage_mitigated": 1500,
+      "damage_done_in_hand": 300,          
+      "wards_mines_placed": 94          
+  }]     
+}
+```
+***
 
 ### Get Leaderboard
 >/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}<br/>Returns leaderboard information for a particular queue.

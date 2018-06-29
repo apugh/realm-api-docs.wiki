@@ -24,7 +24,7 @@
 	<tr>
 		<td> signature </td>
 		<td> The signature of "createsession" method </td>
-		<td> c332691773af33948c9ddb12e5fb444f </td>
+		<td> de9a8114c56e02abd057a0f2d9671b7d </td>
 	</tr>
 	<tr>
 		<td> timestamp </td>
@@ -34,7 +34,7 @@
 </table>
 
 <br/><br/>
-**Request**: http://api.realmroyale.com/realmapi.svc/createsessionjson/1004/c332691773af33948c9ddb12e5fb444f/20180628012612
+**Request**: http://api.realmroyale.com/realmapi.svc/createsessionjson/1004/de9a8114c56e02abd057a0f2d9671b7d/20180628012612
 
 **Response**: JSON
 ``` json
@@ -91,7 +91,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - ] - Ping successful. Server Date:6/28/2018 1:26:
 	<tr>
 		<td> signature </td>
 		<td> The signature of "testsession" method </td>
-		<td> c332691773af33948c9ddb12e5fb444f </td>
+		<td> 776593aeca54002ea815a1b6ea4c7c7e </td>
 	</tr>
 	<tr>
 		<td> session_id </td>
@@ -106,7 +106,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - ] - Ping successful. Server Date:6/28/2018 1:26:
 </table>
 <br/><br/>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/testsessionjson/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
+**Request**: http://api.realmroyale.com/realmapi.svc/testsessionjson/1004/776593aeca54002ea815a1b6ea4c7c7e/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
 
 **Response**: TEXT PLAIN
 ````
@@ -136,8 +136,8 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "createsession" method </td>
-		<td> c332691773af33948c9ddb12e5fb444f </td>
+		<td> The signature of "getdataused" method </td>
+		<td> 373607841571123d501d6febfb43d5e7 </td>
 	</tr>
 	<tr>
 		<td> session_id </td>
@@ -152,7 +152,7 @@ This was a successful test with the following parameters added: developer: 1004 
 </table>
 
 <br/><br/>
-**Request**: http://api.realmroyale.com/realmapi.svc/getdatausedjson/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
+**Request**: http://api.realmroyale.com/realmapi.svc/getdatausedjson/1004/373607841571123d501d6febfb43d5e7/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
 
 
 **Response**: JSON
@@ -193,7 +193,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	<tr>
 		<td> signature </td>
 		<td> The signature of "getplayer" method </td>
-		<td> c332691773af33948c9ddb12e5fb444f </td>
+		<td> b2dbe06013c94040b739775776c780a6 </td>
 	</tr>
 	<tr>
 		<td> session_id </td>
@@ -217,7 +217,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerjson/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero/hirez
+**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerjson/1004/b2dbe06013c94040b739775776c780a6/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero/hirez
 
 **Response**: JSON
 ```json
@@ -255,8 +255,8 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getplayer" method </td>
-		<td> c332691773af33948c9ddb12e5fb444f </td>
+		<td> The signature of "getplayerstats" method </td>
+		<td> f7bd9ee8e379d848bee953f64e3848c3 </td>
 	</tr>
 	<tr>
 		<td> session_id </td>
@@ -275,7 +275,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
+**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/1004/f7bd9ee8e379d848bee953f64e3848c3/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
 
 **Response**: JSON
 ```json
@@ -381,8 +381,8 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getplayer" method </td>
-		<td> c332691773af33948c9ddb12e5fb444f </td>
+		<td> The signature of "getplayermatchhistory" method </td>
+		<td> 0eae1e63636000af32bf350606d8f0cf </td>
 	</tr>
 	<tr>
 		<td> session_id </td>
@@ -401,7 +401,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerMatchHistoryJSON/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
+**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerMatchHistoryJSON/1004/0eae1e63636000af32bf350606d8f0cf/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
 
 **Response**: JSON
 ```json
@@ -462,8 +462,8 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getplayer" method </td>
-		<td> c332691773af33948c9ddb12e5fb444f </td>
+		<td> The signature of "getleaderboard" method </td>
+		<td> ed37a2923b453df1d90f3c3b821da12d </td>
 	</tr>
 	<tr>
 		<td> session_id </td>
@@ -487,7 +487,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getLeaderboardJSON/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/476/1
+**Request**: http://api.realmroyale.com/realmapi.svc/getLeaderboardJSON/1004/ed37a2923b453df1d90f3c3b821da12d/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/476/1
 
 **Response**: JSON
 ```json
@@ -535,8 +535,8 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getplayer" method </td>
-		<td> c332691773af33948c9ddb12e5fb444f </td>
+		<td> The signature of "getmatchidsbyqueue" method </td>
+		<td> f5710889f18d346e6a8924fba9866074 </td>
 	</tr>
 	<tr>
 		<td> session_id </td>
@@ -565,7 +565,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getMatchIDsByQueueJSON/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/{queue}/{date}/{hour}
+**Request**: http://api.realmroyale.com/realmapi.svc/getMatchIDsByQueueJSON/1004/f5710889f18d346e6a8924fba9866074/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/{queue}/{date}/{hour}
 
 **Response**: JSON
 ```json
@@ -596,8 +596,8 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getplayer" method </td>
-		<td> c332691773af33948c9ddb12e5fb444f </td>
+		<td> The signature of "getmatchdetails" method </td>
+		<td> 5a20182894eff801b627cfe89681f6ac </td>
 	</tr>
 	<tr>
 		<td> session_id </td>
@@ -616,7 +616,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getMatchDetailsJSON/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/1793874
+**Request**: http://api.realmroyale.com/realmapi.svc/getMatchDetailsJSON/1004/5a20182894eff801b627cfe89681f6ac/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/1793874
 
 **Response**: JSON
 ```json

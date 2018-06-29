@@ -43,7 +43,7 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
 	<tr>
 		<td> MethodPattern </td>
 		<td> The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML). </td>
-		<td> /createsessionJSON </td>
+		<td> /CreateSessionJSON </td>
 	</tr>
 	<tr>
 		<td> Params </td>
@@ -52,7 +52,7 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
 	</tr>
 </table>
 
-##### URI example: http://api.realmroyale.com/realmapi.svc/createsessionjson/{devID}/{signature}/{timestamp}
+##### URI example: http://api.realmroyale.com/realmapi.svc/CreateSessionJson/{devID}/{signature}/{timestamp}
 ## Sessions
 >To begin using the API, you will first need to establish a valid Session.
 

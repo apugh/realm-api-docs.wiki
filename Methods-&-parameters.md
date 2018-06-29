@@ -182,7 +182,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 
 ### Get Player Stats
->/**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}
+>/**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns player stats for each queue, class combination. average_placement and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
 
 http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/{devId}/{signature}/{session_id}/{timestamp}/{player}
 
@@ -192,16 +192,16 @@ http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/{devId}/{signature}/{
 http://api.realmroyale.com/realmapi.svc/getPlayerMatchHistoryJSON/{devId}/{signature}/{session_id}/{timestamp}/{player}
 
 ### Get Leaderboard
->/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}
+>/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}<br/>Returns leaderboard information for a particular queue.
 
 http://api.realmroyale.com/realmapi.svc/getLeaderboardJSON/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}
 
 ### Get Match IDs By Queue
->/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}
+>/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}<br/>Returns all matchID values for a queue for a particular timeframe.
 
 http://api.realmroyale.com/realmapi.svc/getMatchIDsByQueueJSON/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}
 
 ### Get Match Details
->/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}
+>/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}<br/>Returns end of match stats for a particular match. <b>Intra-match stats aren't available</b>.
 
 http://api.realmroyale.com/realmapi.svc/getMatchDetailsJSON/{devId}/{signature}/{session_id}/{timestamp}/{matchId}

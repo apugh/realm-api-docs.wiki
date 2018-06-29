@@ -41,6 +41,6 @@
 
 [Codes examples](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples)
 
-+ [C#](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples)
++ [C#](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples#csharp)
 
-+ [Python](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples)
++ [Python](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples#python)

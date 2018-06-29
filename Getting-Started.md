@@ -28,10 +28,32 @@ Use your personal credentials to access the api via a Representational State Tra
 Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsAPI and RealmRoyaleAPI, across all supported platforms.
 
 ## Methods
-BaseURLEndpoint/Method[ResponseFormat]/Params
+<i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i>
 
-The url format for calling a method from the api is http://api.realmroyale.com/realmapi.svc / + the pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML).
+<table>
+  <tr>
+    <th>  </th>
+    <th> Description </th>
+    <th> Example </th>
+  </tr>
+  <tr>
+    <td> BaseURLEndpoint </td>
+    <td> The url format for calling a method from the api </td>
+    <td> http://api.realmroyale.com/realmapi.svc </td>
+  </tr>
+  <tr>
+    <td> MethodPattern </td>
+    <td> The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML). </td>
+    <td> /createsessionjson </td>
+  </tr>
+  <tr>
+    <td> Params </td>
+    <td> The method params </td>
+    <td> /{devID}/{signature}/{timestamp} </td>
+  </tr>
+</table>
 
+URI: http://api.realmroyale.com/realmapi.svc/createsessionjson/{devID}/{signature}/{timestamp}
 ## Sessions
 
 To begin using the API, you will first need to establish a valid Session. To do so you will start a session (via the [CreateSession](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method) and receive a SessionId. Sessions are used for authentication, security, monitoring, and throttling.

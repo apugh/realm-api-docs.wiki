@@ -29,17 +29,17 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
 
 <table>
 	<tr>
-		<th>  </th>
+		<th> Name </th>
 		<th> Description </th>
 		<th> Example </th>
 	</tr>
 	<tr>
 		<td> BaseURLEndpoint </td>
-		<td>  </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls" title="Endpoint">Endpoint</a> that you want to use </td>
 		<td> http://api.realmroyale.com/realmapi.svc </td>
 	</tr>
 	<tr>
-		<td> MethodPattern </td>
+		<td> <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters" title="MethodPattern">MethodPattern</a> </td>
 		<td> The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML). </td>
 		<td> /CreateSessionJSON </td>
 	</tr>

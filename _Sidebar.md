@@ -27,6 +27,8 @@
 
 + [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
 
++ [Get Data Used](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-data-used]
+
 + [Get Leaderboard](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-leaderboard)
 
 + [Get Match Details](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-details)
@@ -38,6 +40,8 @@
 + [Get Player Match History](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history)
 
 + [Get Player Stats](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-stats)
+
++ [Get Player Status](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-status)
 
 [Codes examples](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples)
 

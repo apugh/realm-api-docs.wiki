@@ -13,8 +13,7 @@
 # Connectivity
 
 ### Create Session
->/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}
-A required step to Authenticate the developerId/signature for further API use.
+>/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}<br/>A required step to Authenticate the developerId/signature for further API use.
 
 <table>
   <tr>
@@ -59,8 +58,7 @@ A required step to Authenticate the developerId/signature for further API use.
 The sessionId is contained in an element called “session_id”. This parameter is needed to call the other methods.
 ***
 ### Ping
->/**ping**[ResponseFormat]
-A quick way of validating access to the Realm Royale API.
+>/**ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.
 <br/>
 <table>
   <tr>
@@ -86,8 +84,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - ] - Ping successful. Server Date:6/28/2018 1:26:
 ````
 ***
 ### Test Session
->/**testsession**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}
-A means of validating that a session is established.
+>/**testsession**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}<br/>A means of validating that a session is established.
 <table>
   <tr>
     <th> Parameter </th>

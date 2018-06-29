@@ -445,7 +445,77 @@ This was a successful test with the following parameters added: developer: 1004 
 ### Get Leaderboard
 >/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}<br/>Returns leaderboard information for a particular queue.
 
-http://api.realmroyale.com/realmapi.svc/getLeaderboardJSON/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> Your devID from your application request </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The signature of "getplayer" method </td>
+		<td> c332691773af33948c9ddb12e5fb444f </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid session_id </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current timestamp </td>
+		<td> 20180628012612 </td>
+	</tr>
+	<tr>
+		<td> queue </td>
+		<td> Queue type </td>
+		<td> 476 </td>
+	</tr>
+	<tr>
+		<td> ranking_criteria </td>
+		<td> 1: team_wins, 2: team_average_placement (shown below), 3: individual_average_kills, 4. win_rate, possibly/probably others as desired </td>
+		<td> 1 </td>
+	</tr>
+</table>
+
+**Request**: http://api.realmroyale.com/realmapi.svc/getLeaderboardJSON/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/476/1
+
+**Response**: JSON
+```json
+{         
+    "queue_id": 476,
+    "queue": "Quad",      
+    "last_updated": "3\/18\/2018 5:14:27 PM",
+    "leaderboard": [{
+      "rank": 1,
+      "player_name": "BestPlayer",
+      "player_id": 1242243,
+      "matches": 234,
+      "team_wins": 15,
+      "team_avg_placement": 5        
+    },
+    {
+      "rank": 2,
+      "player_name": "2ndBestPlayer",
+      "player_id": 1242244,
+      "matches": 423,
+      "team_wins": 16,        
+      "team_avg_placement": 5.1
+    }],     
+}
+```
+***
+
 
 ### Get Match IDs By Queue
 >/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}<br/>Returns all matchID values for a queue for a particular timeframe.

@@ -1,3 +1,4 @@
+![](https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/32920656/b3960f5edb83a7024345b7615b6daf9d0dfe1c2a.jpg)
 # Introduction
 
 The purpose of this document is to provide Realm Royale API Developers with the necessary information to access and utilize the API methods.

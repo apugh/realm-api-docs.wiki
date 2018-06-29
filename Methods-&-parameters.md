@@ -45,7 +45,7 @@
 }
 ```
 
-The sessionId is contained in an element called “session_id”. This parameter is needed to call the other methods.
+The Session is contained in an element called “<i>session_id</i>”. This parameter is needed to call the other methods.
 ***
 ### Ping
 >/**ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.

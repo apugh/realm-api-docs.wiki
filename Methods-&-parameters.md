@@ -117,7 +117,7 @@ This was a successful test with the following parameters added: developer: 1004 
 # APIs
 
 ### Get Data Used
->/**GetDataUsed**[ResponseFormat]/{devID}/{signature}/{session_Id}/{timestamp}<br/>Get your current API usage statistics.
+>/**GetDataUsed**[ResponseFormat]/{devID}/{signature}/{session_Id}/{timestamp}<br/>Returns API Developer daily usage limits and the current status against those limits.
 
 <table>
 	<tr>

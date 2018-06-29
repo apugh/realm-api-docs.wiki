@@ -49,7 +49,6 @@ The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#s
 ***
 ### Ping
 >/**ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.
-<br/>
 <table>
 	<tr>
 		<th> Parameter </th>

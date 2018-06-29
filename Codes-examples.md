@@ -16,7 +16,7 @@ class RealmAPI:
 		self.authKey = authKey;
 	def __encode__ (self, _input, encodeType: str = "utf-8"):
 		return str (_input).encode (encodeType)
-	def __httpRequest__ (self, url):
+	def __httpRequest__ (self, url: str):
 		r = requests.get (url = url, headers = self.defaultHeaders)
 		if r.status_code == 200:
 			return r.json ()

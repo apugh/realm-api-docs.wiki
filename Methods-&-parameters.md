@@ -45,7 +45,7 @@
 }
 ```
 
-The Session is contained in an element called “<i>session_id</i>”. This parameter is needed to call the other methods.
+The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions) is contained in an element called “<i>session_id</i>”. This parameter is needed to call the other methods.
 ***
 ### Ping
 >/**ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.

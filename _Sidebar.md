@@ -1,5 +1,3 @@
-![Realm Royale](https://public.boxcloud.com/api/2.0/internal_files/295629409968/versions/311209814832/representations/png_paged_2048x2048/content/1.png?access_token=1!N_iw0uV0aX_kqqjobn4dtLdNhnfGPlKVaLgoJY30Ell2vJXhIjeMBTUq4GzB5_TuYViox4CqgAdHwe7dfFWsk67iCcpokOso7IhMkjdOjqVDuszqXxUGUBJpP3HuwlL4ghIqZIzhEYkT9iIU5ffUkoG4xrpbeOOwzlwmb5gh5S43VceiheF1D61Ky6qXSVMLVcyCZnu3W8FLl3hYh39nwTtaOEjVQjsgxBBsRkxsjnVjrbZHZmqBWM-7XH57v9Ga-tpmXAhtFxBg5DFYo8MuQAQueHnXUrMaGB1cmXbHHFFzSUv5pMQEU4SzYN8LGnh5t5l5gHvAVAgpjL2c-G1HefYlj4kpx29SZlpTyMkpQHCk93DMROOU-DBopDEmnurU7ahs_r9P0SwHBUZdeA..&shared_link=https%3A%2F%2Fhirezstudios.app.box.com%2Fs%2Fs8o9y27h9ptl68dsiazkddgpiru15aoz&box_client_name=box-content-preview&box_client_version=1.46.0)
-
 [Home](https://github.com/apugh/realm-api-proposal/wiki)
 + [External links](https://github.com/apugh/realm-api-proposal/wiki#external-links)
 

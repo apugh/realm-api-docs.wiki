@@ -57,6 +57,60 @@ The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#s
 </Session>
 ```
 ***
+### Get Data Used
+><i>/**GetDataUsed**[ResponseFormat]/{devID}/{signature}/{session_Id}/{timestamp}</i><br/>Returns API Developer daily usage limits and the current status against those limits.
+
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "getdataused" method </td>
+		<td> 373607841571123d501d6febfb43d5e7 </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid session_id </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
+		<td> 20180628012612 </td>
+	</tr>
+</table>
+
+<br/><br/>
+**Request**: http://api.realmroyale.com/realmapi.svc/GetDataUsedJSON/1004/373607841571123d501d6febfb43d5e7/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
+
+
+**Response**: JSON
+``` json
+{
+	"Active_Sessions": 9,
+	"Concurrent_Sessions": 50,
+	"Request_Limit_Daily": 7500,
+	"Session_Cap": 500,
+	"Session_Time_Limit": 15,
+	"Total_Requests_Today": 51,
+	"Total_Sessions_Today": 29,
+	"ret_msg": null
+}
+```
+***
 ### Ping
 ><i>/**Ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.</i>
 <table>
@@ -124,62 +178,6 @@ This was a successful test with the following parameters added: developer: 1004 
 ````
 ***
 # APIs
-
-### Get Data Used
-><i>/**GetDataUsed**[ResponseFormat]/{devID}/{signature}/{session_Id}/{timestamp}</i><br/>Returns API Developer daily usage limits and the current status against those limits.
-
-<table>
-	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
-	</tr>
-	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
-	</tr>
-	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
-	</tr>
-	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "getdataused" method </td>
-		<td> 373607841571123d501d6febfb43d5e7 </td>
-	</tr>
-	<tr>
-		<td> session_id </td>
-		<td> A valid session_id </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
-	</tr>
-	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
-	</tr>
-</table>
-
-<br/><br/>
-**Request**: http://api.realmroyale.com/realmapi.svc/GetDataUsedJSON/1004/373607841571123d501d6febfb43d5e7/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
-
-
-**Response**: JSON
-``` json
-{
-	"Active_Sessions": 9,
-	"Concurrent_Sessions": 50,
-	"Request_Limit_Daily": 7500,
-	"Session_Cap": 500,
-	"Session_Time_Limit": 15,
-	"Total_Requests_Today": 51,
-	"Total_Sessions_Today": 29,
-	"ret_msg": null
-}
-```
-***
-
 
 ### Get Player
 ><i>/**GetPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}</i><br/>Returns basic player information.

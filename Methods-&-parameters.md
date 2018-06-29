@@ -121,7 +121,65 @@ This was a successful test with the following parameters added: developer: 1004 
 ### Get Player
 >/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/hirez<br/>Returns basic player information
 
-http://api.realmroyale.com/realmapi.svc/getPlayerJSON/{devId}/{signature}/{session_id}/{timestamp}/{player}/hirez
+<table>
+  <tr>
+    <th> Parameter </th>
+    <th> Description </th>
+    <th> Example </th>
+  </tr>
+  <tr>
+    <td> ResponseFormat </td>
+    <td> JSON or XML </td>
+    <td> json </td>
+  </tr>
+  <tr>
+    <td> devID </td>
+    <td> Your devID from your application request </td>
+    <td> 1004 </td>
+  </tr>
+  <tr>
+    <td> signature </td>
+    <td> The signature of "testsession" method </td>
+    <td> c332691773af33948c9ddb12e5fb444f </td>
+  </tr>
+  <tr>
+    <td> session_id </td>
+    <td> A valid session_id </td>
+    <td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+  </tr>
+  <tr>
+    <td> timestamp </td>
+    <td> The current timestamp </td>
+    <td> 20180628012612 </td>
+  </tr>
+  <tr>
+    <td> player </td>
+    <td> playerId (int), playerName (string) or steamId (int) </td>
+    <td> RealmHero </td>
+  </tr>
+  <tr>
+    <td> platform </td>
+    <td> HIREZ or STEAM </td>
+    <td> hirez </td>
+  </tr>
+</table>
+
+**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerjson/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero/hirez
+
+**Response**: JSON
+```json
+{
+    "created_datetime": "3\/18\/2018 5:14:27 PM",
+    "id": 123,
+    "last_login_datetime": "6\/12\/2018 7:51:11 PM",      
+    "level": 22,
+    "name": "RealmHero",
+    "region": "Europe",
+    "ret_msg": null,
+    "steam_id": 76561198199559770
+}
+```
+***
 
 ### Get Player Stats
 >/**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}

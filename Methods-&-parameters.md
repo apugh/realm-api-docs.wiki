@@ -34,7 +34,7 @@
 The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions) is contained in an element called “<i>session_id</i>”. This parameter is needed to call the other methods.
 
 <br/><br/>
-**Requesting as JSON**: http://api.realmroyale.com/realmapi.svc/createsessionjson/1004/de9a8114c56e02abd057a0f2d9671b7d/20180628012612
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/CreateSessionJSON/1004/de9a8114c56e02abd057a0f2d9671b7d/20180628012612
 
 **Response**: JSON
 ``` json
@@ -45,7 +45,7 @@ The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#s
 }
 ```
 
-**Requesting as XML**: http://api.realmroyale.com/realmapi.svc/createsessionxml/1004/de9a8114c56e02abd057a0f2d9671b7d/20180628012612
+**Requesting XML**: http://api.realmroyale.com/realmapi.svc/CreateSessionXML/1004/de9a8114c56e02abd057a0f2d9671b7d/20180628012612
 
 
 **Response**: XML

@@ -20,7 +20,7 @@
 
 + [Platform Endpoint Base URLs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls)
 
-[Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#contents)
+[Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters)
 
 * [Connectivity](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#connectivity)
 

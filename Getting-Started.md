@@ -6,7 +6,7 @@ If your application is accepted you will receive custom credentials to access th
 ## Credentials
 ><i>To access the API you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).</i>
 
-The process of obtaining credentials should be a one-time activity.
+The process of [obtaining credentials](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started/_edit#registration) should be a one-time activity.
 
 
 Here are the credentials for a sample account:

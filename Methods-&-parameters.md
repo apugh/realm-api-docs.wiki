@@ -13,7 +13,7 @@
 # Connectivity
 
 ### Create Session
-/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}
+>/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}
 <br/>
 A required step to Authenticate the developerId/signature for further API use.
 
@@ -60,7 +60,7 @@ A required step to Authenticate the developerId/signature for further API use.
 The sessionId is contained in an element called “session_id”. This parameter is needed to call the other methods.
 ***
 ### Ping
-/**ping**[ResponseFormat]
+>/**ping**[ResponseFormat]
 
 A quick way of validating access to the Realm Royale API.
 <br/>
@@ -88,7 +88,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - ] - Ping successful. Server Date:6/28/2018 1:26:
 ````
 ***
 ### Test Session
-/**testsession**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}
+>/**testsession**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}
 <br/>
 A means of validating that a session is established.
 <table>
@@ -135,7 +135,7 @@ This was a successful test with the following parameters added: developer: 1004 
 # APIs
 
 ### Get Player
-/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}/hirez
+>/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}/hirez
 
 http://api.realmroyale.com/realmapi.svc/getPlayerJSON/{devId}/{signature}/{session}/{timestamp}/{player}/hirez
 
@@ -145,21 +145,21 @@ http://api.realmroyale.com/realmapi.svc/getPlayerJSON/{devId}/{signature}/{sessi
 http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/{devId}/{signature}/{session}/{timestamp}/{player}
 
 ### Get Player Match History
-/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}
+>/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}
 
 http://api.realmroyale.com/realmapi.svc/getPlayerMatchHistoryJSON/{devId}/{signature}/{session}/{timestamp}/{player}
 
 ### Get Leaderboard
-/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{queue}/{ranking_criteria}
+>/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{queue}/{ranking_criteria}
 
 http://api.realmroyale.com/realmapi.svc/getLeaderboardJSON/{devId}/{signature}/{session}/{timestamp}/{queue}/{ranking_criteria}
 
 ### Get Match IDs By Queue
-/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{queue}/{date}/{hour}
+>/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{queue}/{date}/{hour}
 
 http://api.realmroyale.com/realmapi.svc/getMatchIDsByQueueJSON/{devId}/{signature}/{session}/{timestamp}/{queue}/{date}/{hour}
 
 ### Get Match Details
-/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{matchId}
+>/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{matchId}
 
 http://api.realmroyale.com/realmapi.svc/getMatchDetailsJSON/{devId}/{signature}/{session}/{timestamp}/{matchId}

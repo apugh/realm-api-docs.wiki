@@ -129,7 +129,7 @@ This was a successful test with the following parameters added: developer: 1004 
 # APIs
 
 ### Get Player
->/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/hirez
+>/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/hirez<br/>Returns basic player information
 
 http://api.realmroyale.com/realmapi.svc/getPlayerJSON/{devId}/{signature}/{session_id}/{timestamp}/{player}/hirez
 
@@ -139,7 +139,7 @@ http://api.realmroyale.com/realmapi.svc/getPlayerJSON/{devId}/{signature}/{sessi
 http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/{devId}/{signature}/{session_id}/{timestamp}/{player}
 
 ### Get Player Match History
->/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}
+>/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns high level data regarding matches played in the past 30 days. Limited to the 50 most recent matches.
 
 http://api.realmroyale.com/realmapi.svc/getPlayerMatchHistoryJSON/{devId}/{signature}/{session_id}/{timestamp}/{player}
 

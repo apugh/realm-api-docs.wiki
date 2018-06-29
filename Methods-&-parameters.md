@@ -77,7 +77,7 @@ The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#s
 
 **Response**: TEXT PLAIN
 ````
-RealmAPI (ver 1.0.0.0) [PATCH - OB3] - Ping successful. Server Date:6/28/2018 1:26:12 AM
+RealmAPI (ver 1.0.0.0) [PATCH - 0.3.225.0] - Ping successful. Server Date:6/28/2018 1:26:12 AM
 ````
 ***
 ### Test Session

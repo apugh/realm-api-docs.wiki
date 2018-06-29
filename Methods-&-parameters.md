@@ -67,7 +67,7 @@ The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#s
 
 **Response**: TEXT PLAIN
 ````
-RealmAPI (ver 1.0.0.0) [PATCH - ] - Ping successful. Server Date:6/28/2018 1:26:12 AM
+RealmAPI (ver 1.0.0.0) [PATCH - OB3] - Ping successful. Server Date:6/28/2018 1:26:12 AM
 ````
 ***
 ### Test Session
@@ -158,13 +158,13 @@ This was a successful test with the following parameters added: developer: 1004 
 **Response**: JSON
 ``` json
 {
-	"Active_Sessions": 1,
+	"Active_Sessions": 9,
 	"Concurrent_Sessions": 50,
 	"Request_Limit_Daily": 7500,
 	"Session_Cap": 500,
 	"Session_Time_Limit": 15,
-	"Total_Requests_Today": 9,
-	"Total_Sessions_Today": 7,
+	"Total_Requests_Today": 51,
+	"Total_Sessions_Today": 29,
 	"ret_msg": null
 }
 ```

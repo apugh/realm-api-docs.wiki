@@ -39,7 +39,7 @@ class RealmAPI:
 		uri = "{0}/testsessionjson/{1}/{2}/{3}/{4}".format (self.baseEndpoint, self.devId, self.generateSignature ("testsession"), session, self.getTimeStamp ())
 		testSessionJSON = self.__httpRequest__ (uri)
 		return testSessionJSON
-    def getDataUsed (self):
+	def getDataUsed (self):
 		uri = "{0}/getdatausedjson/{1}/{2}/{3}/{4}".format (self.baseEndpoint, self.devId, self.generateSignature ("getdataused"), self.sessionId, self.getTimeStamp ())
 		getDataUsedJSON = self.__httpRequest__ (uri)
 		return getDataUsedJSON

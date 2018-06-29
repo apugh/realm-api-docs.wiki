@@ -1,7 +1,7 @@
 # Connectivity
 
 ### Create Session
->/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}<br/>A required step to Authenticate the developerId/signature for further API use.
+><i>/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}<br/>A required step to Authenticate the developerId/signature for further API use.</i>
 
 <table>
 	<tr>
@@ -58,7 +58,7 @@ The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#s
 ```
 ***
 ### Ping
->/**ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.
+><i>/**ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.</i>
 <table>
 	<tr>
 		<th> Parameter </th>
@@ -81,7 +81,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - OB3] - Ping successful. Server Date:6/28/2018 1:
 ````
 ***
 ### Test Session
->/**testsession**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}<br/>A means of validating that a session is established.
+><i>/**testsession**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}<br/>A means of validating that a session is established.</i>
 <table>
 	<tr>
 		<th> Parameter </th>
@@ -126,7 +126,7 @@ This was a successful test with the following parameters added: developer: 1004 
 # APIs
 
 ### Get Data Used
->/**GetDataUsed**[ResponseFormat]/{devID}/{signature}/{session_Id}/{timestamp}<br/>Returns API Developer daily usage limits and the current status against those limits.
+><i>/**GetDataUsed**[ResponseFormat]/{devID}/{signature}/{session_Id}/{timestamp}<br/>Returns API Developer daily usage limits and the current status against those limits.</i>
 
 <table>
 	<tr>
@@ -182,7 +182,7 @@ This was a successful test with the following parameters added: developer: 1004 
 
 
 ### Get Player
->/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}<br/>Returns basic player information
+><i>/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}<br/>Returns basic player information.</i>
 
 <table>
 	<tr>
@@ -245,7 +245,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 
 ### Get Player Stats
->/**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns player stats for each [match_queue_id (solo 474, duo 475, quad 476), class (Warrior, Hunter, Mage, Engineer, Assassin)] combination. <b>average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
+><i>/**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns player stats for each [match_queue_id (solo 474, duo 475, quad 476), class (Warrior, Hunter, Mage, Engineer, Assassin)] combination. <b>average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.</i>
 
 <table>
 	<tr>
@@ -370,7 +370,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Player Status
->/**getPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns player online/offline status.
+><i>/**getPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns player online/offline status.</i>
 
 <table>
 	<tr>
@@ -424,7 +424,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Player Match History
->/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns high level data regarding matches played in the past 30 days. Limited to the 50 most recent matches.
+><i>/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns high level data regarding matches played in the past 30 days. Limited to the 50 most recent matches.</i>
 
 <table>
 	<tr>
@@ -505,7 +505,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 
 ### Get Leaderboard
->/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}<br/>Returns leaderboard information for a particular queue.
+><i>/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}<br/>Returns leaderboard information for a particular queue.</i>
 
 <table>
 	<tr>
@@ -578,7 +578,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Match IDs By Queue
->/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}<br/>Returns all matchID values for a queue for a particular timeframe.
+><i>/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}<br/>Returns all matchID values for a queue for a particular timeframe.</i>
 
 <table>
 	<tr>
@@ -639,7 +639,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Match Details
->/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}<br/>Returns end of match stats for a particular match. <b>Intra-match stats aren't available</b>.
+><i>/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}<br/>Returns end of match stats for a particular match. <b>Intra-match stats aren't available</b>.</i>
 
 <table>
 	<tr>

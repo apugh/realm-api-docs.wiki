@@ -83,7 +83,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 	</tr>
 	<tr>
 		<td> session_id </td>
-		<td> A valid session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
 		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
 	</tr>
 	<tr>
@@ -137,7 +137,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 	</tr>
 	<tr>
 		<td> session </td>
-		<td> A valid session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
 		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
 	</tr>
 	<tr>
@@ -186,7 +186,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 	</tr>
 	<tr>
 		<td> session </td>
-		<td> A valid session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
 		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
 	</tr>
 	<tr>
@@ -257,7 +257,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - 0.3.225.0] - Ping successful. Server Date:6/28/2
 	</tr>
 	<tr>
 		<td> session_id </td>
-		<td> A valid session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
 		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
 	</tr>
 	<tr>
@@ -303,7 +303,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> session_id </td>
-		<td> A valid session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
 		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
 	</tr>
 	<tr>
@@ -491,7 +491,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> session_id </td>
-		<td> A valid session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
 		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
 	</tr>
 	<tr>
@@ -545,7 +545,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> session_id </td>
-		<td> A valid session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
 		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
 	</tr>
 	<tr>
@@ -626,7 +626,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> session_id </td>
-		<td> A valid session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
 		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
 	</tr>
 	<tr>
@@ -699,7 +699,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> session_id </td>
-		<td> A valid session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
 		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
 	</tr>
 	<tr>
@@ -760,7 +760,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> session_id </td>
-		<td> A valid session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
 		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
 	</tr>
 	<tr>

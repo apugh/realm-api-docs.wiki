@@ -12,14 +12,14 @@ The process of obtaining credentials should be a one-time activity.
 Here are the credentials for a sample account:
 
 <table>
-  <tr>
-    <th> DevId </th>
-    <th> AuthKey </th>
-  </tr>
-  <tr>
-    <td> 1004 </td>
-    <td> 23DF3C7E9BD14D84BF892AD206B6755C </td>
-  </tr>
+	<tr>
+		<th> DevId </th>
+		<th> AuthKey </th>
+	</tr>
+	<tr>
+		<td> 1004 </td>
+		<td> 23DF3C7E9BD14D84BF892AD206B6755C </td>
+	</tr>
 </table>
 
 Use your personal credentials to access the api via a Representational State Transfer (REST) web service hosted at http://api.realmroyale.com.
@@ -30,26 +30,26 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
 ><i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i>
 
 <table>
-  <tr>
-    <th>  </th>
-    <th> Description </th>
-    <th> Example </th>
-  </tr>
-  <tr>
-    <td> BaseURLEndpoint </td>
-    <td> The url format for calling a method from the api </td>
-    <td> http://api.realmroyale.com/realmapi.svc </td>
-  </tr>
-  <tr>
-    <td> MethodPattern </td>
-    <td> The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML). </td>
-    <td> /createsessionJSON </td>
-  </tr>
-  <tr>
-    <td> Params </td>
-    <td> The method params </td>
-    <td> /{devID}/{signature}/{timestamp} </td>
-  </tr>
+	<tr>
+		<th>  </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> BaseURLEndpoint </td>
+		<td> The url format for calling a method from the api </td>
+		<td> http://api.realmroyale.com/realmapi.svc </td>
+	</tr>
+	<tr>
+		<td> MethodPattern </td>
+		<td> The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML). </td>
+		<td> /createsessionJSON </td>
+	</tr>
+	<tr>
+		<td> Params </td>
+		<td> The method params </td>
+		<td> /{devID}/{signature}/{timestamp} </td>
+	</tr>
 </table>
 
 ##### URI example: http://api.realmroyale.com/realmapi.svc/createsessionjson/{devID}/{signature}/{timestamp}
@@ -137,32 +137,32 @@ timeStamp = getTimeStamp ()
 To throttle API Developer access various limits have been setup to prevent over use of the API (either intentional, more likely unintentional “over use”).
 
 <table>
-  <tr>
-    <th> Concurrent Sessions </th>
-    <th> Daily Sessions </th>
-    <th> Session Time </th>
-    <th> Daily Request </th>
-  </tr>
-  <tr>
-    <td> 50 </td>
-    <td> 500 </td>
-    <td> 15 minutes </td>
-    <td> 7500 </td>
-  </tr>
+	<tr>
+		<th> Concurrent Sessions </th>
+		<th> Daily Sessions </th>
+		<th> Session Time </th>
+		<th> Daily Request </th>
+	</tr>
+	<tr>
+		<td> 50 </td>
+		<td> 500 </td>
+		<td> 15 minutes </td>
+		<td> 7500 </td>
+	</tr>
 </table>
 
 ## Request Endpoint
 To retrieve all information from the Realm Royale API, you will need to append all requests to the Realm Royale API endpoint, and all requests must begin with the method you're wanting to access concatenated with the response type you're wanting.
    
 <table>
-  <tr>
-    <th> PC </th>
-    <th> PS4 </th>
-    <th> XBOX </th>
-  </tr>
-  <tr>
-    <td> http://api.realmroyale.com/realmapi.svc </td>
-    <td> No yet </td>
-    <td> No yet </td>
-  </tr>
+	<tr>
+		<th> PC </th>
+		<th> PS4 </th>
+		<th> XBOX </th>
+	</tr>
+	<tr>
+		<td> http://api.realmroyale.com/realmapi.svc </td>
+		<td> No yet </td>
+		<td> No yet </td>
+	</tr>
 </table>

@@ -4,7 +4,7 @@ To register to become developer, go [here](https://fs12.formsite.com/HiRez/form4
 If your application is accepted you will receive custom credentials to access the API.
 
 ## Credentials
-To access the APIs you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).
+>To access the API you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).
 
 The process of obtaining credentials should be a one-time activity.
 

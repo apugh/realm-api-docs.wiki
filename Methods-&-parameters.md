@@ -400,7 +400,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerStatusJSON/1004/7eb731fd427f950cd89b5a993decd9cb/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
+**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerStatusJSON/1004/7eb731fd427f950cd89b5a993decd9cb/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero
 
 **Response**: JSON
 ```json

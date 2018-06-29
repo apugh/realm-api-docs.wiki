@@ -67,7 +67,7 @@ Each session only lasts for 15 minutes and must be recreated afterward.
 
 Actually the authKey isn't passed directly, but instead embedded and hashed in another parameter (signature).
 
-It's a combination of devID, authKey, method (without the response type), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
+It's a combination of devID, authKey, method (without the response format), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
 
 ##### C# Sample:
 ```csharp

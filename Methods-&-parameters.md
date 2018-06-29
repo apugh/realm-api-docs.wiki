@@ -1,7 +1,7 @@
 # Connectivity
 
 ### Create Session
-><i>/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}<br/>A required step to Authenticate the developerId/signature for further API use.</i>
+><i>/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}</i><br/>A required step to Authenticate the developerId/signature for further API use.
 
 <table>
 	<tr>
@@ -81,7 +81,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - OB3] - Ping successful. Server Date:6/28/2018 1:
 ````
 ***
 ### Test Session
-><i>/**testsession**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}<br/>A means of validating that a session is established.</i>
+><i>/**testsession**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}</i><br/>A means of validating that a session is established.
 <table>
 	<tr>
 		<th> Parameter </th>
@@ -126,7 +126,7 @@ This was a successful test with the following parameters added: developer: 1004 
 # APIs
 
 ### Get Data Used
-><i>/**GetDataUsed**[ResponseFormat]/{devID}/{signature}/{session_Id}/{timestamp}<br/>Returns API Developer daily usage limits and the current status against those limits.</i>
+><i>/**GetDataUsed**[ResponseFormat]/{devID}/{signature}/{session_Id}/{timestamp}</i><br/>Returns API Developer daily usage limits and the current status against those limits.
 
 <table>
 	<tr>
@@ -182,7 +182,7 @@ This was a successful test with the following parameters added: developer: 1004 
 
 
 ### Get Player
-><i>/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}<br/>Returns basic player information.</i>
+><i>/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}</i><br/>Returns basic player information.
 
 <table>
 	<tr>
@@ -245,7 +245,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 
 ### Get Player Stats
-><i>/**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns player stats for each [match_queue_id (solo 474, duo 475, quad 476), class (Warrior, Hunter, Mage, Engineer, Assassin)] combination. <b>average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.</i>
+><i>/**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player stats for each [match_queue_id (solo 474, duo 475, quad 476), class (Warrior, Hunter, Mage, Engineer, Assassin)] combination. <b>average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
 
 <table>
 	<tr>
@@ -370,7 +370,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Player Status
-><i>/**getPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns player online/offline status.</i>
+><i>/**getPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player online/offline status.
 
 <table>
 	<tr>
@@ -424,7 +424,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Player Match History
-><i>/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns high level data regarding matches played in the past 30 days. Limited to the 50 most recent matches.</i>
+><i>/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns high level data regarding matches played in the past 30 days. Limited to the 50 most recent matches.
 
 <table>
 	<tr>
@@ -505,7 +505,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 
 ### Get Leaderboard
-><i>/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}<br/>Returns leaderboard information for a particular queue.</i>
+><i>/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}</i><br/>Returns leaderboard information for a particular queue.
 
 <table>
 	<tr>
@@ -578,7 +578,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Match IDs By Queue
-><i>/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}<br/>Returns all matchID values for a queue for a particular timeframe.</i>
+><i>/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}</i><br/>Returns all matchID values for a queue for a particular timeframe.
 
 <table>
 	<tr>
@@ -639,7 +639,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Match Details
-><i>/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}<br/>Returns end of match stats for a particular match. <b>Intra-match stats aren't available</b>.</i>
+><i>/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}</i><br/>Returns end of match stats for a particular match. <b>Intra-match stats aren't available</b>.
 
 <table>
 	<tr>

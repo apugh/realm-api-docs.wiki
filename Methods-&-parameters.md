@@ -21,7 +21,7 @@
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "createsession" method </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "createsession" method </td>
 		<td> de9a8114c56e02abd057a0f2d9671b7d </td>
 	</tr>
 	<tr>
@@ -100,7 +100,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - 0.3.225.0] - Ping successful. Server Date:6/28/2
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "testsession" method </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "testsession" method </td>
 		<td> 776593aeca54002ea815a1b6ea4c7c7e </td>
 	</tr>
 	<tr>
@@ -146,7 +146,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getdataused" method </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "getdataused" method </td>
 		<td> 373607841571123d501d6febfb43d5e7 </td>
 	</tr>
 	<tr>
@@ -202,7 +202,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getplayer" method </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "getplayer" method </td>
 		<td> b2dbe06013c94040b739775776c780a6 </td>
 	</tr>
 	<tr>
@@ -265,7 +265,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getplayerstats" method </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "getplayerstats" method </td>
 		<td> f7bd9ee8e379d848bee953f64e3848c3 </td>
 	</tr>
 	<tr>
@@ -390,7 +390,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getplayerstatus" method </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "getplayerstatus" method </td>
 		<td> 7eb731fd427f950cd89b5a993decd9cb </td>
 	</tr>
 	<tr>
@@ -444,7 +444,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getplayermatchhistory" method </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "getplayermatchhistory" method </td>
 		<td> 0eae1e63636000af32bf350606d8f0cf </td>
 	</tr>
 	<tr>
@@ -525,7 +525,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getleaderboard" method </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "getleaderboard" method </td>
 		<td> ed37a2923b453df1d90f3c3b821da12d </td>
 	</tr>
 	<tr>
@@ -598,7 +598,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getmatchidsbyqueue" method </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "getmatchidsbyqueue" method </td>
 		<td> f5710889f18d346e6a8924fba9866074 </td>
 	</tr>
 	<tr>
@@ -659,7 +659,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> signature </td>
-		<td> The signature of "getmatchdetails" method </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of "getmatchdetails" method </td>
 		<td> 5a20182894eff801b627cfe89681f6ac </td>
 	</tr>
 	<tr>

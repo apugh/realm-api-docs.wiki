@@ -27,7 +27,7 @@
 
 + [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
 
-+ [Get Data Used](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-data-used]
++ [Get Data Used](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-data-used)
 
 + [Get Leaderboard](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-leaderboard)
 

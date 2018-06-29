@@ -111,6 +111,104 @@ The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#s
 }
 ```
 ***
+### Get Hi-Rez Server Status
+><i>/**GetHiRezServerStatus**[ResponseFormat]/{devID}/{signature}/{session}/{timestamp}</i><br/>Returns UP/DOWN status for the primary game/platform environments. Data is cached once a minute.
+
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetHiRezServerStatus"</b> method </td>
+		<td> f44fe20c2678a76d0eb861b071cacc2f</td>
+	</tr>
+	<tr>
+		<td> session </td>
+		<td> A valid session_id </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
+		<td> 20180628012612 </td>
+	</tr>
+</table>
+
+<br/><br/>
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetHiRezServerStatusJSON/1004/f44fe20c2678a76d0eb861b071cacc2f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
+
+**Response**: JSON
+``` json
+{    
+	"entry_datetime": "2018-06-29 14:31:35.315",
+	"status": "UP",
+	"version": "0.3.225.0",
+	"ret_msg": null
+}
+```
+***
+### Get Patch Info
+><i>/**GetPatchInfo**[ResponseFormat]/{devID}/{signature}/{session}/{timestamp}</i><br/>Returns information about current deployed patch. Currently, this information only includes patch version.
+
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetHiRezServerStatus"</b> method </td>
+		<td> a4b47cbe1a5f9488c2ba760c50f30cf1 </td>
+	</tr>
+	<tr>
+		<td> session </td>
+		<td> A valid session_id </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
+		<td> 20180628012612 </td>
+	</tr>
+</table>
+
+<br/><br/>
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPatchInfoJSON/1004/a4b47cbe1a5f9488c2ba760c50f30cf1/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
+
+**Response**: JSON
+``` json
+{    	
+	"version": "0.3.225.0",
+	"version_id": 196833,
+	"version_code":  "OB3",
+	"ret_msg": null
+}
+```
+***
 ### Ping
 ><i>/**Ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.</i>
 <table>

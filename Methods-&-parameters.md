@@ -16,7 +16,7 @@
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your application request </td>
+		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -26,7 +26,7 @@
 	</tr>
 	<tr>
 		<td> timestamp </td>
-		<td> The current timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
 		<td> 20180628012612 </td>
 	</tr>
 </table>
@@ -95,7 +95,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - 0.3.225.0] - Ping successful. Server Date:6/28/2
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your application request </td>
+		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -110,7 +110,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - 0.3.225.0] - Ping successful. Server Date:6/28/2
 	</tr>
 	<tr>
 		<td> timestamp </td>
-		<td> The current timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
 		<td> 20180628012612 </td>
 	</tr>
 </table>
@@ -141,7 +141,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your application request </td>
+		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -156,7 +156,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> timestamp </td>
-		<td> The current timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
 		<td> 20180628012612 </td>
 	</tr>
 </table>
@@ -197,7 +197,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your application request </td>
+		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -212,7 +212,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> timestamp </td>
-		<td> The current timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
 		<td> 20180628012612 </td>
 	</tr>
 	<tr>
@@ -260,7 +260,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your application request </td>
+		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -275,7 +275,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> timestamp </td>
-		<td> The current timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
 		<td> 20180628012612 </td>
 	</tr>
 	<tr>
@@ -385,7 +385,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your application request </td>
+		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -400,7 +400,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> timestamp </td>
-		<td> The current timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
 		<td> 20180628012612 </td>
 	</tr>
 	<tr>
@@ -439,7 +439,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your application request </td>
+		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -454,7 +454,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> timestamp </td>
-		<td> The current timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
 		<td> 20180628012612 </td>
 	</tr>
 	<tr>
@@ -520,7 +520,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your application request </td>
+		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -535,7 +535,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> timestamp </td>
-		<td> The current timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
 		<td> 20180628012612 </td>
 	</tr>
 	<tr>
@@ -593,7 +593,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your application request </td>
+		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -608,7 +608,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> timestamp </td>
-		<td> The current timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
 		<td> 20180628012612 </td>
 	</tr>
 	<tr>
@@ -654,7 +654,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your application request </td>
+		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -669,7 +669,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> timestamp </td>
-		<td> The current timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
 		<td> 20180628012612 </td>
 	</tr>
 	<tr>

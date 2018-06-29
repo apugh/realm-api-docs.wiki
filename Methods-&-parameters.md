@@ -648,10 +648,10 @@ This was a successful test with the following parameters added: developer: 1004 
           "damage_mitigated": 450,
           "class_name": "Warrior",
           "class_id": 2594,
-          "damage_done_in_hand", 1231,
-          "mines_wards_placed", 96,
-          "earned_xp", 27100,
-          "earned_tokens", 177
+          "damage_done_in_hand": 1231,
+          "mines_wards_placed": 96,
+          "earned_xp": 27100,
+          "earned_tokens": 177
        }],  
     }],     
 }

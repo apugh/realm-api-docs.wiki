@@ -119,7 +119,7 @@ This was a successful test with the following parameters added: developer: 1004 
 # APIs
 
 ### Get Player
->/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/hirez<br/>Returns basic player information
+>/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}<br/>Returns basic player information
 
 <table>
   <tr>

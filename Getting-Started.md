@@ -104,7 +104,7 @@ signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD20
 ```
 
 ## Timestamp
-><i>The current UTC timestamp formatted to 'YYYYMMDDHHmmss'.</i>
+><i>The current UTC timestamp formatted to '``YYYYMMDDHHmmss``'.</i>
 
 ##### C# Sample:
 ```csharp

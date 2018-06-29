@@ -359,7 +359,60 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
+### Get Player Status
+>/**getPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns player online/offline status.
 
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> Your devID from your application request </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The signature of "getplayerstatus" method </td>
+		<td> 7eb731fd427f950cd89b5a993decd9cb </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid session_id </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current timestamp </td>
+		<td> 20180628012612 </td>
+	</tr>
+	<tr>
+		<td> player </td>
+		<td> playerId </td>
+		<td> 123 </td>
+	</tr>
+</table>
+
+**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerStatusJSON/1004/7eb731fd427f950cd89b5a993decd9cb/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
+
+**Response**: JSON
+```json
+{
+	"match_id": 1181882,
+	"personal_status_message": null,
+	"status_id": 3,
+	"status": "In Game",          
+	"ret_msg": null
+}
+```
+***
 ### Get Player Match History
 >/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}<br/>Returns high level data regarding matches played in the past 30 days. Limited to the 50 most recent matches.
 

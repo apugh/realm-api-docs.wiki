@@ -4,9 +4,7 @@ To register to become developer, go [here](https://fs12.formsite.com/HiRez/form4
 If your application is accepted you will receive custom credentials to access the API.
 
 ## Credentials
-><i>To access the API you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).</i>
-
-The process of [obtaining credentials](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#registration) should be a one-time activity.
+><i>To access the API you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey). The process of [obtaining credentials](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#registration) should be a one-time activity.</i>
 
 
 Here are the credentials for a sample account:

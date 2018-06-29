@@ -65,6 +65,8 @@ Once you obtain a SessionId, you will pass it to other methods for authenticatio
 Each session only lasts for 15 minutes and must be recreated afterward.
 
 ## Signature
+>A MD5 hash of (devID + method + authKey + timestamp)
+
 Actually the authKey isn't passed directly, but instead embedded and hashed in another parameter (signature).
 
 It's a combination of devID, authKey, method (without the response type), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
@@ -98,8 +100,8 @@ var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892
 ##### Python Sample:
 ```python
 from hashlib import md5 as getMD5Hash
-def __encode__ (string: str, encodeType: str = "utf-8"):
-	return str (string).encode (encodeType)
+def __encode__ (_input, encodeType: str = "utf-8"):
+	return str (_input).encode (encodeType)
 def generateSignature (devId, method, authKey, timestamp):
 	return getMD5Hash (__encode__ (devId) + __encode__ (method) + __encode__ (authKey) + __encode__ (timestamp)).hexdigest ()
 signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());

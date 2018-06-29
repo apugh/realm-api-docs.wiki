@@ -1,10 +1,9 @@
 ## Registration
->To register to become developer, go [here](https://fs12.formsite.com/HiRez/form48/secure_index.html) to register.
-
+To register to become developer, go [here](https://fs12.formsite.com/HiRez/form48/secure_index.html) to register.
 If your application is accepted you will receive custom credentials to access the API.
 
 ## Credentials
->To access the APIs you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).
+To access the APIs you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).
 
 The process of obtaining credentials should be a one-time activity.
 
@@ -66,7 +65,7 @@ Once you obtain a SessionId, you will pass it to other methods for authenticatio
 Each session only lasts for 15 minutes and must be recreated afterward.
 
 ## Signature
->Actually the authKey isn't passed directly, but instead embedded and hashed in another parameter (signature).
+Actually the authKey isn't passed directly, but instead embedded and hashed in another parameter (signature).
 
 It's a combination of devID, authKey, method (without the response type), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
 
@@ -135,7 +134,7 @@ timeStamp = getTimeStamp ()
 ```
 
 ## API Access Limits
->To throttle API Developer access various limits have been setup to prevent over use of the API (either intentional, more likely unintentional “over use”).
+To throttle API Developer access various limits have been setup to prevent over use of the API (either intentional, more likely unintentional “over use”).
 
 <table>
   <tr>
@@ -153,7 +152,7 @@ timeStamp = getTimeStamp ()
 </table>
 
 ## Request Endpoint
->To retrieve all information from the Realm Royale API, you will need to append all requests to the Realm Royale API endpoint, and all requests must begin with the method you're wanting to access concatenated with the response type you're wanting.
+To retrieve all information from the Realm Royale API, you will need to append all requests to the Realm Royale API endpoint, and all requests must begin with the method you're wanting to access concatenated with the response type you're wanting.
    
 <table>
   <tr>

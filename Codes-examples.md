@@ -52,14 +52,14 @@ class RealmAPI:
 		uri = "{0}/getplayerstatsjson/{1}/{2}/{3}/{4}/{5}".format (self.baseEndpoint, self.devId, self.generateSignature ("getplayerstats"), self.sessionId, self.getTimeStamp (), player)
 		getPlayerStatsJSON = self.__httpRequest__ (uri)
 		return getPlayerStatsJSON
-	def getPlayerMatchHistory (self, player):
-		uri = "{0}/getplayermatchhistoryjson/{1}/{2}/{3}/{4}/{5}".format (self.baseEndpoint, self.devId, self.generateSignature ("getplayermatchhistory"), self.sessionId, self.getTimeStamp (), player)
-		getPlayerMatchHistoryJSON = self.__httpRequest__ (uri)
-		return getPlayerMatchHistoryJSON
 	def getPlayerStatus (self, player):
 		uri = "{0}/getplayerstatusjson/{1}/{2}/{3}/{4}/{5}".format (self.baseEndpoint, self.devId, self.generateSignature ("getplayerstatus"), self.sessionId, self.getTimeStamp (), player)
 		getPlayerStatusJSON = self.__httpRequest__ (uri)
 		return getPlayerStatusJSON
+	def getPlayerMatchHistory (self, player):
+		uri = "{0}/getplayermatchhistoryjson/{1}/{2}/{3}/{4}/{5}".format (self.baseEndpoint, self.devId, self.generateSignature ("getplayermatchhistory"), self.sessionId, self.getTimeStamp (), player)
+		getPlayerMatchHistoryJSON = self.__httpRequest__ (uri)
+		return getPlayerMatchHistoryJSON
 
 realmAPI = RealmAPI (devId=1004, authKey="23DF3C7E9BD14D84BF892AD206B6755C")
 realmAPI.createSession ()

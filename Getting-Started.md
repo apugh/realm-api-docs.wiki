@@ -4,7 +4,7 @@ To register to become developer, go [here](https://fs12.formsite.com/HiRez/form4
 If your application is accepted you will receive custom credentials to access the API.
 
 ## Credentials
->To access the API you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).
+><i>To access the API you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey).</i>
 
 The process of obtaining credentials should be a one-time activity.
 
@@ -54,7 +54,7 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
 
 ##### URI example: http://api.realmroyale.com/realmapi.svc/CreateSessionJSON/{devID}/{signature}/{timestamp}
 ## Sessions
->To begin using the API, you will first need to establish a valid Session.
+><i>To begin using the API, you will first need to establish a valid Session.</i>
 
 To do so you will start a session (via the [CreateSession](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method) and receive a <i>session_id</i>. Sessions are used for authentication, security, monitoring, and throttling.
 
@@ -63,7 +63,7 @@ Once you obtain a <i>session_id</i>, you will pass it to other methods for authe
 Each session only lasts for 15 minutes and must be recreated afterward.
 
 ## Signature
->A MD5 hash of (devID + method + authKey + timestamp)
+><i>A MD5 hash of (devID + method + authKey + timestamp)</i>
 
 Actually the authKey isn't passed directly, but instead embedded and hashed in another parameter (signature).
 
@@ -106,7 +106,7 @@ signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD20
 ```
 
 ## Timestamp
->The current UTC timestamp formatted to 'YYYYMMDDHHmmss'.
+><i>The current UTC timestamp formatted to 'YYYYMMDDHHmmss'.</i>
 
 ##### C# Sample:
 ```csharp

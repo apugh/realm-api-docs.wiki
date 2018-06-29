@@ -3,6 +3,12 @@
 
 The purpose of this document is to provide Realm Royale API Developers with the necessary information to access and utilize the API methods.
 
+### About the game
+
+<b>Realm Royale</b> is a battle royale video game developed by [Hi-Rez Studios](https://www.hirezstudios.com "Hi-Rez Studios"). This game is a spin-off of [Paladins](https://paladins.gamepedia.com/Paladins "Paladins"), another game from the same developers.
+
+The game is currently in its alpha stage. The game is available for download through Steam: [Realm Royale Steam Store](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Steam").
+
 # Contributing
 
 Needlsess to say, this Wiki is open to users' contributions.

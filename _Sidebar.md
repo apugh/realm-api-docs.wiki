@@ -19,7 +19,7 @@
 
 + [API Access Limit](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#api-access-limits)
 
-+ [Request Endpoint](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#request-endpoint)
++ [Platform Endpoint Base URLs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started/_edit#platform-endpoint-base-urls)
 
 [Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#contents)
 

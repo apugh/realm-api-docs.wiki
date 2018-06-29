@@ -116,6 +116,62 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 # APIs
 
+### Get Data Used
+>/**GetDataUsed**[ResponseFormat]/{devID}/{signature}/{session_Id}/{timestamp}<br/>Get your current API usage statistics.
+
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> Your devID from your application request </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The signature of "createsession" method </td>
+		<td> c332691773af33948c9ddb12e5fb444f </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid session_id </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current timestamp </td>
+		<td> 20180628012612 </td>
+	</tr>
+</table>
+
+<br/><br/>
+**Request**: http://api.realmroyale.com/realmapi.svc/getdatausedjson/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
+
+
+**Response**: JSON
+``` json
+{
+	"Active_Sessions": 1,
+	"Concurrent_Sessions": 50,
+	"Request_Limit_Daily": 7500,
+	"Session_Cap": 500,
+	"Session_Time_Limit": 15,
+	"Total_Requests_Today": 9,
+	"Total_Sessions_Today": 7,
+	"ret_msg": null
+}
+```
+***
+
+
 ### Get Player
 >/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}<br/>Returns basic player information
 

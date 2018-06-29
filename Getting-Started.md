@@ -54,7 +54,7 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
 ## Sessions
 ><i>To begin using the API, you will first need to establish a valid Session.</i>
 
-To do so you will start a session (via the [CreateSession](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method) and receive a <i>session_id</i>. Sessions are used for authentication, security, monitoring, and throttling.
+To do so you will start a session (via the [``CreateSession``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method) and receive a <i>session_id</i>. Sessions are used for authentication, security, monitoring, and throttling.
 
 Once you obtain a <i>session_id</i>, you will pass it to other methods for authentication.
 
@@ -65,7 +65,7 @@ Each session only lasts for 15 minutes and must be recreated afterward.
 
 Actually the authKey isn't passed directly, but instead embedded and hashed in another parameter (signature).
 
-It's a combination of devID, authKey, method (without the response format), and the [Timestamp](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
+It's a combination of devID, authKey, method (without the response format), and the [``Timestamp``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
 
 ##### C# Sample:
 ```csharp

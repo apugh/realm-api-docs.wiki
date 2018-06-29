@@ -1,5 +1,5 @@
 # **THIS DOCUMENTATION WILL CONSUME A JSON RESPONSE.**
-# Contents
+### Table of the contents
 1. [Create Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session)
 2. [Ping](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ping)
 3. [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
@@ -9,7 +9,6 @@
 7. [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
 8. [Get Player Match History](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history)
 9. [Get Player Stats](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-stats)
-
 
 # Connectivity
 

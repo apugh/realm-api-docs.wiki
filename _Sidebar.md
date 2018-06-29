@@ -27,6 +27,10 @@
 
 	+ [Get Data Used](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-data-used)
 
+	+ [Get Hi-Rez Server Status](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-hi-rez-server-status)
+
+	+ [Get Patch Info](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-patch-info)
+
 	+ [Ping](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ping)
 
 	+ [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)

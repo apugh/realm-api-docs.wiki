@@ -270,7 +270,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> player </td>
-		<td> playerId </td>
+		<td> playerId (int) or playerName (string) </td>
 		<td> 123 </td>
 	</tr>
 </table>
@@ -395,8 +395,8 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> player </td>
-		<td> playerId </td>
-		<td> 123 </td>
+		<td> playerId (int) or playerName (string) </td>
+		<td> RealmHero </td>
 	</tr>
 </table>
 
@@ -449,7 +449,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> player </td>
-		<td> playerId </td>
+		<td> playerId (int) </td>
 		<td> 123 </td>
 	</tr>
 </table>

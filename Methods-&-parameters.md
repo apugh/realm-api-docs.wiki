@@ -1,7 +1,7 @@
 # Connectivity
 
 ### Create Session
-><i>/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}</i><br/>A required step to Authenticate the developerId/signature for further API use.
+><i>/**CreateSession**[ResponseFormat]/{devID}/{signature}/{timestamp}</i><br/>A required step to Authenticate the developerId/signature for further API use.
 
 <table>
 	<tr>
@@ -58,7 +58,7 @@ The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#s
 ```
 ***
 ### Ping
-><i>/**ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.</i>
+><i>/**Ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.</i>
 <table>
 	<tr>
 		<th> Parameter </th>
@@ -73,7 +73,7 @@ The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#s
 </table>
 <br/><br/>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/pingjson
+**Request**: http://api.realmroyale.com/realmapi.svc/PingJSON
 
 **Response**: TEXT PLAIN
 ````
@@ -81,7 +81,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - OB3] - Ping successful. Server Date:6/28/2018 1:
 ````
 ***
 ### Test Session
-><i>/**testsession**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}</i><br/>A means of validating that a session is established.
+><i>/**TestSession**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}</i><br/>A means of validating that a session is established.
 <table>
 	<tr>
 		<th> Parameter </th>
@@ -116,7 +116,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - OB3] - Ping successful. Server Date:6/28/2018 1:
 </table>
 <br/><br/>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/testsessionjson/1004/776593aeca54002ea815a1b6ea4c7c7e/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
+**Request**: http://api.realmroyale.com/realmapi.svc/TestSessionJSON/1004/776593aeca54002ea815a1b6ea4c7c7e/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
 
 **Response**: TEXT PLAIN
 ````
@@ -162,7 +162,7 @@ This was a successful test with the following parameters added: developer: 1004 
 </table>
 
 <br/><br/>
-**Request**: http://api.realmroyale.com/realmapi.svc/getdatausedjson/1004/373607841571123d501d6febfb43d5e7/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
+**Request**: http://api.realmroyale.com/realmapi.svc/GetDataUsedJSON/1004/373607841571123d501d6febfb43d5e7/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
 
 
 **Response**: JSON
@@ -182,7 +182,7 @@ This was a successful test with the following parameters added: developer: 1004 
 
 
 ### Get Player
-><i>/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}</i><br/>Returns basic player information.
+><i>/**GetPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}</i><br/>Returns basic player information.
 
 <table>
 	<tr>
@@ -227,7 +227,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerjson/1004/b2dbe06013c94040b739775776c780a6/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero/hirez
+**Request**: http://api.realmroyale.com/realmapi.svc/GetPlayerJSON/1004/b2dbe06013c94040b739775776c780a6/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero/hirez
 
 **Response**: JSON
 ```json
@@ -245,7 +245,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 
 ### Get Player Stats
-><i>/**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player stats for each [match_queue_id (solo 474, duo 475, quad 476), class (Warrior, Hunter, Mage, Engineer, Assassin)] combination. <b>average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
+><i>/**GetPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player stats for each [match_queue_id (solo 474, duo 475, quad 476), class (Warrior, Hunter, Mage, Engineer, Assassin)] combination. <b>average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
 
 <table>
 	<tr>
@@ -285,7 +285,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/1004/f7bd9ee8e379d848bee953f64e3848c3/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
+**Request**: http://api.realmroyale.com/realmapi.svc/GetPlayerStatsJSON/1004/f7bd9ee8e379d848bee953f64e3848c3/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
 
 **Response**: JSON
 ```json
@@ -370,7 +370,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Player Status
-><i>/**getPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player online/offline status.
+><i>/**GetPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player online/offline status.
 
 <table>
 	<tr>
@@ -410,7 +410,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerStatusJSON/1004/7eb731fd427f950cd89b5a993decd9cb/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero
+**Request**: http://api.realmroyale.com/realmapi.svc/GetPlayerStatusJSON/1004/7eb731fd427f950cd89b5a993decd9cb/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero
 
 **Response**: JSON
 ```json
@@ -424,7 +424,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Player Match History
-><i>/**getPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns high level data regarding matches played in the past 30 days. Limited to the 50 most recent matches.
+><i>/**GetPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns high level data regarding matches played in the past 30 days. Limited to the 50 most recent matches.
 
 <table>
 	<tr>
@@ -464,7 +464,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getPlayerMatchHistoryJSON/1004/0eae1e63636000af32bf350606d8f0cf/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
+**Request**: http://api.realmroyale.com/realmapi.svc/GetPlayerMatchHistoryJSON/1004/0eae1e63636000af32bf350606d8f0cf/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
 
 **Response**: JSON
 ```json
@@ -505,7 +505,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 
 ### Get Leaderboard
-><i>/**getLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}</i><br/>Returns leaderboard information for a particular queue.
+><i>/**GetLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}</i><br/>Returns leaderboard information for a particular queue.
 
 <table>
 	<tr>
@@ -550,7 +550,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getLeaderboardJSON/1004/ed37a2923b453df1d90f3c3b821da12d/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/476/1
+**Request**: http://api.realmroyale.com/realmapi.svc/GetLeaderboardJSON/1004/ed37a2923b453df1d90f3c3b821da12d/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/476/1
 
 **Response**: JSON
 ```json
@@ -578,7 +578,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Match IDs By Queue
-><i>/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}</i><br/>Returns all matchID values for a queue for a particular timeframe.
+><i>/**GetMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}</i><br/>Returns all matchID values for a queue for a particular timeframe.
 
 <table>
 	<tr>
@@ -628,7 +628,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getMatchIDsByQueueJSON/1004/f5710889f18d346e6a8924fba9866074/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/{queue}/{date}/{hour}
+**Request**: http://api.realmroyale.com/realmapi.svc/GetMatchIDsByQueueJSON/1004/f5710889f18d346e6a8924fba9866074/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/{queue}/{date}/{hour}
 
 **Response**: JSON
 ```json
@@ -639,7 +639,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Match Details
-><i>/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}</i><br/>Returns end of match stats for a particular match. <b>Intra-match stats aren't available</b>.
+><i>/**GetMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}</i><br/>Returns end of match stats for a particular match. <b>Intra-match stats aren't available</b>.
 
 <table>
 	<tr>
@@ -674,12 +674,12 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> matchId </td>
-		<td> MATCH ID </td>
+		<td> A valid match_id </td>
 		<td> 1793874 </td>
 	</tr>
 </table>
 
-**Request**: http://api.realmroyale.com/realmapi.svc/getMatchDetailsJSON/1004/5a20182894eff801b627cfe89681f6ac/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/1793874
+**Request**: http://api.realmroyale.com/realmapi.svc/GetMatchDetailsJSON/1004/5a20182894eff801b627cfe89681f6ac/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/1793874
 
 **Response**: JSON
 ```json

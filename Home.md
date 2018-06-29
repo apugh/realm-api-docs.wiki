@@ -1,4 +1,3 @@
-![Realm Royale Game](https://public.boxcloud.com/api/2.0/internal_files/295629250461/versions/311209693773/representations/jpg_paged_2048x2048/content/1.jpg?access_token=1!a3SB9XdHlVr7RGsKThRCAj-HItAYsAUOeObCZTGWQ78c_TemnzjrVbtOwTaHtwKkNvEx88lFQKBB2pBrex6V8MQtU-4-fwYMgVL9ovpQOUuiOP5JO_NroPRhBoZbBqiV5Vm3eDPiqk8DY2jvmxy4Kc6Qqp7eaEA-uRpPP9GaAuXr70kdJj8RwWarT48Jx0QR3n8gd2hk_JsoDqBSezgUciUyE5yMgHz5OWnYQh2unw5x-wlItBeSzHhh_Y6BK_Q4PQ88QITAPGsLH0X2w0a_xYqk1Km3H62tAYGdEzzlIQj2_XS0RRKdtUOSSqq1zNJtKLGk11LF25E62tbIshW6UZwyVem0GI-lXOjWvVzvxMMX59lY2tM_QAGSzWGUS0X9mr-mzEGY9AjelmJoYw..&shared_link=https%3A%2F%2Fhirezstudios.app.box.com%2Fs%2Fs8o9y27h9ptl68dsiazkddgpiru15aoz&box_client_name=box-content-preview&box_client_version=1.46.0)
 # Introduction
 
 The purpose of this document is to provide Realm Royale API Developers with the necessary information to access and utilize the API methods.

@@ -6,31 +6,31 @@
 >/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}<br/>A required step to Authenticate the developerId/signature for further API use.
 
 <table>
-  <tr>
-    <th> Parameter </th>
-    <th> Description </th>
-    <th> Example </th>
-  </tr>
-  <tr>
-    <td> ResponseFormat </td>
-    <td> JSON or XML </td>
-    <td> json </td>
-  </tr>
-  <tr>
-    <td> devID </td>
-    <td> Your devID from your application request </td>
-    <td> 1004 </td>
-  </tr>
-  <tr>
-    <td> signature </td>
-    <td> The signature of "createsession" method </td>
-    <td> c332691773af33948c9ddb12e5fb444f </td>
-  </tr>
-  <tr>
-    <td> timestamp </td>
-    <td> The current timestamp </td>
-    <td> 20180628012612 </td>
-  </tr>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> Your devID from your application request </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The signature of "createsession" method </td>
+		<td> c332691773af33948c9ddb12e5fb444f </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current timestamp </td>
+		<td> 20180628012612 </td>
+	</tr>
 </table>
 
 <br/><br/>
@@ -39,9 +39,9 @@
 **Response**: JSON
 ``` json
 {
-    "ret_msg": "Approved",
-    "session_id": "1465AFCA32DBDB800CEF8C72F296C52C",
-    "timestamp": "6/28/2018 1:26:12 AM"
+	"ret_msg": "Approved",
+	"session_id": "1465AFCA32DBDB800CEF8C72F296C52C",
+	"timestamp": "6/28/2018 1:26:12 AM"
 }
 ```
 
@@ -51,18 +51,16 @@ The [Session](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#s
 >/**ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.
 <br/>
 <table>
-  <tr>
-    <th> Parameter </th>
-    <th> Description </th>
-    <th> Example </th>
-  </tr>
-  <tr>
-  <tr>
-    <td> ResponseFormat </td>
-    <td> JSON or XML </td>
-    <td> json </td>
-  </tr>
-  <tr>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
 </table>
 <br/><br/>
 
@@ -76,36 +74,36 @@ RealmAPI (ver 1.0.0.0) [PATCH - ] - Ping successful. Server Date:6/28/2018 1:26:
 ### Test Session
 >/**testsession**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}<br/>A means of validating that a session is established.
 <table>
-  <tr>
-    <th> Parameter </th>
-    <th> Description </th>
-    <th> Example </th>
-  </tr>
-  <tr>
-    <td> ResponseFormat </td>
-    <td> JSON or XML </td>
-    <td> json </td>
-  </tr>
-  <tr>
-    <td> devID </td>
-    <td> Your devID from your application request </td>
-    <td> 1004 </td>
-  </tr>
-  <tr>
-    <td> signature </td>
-    <td> The signature of "testsession" method </td>
-    <td> c332691773af33948c9ddb12e5fb444f </td>
-  </tr>
-  <tr>
-    <td> session_id </td>
-    <td> A valid session_id </td>
-    <td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
-  </tr>
-  <tr>
-    <td> timestamp </td>
-    <td> The current timestamp </td>
-    <td> 20180628012612 </td>
-  </tr>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> Your devID from your application request </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The signature of "testsession" method </td>
+		<td> c332691773af33948c9ddb12e5fb444f </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid session_id </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current timestamp </td>
+		<td> 20180628012612 </td>
+	</tr>
 </table>
 <br/><br/>
 
@@ -122,46 +120,46 @@ This was a successful test with the following parameters added: developer: 1004 
 >/**getPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}<br/>Returns basic player information
 
 <table>
-  <tr>
-    <th> Parameter </th>
-    <th> Description </th>
-    <th> Example </th>
-  </tr>
-  <tr>
-    <td> ResponseFormat </td>
-    <td> JSON or XML </td>
-    <td> json </td>
-  </tr>
-  <tr>
-    <td> devID </td>
-    <td> Your devID from your application request </td>
-    <td> 1004 </td>
-  </tr>
-  <tr>
-    <td> signature </td>
-    <td> The signature of "getplayer" method </td>
-    <td> c332691773af33948c9ddb12e5fb444f </td>
-  </tr>
-  <tr>
-    <td> session_id </td>
-    <td> A valid session_id </td>
-    <td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
-  </tr>
-  <tr>
-    <td> timestamp </td>
-    <td> The current timestamp </td>
-    <td> 20180628012612 </td>
-  </tr>
-  <tr>
-    <td> player </td>
-    <td> playerId (int), playerName (string) or steamId (int) </td>
-    <td> RealmHero </td>
-  </tr>
-  <tr>
-    <td> platform </td>
-    <td> HIREZ or STEAM </td>
-    <td> hirez </td>
-  </tr>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> Your devID from your application request </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The signature of "getplayer" method </td>
+		<td> c332691773af33948c9ddb12e5fb444f </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid session_id </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current timestamp </td>
+		<td> 20180628012612 </td>
+	</tr>
+	<tr>
+		<td> player </td>
+		<td> playerId (int), playerName (string) or steamId (int) </td>
+		<td> RealmHero </td>
+	</tr>
+	<tr>
+		<td> platform </td>
+		<td> HIREZ or STEAM </td>
+		<td> hirez </td>
+	</tr>
 </table>
 
 **Request**: http://api.realmroyale.com/realmapi.svc/getPlayerjson/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero/hirez
@@ -169,14 +167,14 @@ This was a successful test with the following parameters added: developer: 1004 
 **Response**: JSON
 ```json
 {
-    "created_datetime": "3\/18\/2018 5:14:27 PM",
-    "id": 123,
-    "last_login_datetime": "6\/12\/2018 7:51:11 PM",      
-    "level": 22,
-    "name": "RealmHero",
-    "region": "Europe",
-    "ret_msg": null,
-    "steam_id": 76561198199559770
+	"created_datetime": "3\/18\/2018 5:14:27 PM",
+	"id": 123,
+	"last_login_datetime": "6\/12\/2018 7:51:11 PM",      
+	"level": 22,
+	"name": "RealmHero",
+	"region": "Europe",
+	"ret_msg": null,
+	"steam_id": 76561198199559770
 }
 ```
 ***

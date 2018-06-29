@@ -68,6 +68,6 @@ print (realmAPI.testSession ())
 print (realmAPI.getDataUsed ())
 print (realmAPI.getPlayer ("RealmHero"))
 print (realmAPI.getPlayerStats (123))
-print (realmAPI.getPlayerMatchHistory (123))
 print (realmAPI.getPlayerStatus ("RealmHero"))
+print (realmAPI.getPlayerMatchHistory (123))
 ```

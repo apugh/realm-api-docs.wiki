@@ -16,7 +16,7 @@
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -95,7 +95,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - 0.3.225.0] - Ping successful. Server Date:6/28/2
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -141,7 +141,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -197,7 +197,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -260,7 +260,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -385,7 +385,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -439,7 +439,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -520,7 +520,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -593,7 +593,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>
@@ -654,7 +654,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> devID </td>
-		<td> Your devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
 		<td> 1004 </td>
 	</tr>
 	<tr>

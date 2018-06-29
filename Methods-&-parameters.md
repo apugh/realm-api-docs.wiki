@@ -515,12 +515,62 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
-
-
 ### Get Match IDs By Queue
 >/**getMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}<br/>Returns all matchID values for a queue for a particular timeframe.
 
-http://api.realmroyale.com/realmapi.svc/getMatchIDsByQueueJSON/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> Your devID from your application request </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The signature of "getplayer" method </td>
+		<td> c332691773af33948c9ddb12e5fb444f </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid session_id </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current timestamp </td>
+		<td> 20180628012612 </td>
+	</tr>
+	<tr>
+		<td> queue </td>
+		<td> Queue type </td>
+		<td> 476 </td>
+	</tr>
+	<tr>
+		<td> ranking_criteria </td>
+		<td> 1: team_wins, 2: team_average_placement (shown below), 3: individual_average_kills, 4. win_rate, possibly/probably others as desired </td>
+		<td> 1 </td>
+	</tr>
+</table>
+
+**Request**: http://api.realmroyale.com/realmapi.svc/getMatchIDsByQueueJSON/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/{queue}/{date}/{hour}
+
+**Response**: JSON
+```json
+{
+	"active_flag": "n",
+	"match": 1793874
+}
+```
+***
 
 ### Get Match Details
 >/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}<br/>Returns end of match stats for a particular match. <b>Intra-match stats aren't available</b>.

@@ -7,7 +7,7 @@
 
 + [Credentials](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials)
 
-+ [Calling API Methods](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#calling-methods)
++ [Calling API Methods](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#calling-api-methods)
 
 + [Sessions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions)
 

@@ -139,7 +139,7 @@ This was a successful test with the following parameters added: developer: 1004 
   </tr>
   <tr>
     <td> signature </td>
-    <td> The signature of "testsession" method </td>
+    <td> The signature of "getplayer" method </td>
     <td> c332691773af33948c9ddb12e5fb444f </td>
   </tr>
   <tr>

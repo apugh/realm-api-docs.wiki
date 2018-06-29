@@ -14,7 +14,6 @@
 
 ### Create Session
 >/**createsession**[ResponseFormat]/{devID}/{signature}/{timestamp}
-<br/>
 A required step to Authenticate the developerId/signature for further API use.
 
 <table>
@@ -61,7 +60,6 @@ The sessionId is contained in an element called “session_id”. This parameter
 ***
 ### Ping
 >/**ping**[ResponseFormat]
-
 A quick way of validating access to the Realm Royale API.
 <br/>
 <table>
@@ -89,7 +87,6 @@ RealmAPI (ver 1.0.0.0) [PATCH - ] - Ping successful. Server Date:6/28/2018 1:26:
 ***
 ### Test Session
 >/**testsession**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}
-<br/>
 A means of validating that a session is established.
 <table>
   <tr>
@@ -140,7 +137,7 @@ This was a successful test with the following parameters added: developer: 1004 
 http://api.realmroyale.com/realmapi.svc/getPlayerJSON/{devId}/{signature}/{session}/{timestamp}/{player}/hirez
 
 ### Get Player Stats
-/**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}
+>/**getPlayerStats**[ResponseFormat]/{devId}/{signature}/{session}/{timestamp}/{player}
 
 http://api.realmroyale.com/realmapi.svc/getPlayerStatsJSON/{devId}/{signature}/{session}/{timestamp}/{player}
 

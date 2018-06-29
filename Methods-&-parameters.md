@@ -555,9 +555,14 @@ This was a successful test with the following parameters added: developer: 1004 
 		<td> 476 </td>
 	</tr>
 	<tr>
-		<td> ranking_criteria </td>
-		<td> 1: team_wins, 2: team_average_placement (shown below), 3: individual_average_kills, 4. win_rate, possibly/probably others as desired </td>
-		<td> 1 </td>
+		<td> date </td>
+		<td>  </td>
+		<td>  </td>
+	</tr>
+	<tr>
+		<td> hour </td>
+		<td>  </td>
+		<td>  </td>
 	</tr>
 </table>
 
@@ -571,8 +576,84 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
-
 ### Get Match Details
 >/**getMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}<br/>Returns end of match stats for a particular match. <b>Intra-match stats aren't available</b>.
 
-http://api.realmroyale.com/realmapi.svc/getMatchDetailsJSON/{devId}/{signature}/{session_id}/{timestamp}/{matchId}
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> Your devID from your application request </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The signature of "getplayer" method </td>
+		<td> c332691773af33948c9ddb12e5fb444f </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid session_id </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current timestamp </td>
+		<td> 20180628012612 </td>
+	</tr>
+	<tr>
+		<td> matchId </td>
+		<td> MATCH ID </td>
+		<td> 1793874 </td>
+	</tr>
+</table>
+
+**Request**: http://api.realmroyale.com/realmapi.svc/getMatchDetailsJSON/1004/c332691773af33948c9ddb12e5fb444f/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/1793874
+
+**Response**: JSON
+```json
+{   
+    "match_id": 1793874,
+    "region": "Europe",
+    "queue_id": 476,
+    "queue": "Quad",
+    "duration_secs": 1805,
+    "teams": [{
+      "id": 383773,
+      "placement": 1,
+      "players": [{
+          "name": "1stPlayer",
+          "id": 3987123,
+          "level": 22,
+          "kills_player": 2,
+          "kills_bot": 1,
+          "assists": 1,
+          "deaths", 1,
+          "damage_player": 3361,
+          "healing_player": 249.999985,            
+          "duration_secs": 1422,
+          "damage_taken": 344,
+          "killing_spree_max": 11,
+          "dropped_out_flag": 0,
+          "healing_player_self": 284,
+          "damage_mitigated": 450,
+          "class_name": "Warrior",
+          "class_id": 2594,
+          "damage_done_in_hand", 1231,
+          "mines_wards_placed", 96,
+          "earned_xp", 27100,
+          "earned_tokens", 177
+       }],  
+    }],     
+}
+```
+***

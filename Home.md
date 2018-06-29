@@ -1,4 +1,5 @@
 ![](https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/32920656/b3960f5edb83a7024345b7615b6daf9d0dfe1c2a.jpg)
+
 Welcome to the Realm Royale API wiki!
 
 # Introduction

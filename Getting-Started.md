@@ -43,7 +43,7 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
   <tr>
     <td> MethodPattern </td>
     <td> The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML). </td>
-    <td> /createsessionjson </td>
+    <td> /createsessionJSON </td>
   </tr>
   <tr>
     <td> Params </td>

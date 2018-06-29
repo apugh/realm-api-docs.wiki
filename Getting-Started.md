@@ -134,6 +134,7 @@ timeStamp = getTimeStamp ()
 ## API Access Limits
 To throttle API Developer access various limits have been setup to prevent over use of the API (either intentional, more likely unintentional “over use”).
 
+Here are the default initial limitations for API Developers:
 <table>
 	<tr>
 		<th> Concurrent Sessions </th>

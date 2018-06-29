@@ -39,3 +39,8 @@
 
 + [Get Player Stats](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-stats)
 
+[Codes examples](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples)
+
++ [C#](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples)
+
++ [Python](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples)

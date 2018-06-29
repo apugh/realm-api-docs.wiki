@@ -25,7 +25,7 @@ Use your personal credentials to access the api via a <i>Representational State 
 Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsAPI and RealmRoyaleAPI, across all supported platforms.
 
 ## Calling API Methods
-><i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i>
+><i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i><br/>The url format for calling a method from the api
 
 <table>
 	<tr>
@@ -35,7 +35,7 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
 	</tr>
 	<tr>
 		<td> BaseURLEndpoint </td>
-		<td> The url format for calling a method from the api </td>
+		<td>  </td>
 		<td> http://api.realmroyale.com/realmapi.svc </td>
 	</tr>
 	<tr>

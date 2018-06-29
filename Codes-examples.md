@@ -1,7 +1,8 @@
 ## CSharp
 
 ## Python
-
+#### Requeriments:
+* [Requests](https://pypi.org/project/requests)
 ```python
 import requests
 from hashlib import md5 as getMD5Hash

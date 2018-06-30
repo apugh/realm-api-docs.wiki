@@ -168,7 +168,9 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> No yet </td>
 	</tr>
 </table>
+
 ***
+
 ## Class IDs and names
 
 <table>
@@ -203,7 +205,9 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> Assassin </td>
 	</tr>
 </table>
+
 ***
+
 ## Queue IDs
 
 <table>
@@ -224,7 +228,9 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> Quad </td>
 	</tr>
 </table>
+
 ***
+
 ## Ranking Criteria
 
 <table>
@@ -249,7 +255,9 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> Winrate </td>
 	</tr>
 </table>
+
 ***
+
 ## Player Status
 
 <table>

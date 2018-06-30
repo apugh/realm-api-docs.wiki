@@ -32,7 +32,7 @@
 
 	+ [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
 
-* [General information](https://github.com/apugh/realm-api-proposal/wiki/Methods-%26-parameters#apis)
+* General information
 	+ [Get Data Used](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-data-used)
 
 	+ Get Gods
@@ -48,7 +48,7 @@
 
 	+ [Get Match Ids By Queue](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue)
 
-* [Player Information](https://github.com/apugh/realm-api-proposal/wiki/Methods-%26-parameters)
+* Player Information
 	+ Get Friends
 
 	+ [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
@@ -58,6 +58,29 @@
 	+ [Get Player Stats](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-stats)
 
 	+ [Get Player Status](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-status)
+
+* API Parameters Details
+	+ Classes
+
+	+ Date
+
+	+ Hour
+
+	+ Language
+
+	+ Match ID
+
+	+ Player
+		+ Status
+
+	+ Queue
+
+	+ Rank tier & division
+		+ Tier
+
+		+ Division
+
+	+ Ranking Criteria
 
 [Codes examples](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples)
 

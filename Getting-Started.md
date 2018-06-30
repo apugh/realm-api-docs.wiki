@@ -196,7 +196,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> 2494 </td>
 		<td> Mage </td>
 		<td> Female Support </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/07/Icon_Class_Mage"></img></td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/07/Icon_Class_Mage.png"></img></td>
 	</tr>
 	<tr>
 		<td> 2495 </td>

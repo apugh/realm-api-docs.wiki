@@ -79,11 +79,14 @@ class RealmAPI:
 
 realmAPI = RealmAPI (devId=1004, authKey="23DF3C7E9BD14D84BF892AD206B6755C")
 realmAPI.createSession ()
+print (realmAPI.getDataUsed ())
+print (realmAPI.getHiRezServerStatus ())
+print (realmAPI.getPatchInfo ())
 print (realmAPI.ping ())
 print (realmAPI.testSession ())
-print (realmAPI.getDataUsed ())
+print (realmAPI.getMatchDetails ("1196651"))
 print (realmAPI.getPlayer ("RealmHero"))
+print (realmAPI.getPlayerMatchHistory (123))
 print (realmAPI.getPlayerStats (123))
 print (realmAPI.getPlayerStatus ("RealmHero"))
-print (realmAPI.getPlayerMatchHistory (123))
 ```

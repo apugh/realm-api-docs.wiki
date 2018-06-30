@@ -22,11 +22,19 @@
 
 + [Platform Endpoint Base URLs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls)
 
-+ [Class IDs and names](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names)
++ [Classes IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names)
 
 + [Queue IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids)
 
 + [Ranking Criteria](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ranking-criteria)
+
++ [Player Status](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#player-status)
+
++ [Rank tiers & divisions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#rank-tiers--divisions)
+
+	+ [Tiers](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#tiers)
+
+	+ [Divisions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#divisions)
 
 [Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters)
 

@@ -37,6 +37,8 @@
 
 	+ Get Gods
 
+	+ Get Gods Skins
+
 	+ Get Items
 
 	+ [Get Leaderboard](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-leaderboard)
@@ -71,7 +73,8 @@
 	+ Match ID
 
 	+ Player
-		+ Status
+
+	+ Player Status
 
 	+ Queue
 

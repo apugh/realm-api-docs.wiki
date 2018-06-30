@@ -847,7 +847,7 @@ This was a successful test with the following parameters added: developer: 1004 
 
 # API Parameters Details
 
-## Classes IDs
+## Classes
 > There are multiple Classes in Realm Royale. Each one has its own unique abilities and fighting style.<br/><br/>Each class has a unique passive bonus, movement ability, and 4 special abilities.<br/>Additionally each class can craft a unique weapon at the forge.
 
 There are currently 5 playable classes: 
@@ -892,6 +892,28 @@ There are currently 5 playable classes:
 
 ***
 
+## Date
+
+***
+
+## Hour
+
+***
+
+## Language
+
+***
+
+## Match ID
+
+***
+
+
+## Player
+
+***
+
+
 ## Player Status
 Returns Player Status as follows:
 <table>
@@ -927,7 +949,7 @@ Returns Player Status as follows:
 
 ***
 
-### Queue IDs
+### Queue
 
 <table>
 	<tr>
@@ -954,12 +976,12 @@ Returns Player Status as follows:
 
 ***
 
-## Rank tiers & divisions
+## Rank tier & division
 > Ranking is based on the player's placement in their top 50 matches (even if they haven't played 50 matches, they will still receive a rank based on the placement in all of the current matches).
 
 Players can only work their way up the ranks by placing higher and higher in matches, and can't fall over time.<br/>Once a player has reached 50 wins, the game will also track the total number of eliminations they have made within those top 50 games.<br/><br/>Each queue (solo, duo and squad) has its own separate ranking. 
 
-### Tiers
+### Tier
 > Ranked has several tiers that players can be placed in, from Bronze to Grandmaster. Players without a tier will be set as Unranked.
 <table>
 	<tr>
@@ -1009,7 +1031,7 @@ Players can only work their way up the ranks by placing higher and higher in mat
 	</tr>
 </table>
 
-### Divisions
+### Division
 >Each tier except for Master and Grandmaster is divided in 5 divisions.
 
 <table>

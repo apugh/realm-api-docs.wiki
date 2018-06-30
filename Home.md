@@ -34,13 +34,13 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 * [Hi-Rez Website](https://www.hirezstudios.com)
 
-* [Realm Royale](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Game")
-
 * [Realm Royale - Discord](http://www.discord.gg/realmroyale "Discord Server")
 
 * [Realm Royale - Forums](https://steamcommunity.com/app/813820/discussions)
 
 * [Realm Royale - Reddit](https://www.reddit.com/r/RealmRoyale "Reddit")
+
+* [Realm Royale - Steam](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Game")
 
 * [Realm Royale - Twitch](https://www.twitch.tv/realmroyale)
 

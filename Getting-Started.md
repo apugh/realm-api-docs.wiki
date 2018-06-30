@@ -24,34 +24,7 @@ Use your personal credentials to access the api via a <i>Representational State 
 
 Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsAPI and RealmRoyaleAPI, across all supported platforms.
 ***
-## Calling API Methods
-><i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i><br/>The url format for calling a method from the api
 
-<table>
-	<tr>
-		<th> Name </th>
-		<th> Description </th>
-		<th> Example </th>
-	</tr>
-	<tr>
-		<td> BaseURLEndpoint </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls" title="Endpoint">Endpoint</a> that you want to use </td>
-		<td> http://api.realmroyale.com/realmapi.svc </td>
-	</tr>
-	<tr>
-		<td> <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters" title="MethodPattern">MethodPattern</a> </td>
-		<td> The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML). </td>
-		<td> /CreateSessionJSON </td>
-	</tr>
-	<tr>
-		<td> Params </td>
-		<td> The method params </td>
-		<td> /{devID}/{signature}/{timestamp} </td>
-	</tr>
-</table>
-
-##### URI example: http://api.realmroyale.com/realmapi.svc/CreateSessionJSON/{devID}/{signature}/{timestamp}
-***
 ## Sessions
 ><i>To begin using the API, you will first need to establish a valid Session.</i>
 
@@ -171,7 +144,38 @@ To retrieve all information from the Realm Royale API, you will need to append a
 
 ***
 
-## Classes IDs
+## Calling API Methods
+><i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i><br/>The url format for calling a method from the api
+
+<table>
+	<tr>
+		<th> Name </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> BaseURLEndpoint </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls" title="Endpoint">Endpoint</a> that you want to use </td>
+		<td> http://api.realmroyale.com/realmapi.svc </td>
+	</tr>
+	<tr>
+		<td> <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters" title="MethodPattern">MethodPattern</a> </td>
+		<td> The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML). </td>
+		<td> /CreateSessionJSON </td>
+	</tr>
+	<tr>
+		<td> Params </td>
+		<td> The method params </td>
+		<td> /{devID}/{signature}/{timestamp} </td>
+	</tr>
+</table>
+
+##### URI example: http://api.realmroyale.com/realmapi.svc/CreateSessionJSON/{devID}/{signature}/{timestamp}
+
+### Parameters
+
+***
+#### Classes IDs
 > There are multiple Classes in Realm Royale. Each one has its own unique abilities and fighting style.<br/><br/>Each class has a unique passive bonus, movement ability, and 4 special abilities.<br/>Additionally each class can craft a unique weapon at the forge.
 
 There are currently 5 playable classes: 
@@ -216,7 +220,7 @@ There are currently 5 playable classes:
 
 ***
 
-## Queue IDs
+#### Queue IDs
 
 <table>
 	<tr>
@@ -243,7 +247,7 @@ There are currently 5 playable classes:
 
 ***
 
-## Ranking Criteria
+#### Ranking Criteria
 
 <table>
 	<tr>
@@ -270,7 +274,7 @@ There are currently 5 playable classes:
 
 ***
 
-## Player Status
+#### Player Status
 
 <table>
 	<tr>
@@ -305,10 +309,10 @@ There are currently 5 playable classes:
 
 ***
 
-## Rank tiers & divisions
+#### Rank tiers & divisions
 > Ranking is based on the player's placement in their top 50 matches (even if they haven't played 50 matches, they will still receive a rank based on the placement in all of the current matches).<br/><br/>Players can only work their way up the ranks by placing higher and higher in matches, and can't fall over time.<br/>Once a player has reached 50 wins, the game will also track the total number of eliminations they have made within those top 50 games.<br/><br/>Each queue (solo, duo and squad) has its own separate ranking. 
 
-### Tiers
+##### Tiers
 > Ranked has several tiers that players can be placed in, from Bronze to Grandmaster. Players without a tier will be set as Unranked.
 <table>
 	<tr>
@@ -358,7 +362,7 @@ There are currently 5 playable classes:
 	</tr>
 </table>
 
-### Divisions
+##### Divisions
 >Each tier except for Master and Grandmaster is divided in 5 divisions.
 
 <table>

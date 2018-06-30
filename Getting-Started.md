@@ -166,7 +166,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 	</tr>
 </table>
 
-## Class Ids and names
+## Class IDs and names
 
 <table>
 	<tr>
@@ -198,5 +198,26 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> 2496 </td>
 		<td> Male Flank </td>
 		<td> Assassin </td>
+	</tr>
+</table>
+
+## Queue IDs
+
+<table>
+	<tr>
+		<th> ID </th>
+		<th> Name </th>
+	</tr>
+	<tr>
+		<td> 474 </td>
+		<td> Solo </td>
+	</tr>
+	<tr>
+		<td> 475 </td>
+		<td> Duo </td>
+	</tr>
+	<tr>
+		<td> 476 </td>
+		<td> Quad </td>
 	</tr>
 </table>

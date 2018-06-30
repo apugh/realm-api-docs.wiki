@@ -48,8 +48,10 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 * [Realm Royale - Reddit](https://www.reddit.com/r/RealmRoyale "Reddit")
 
-* [Realm Royale Creator Kit](https://hirezstudios.app.box.com/s/s8o9y27h9ptl68dsiazkddgpiru15aoz "Creator Kit")
+* [Realm Royale - Creator Kit](https://hirezstudios.app.box.com/s/s8o9y27h9ptl68dsiazkddgpiru15aoz "Creator Kit")
 
-* [Realm Royale Content Creator / Community Kit](https://hirezstudios.box.com/s/172g3kaflixopgcw6zsn1hw364sr90s2 "Content Creator / Community Kit")
+* [Realm Royale - Content Creator / Community Kit](https://hirezstudios.box.com/s/172g3kaflixopgcw6zsn1hw364sr90s2 "Content Creator / Community Kit")
+
+* [Realm Royale - Wiki](https://realmroyale.gamepedia.com/Realm_Royale)
 
 * [JSON Formatter](https://jsonformatter.curiousconcept.com "JSON Formatter & Validator")

@@ -641,7 +641,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> ranking_criteria </td>
-		<td> 1: team_wins, 2: team_average_placement (shown below), 3: individual_average_kills, 4. win_rate, possibly/probably others as desired </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ranking-criteria" title="Ranking Criteria">Ranking Criteria</a> </td>
 		<td> 1 </td>
 	</tr>
 </table>
@@ -709,7 +709,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> queue </td>
-		<td> Queue type </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids" title="Queue ID">Queue ID</a> </td>
 		<td> 476 </td>
 	</tr>
 	<tr>

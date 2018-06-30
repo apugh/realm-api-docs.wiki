@@ -636,7 +636,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> queue </td>
-		<td> <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids" title="Queue ID">Queue ID</a> </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids" title="Queue ID">Queue ID</a> </td>
 		<td> 476 </td>
 	</tr>
 	<tr>

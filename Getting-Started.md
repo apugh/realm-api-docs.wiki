@@ -184,31 +184,31 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> 2285 </td>
 		<td> Male Tank </td>
 		<td> Warrior </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/c/c4/Icon_Class_Warrior.png"></img> </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/c/c4/Icon_Class_Warrior.png"/> </td>
 	</tr>
 	<tr>
 		<td> 2493 </td>
 		<td> Female Damage </td>
 		<td> Hunter </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/7/7e/Icon_Class_Hunter.png"></img> </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/7/7e/Icon_Class_Hunter.png"/> </td>
 	</tr>
 	<tr>
 		<td> 2494 </td>
 		<td> Female Support </td>
 		<td> Mage </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/07/Icon_Class_Mage.png"></img></td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/07/Icon_Class_Mage.png"/></td>
 	</tr>
 	<tr>
 		<td> 2495 </td>
 		<td> Male Utility </td>
 		<td> Engineer </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/9/96/Icon_Class_Engineer.png"></img> </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/9/96/Icon_Class_Engineer.png"/> </td>
 	</tr>
 	<tr>
 		<td> 2496 </td>
 		<td> Male Flank </td>
 		<td> Assassin </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/00/Icon_Class_Assassin.png"></img> </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/00/Icon_Class_Assassin.png"/> </td>
 	</tr>
 </table>
 
@@ -298,5 +298,157 @@ To retrieve all information from the Realm Royale API, you will need to append a
 	<tr>
 		<td> 5 </td>
 		<td> Unknown (player not found) </td>
+	</tr>
+</table>
+
+***
+
+## Rank tiers & divisions
+
+<table>
+	<tr>
+		<th> ID </th>
+		<th> Name </th>
+		<th> Image </th>
+	</tr>
+	<tr>
+		<td> 0 </td>
+		<td> Unranked / Qualifying </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/8e/RankIcon_Qualifying.png/128px-RankIcon_Qualifying.png"/> </td>
+	</tr>
+	<tr>
+		<td> 1 </td>
+		<td> Bronze V </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/d/d0/RankIcon_Bronze_5.png/128px-RankIcon_Bronze_5.png"/> </td>
+	</tr>
+	<tr>
+		<td> 2 </td>
+		<td> Bronze IV </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/d/d2/RankIcon_Bronze_4.png/128px-RankIcon_Bronze_4.png"/> </td>
+	</tr>
+	<tr>
+		<td> 3 </td>
+		<td> Bronze III </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/5/55/RankIcon_Bronze_3.png/128px-RankIcon_Bronze_3.png"/> </td>
+	</tr>
+	<tr>
+		<td> 4 </td>
+		<td> Bronze II </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/5/5b/RankIcon_Bronze_2.png/128px-RankIcon_Bronze_2.png"/> </td>
+	</tr>
+	<tr>
+		<td> 5 </td>
+		<td> Bronze I </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/6/6e/RankIcon_Bronze_1.png/128px-RankIcon_Bronze_1.png"/> </td>
+	</tr>
+	<tr>
+		<td> 6 </td>
+		<td> Silver V </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/1c/RankIcon_Silver_5.png/128px-RankIcon_Silver_5.png"/> </td>
+	</tr>
+	<tr>
+		<td> 7 </td>
+		<td> Silver IV </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/13/RankIcon_Silver_4.png/128px-RankIcon_Silver_4.png"/> </td>
+	</tr>
+	<tr>
+		<td> 8 </td>
+		<td> Silver III </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/95/RankIcon_Silver_3.png/128px-RankIcon_Silver_3.png"/> </td>
+	</tr>
+	<tr>
+		<td> 9 </td>
+		<td> Silver II </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/7/77/RankIcon_Silver_2.png/128px-RankIcon_Silver_2.png"/> </td>
+	</tr>
+	<tr>
+		<td> 10 </td>
+		<td> Silver I </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/17/RankIcon_Silver_1.png/128px-RankIcon_Silver_1.png"/> </td>
+	</tr>
+	<tr>
+		<td> 11 </td>
+		<td> Gold V </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/4/48/RankIcon_Gold_5.png/128px-RankIcon_Gold_5.png"/> </td>
+	</tr>
+	<tr>
+		<td> 12 </td>
+		<td> Gold IV </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/6/6d/RankIcon_Gold_4.png/128px-RankIcon_Gold_4.png"/> </td>
+	</tr>
+	<tr>
+		<td> 13 </td>
+		<td> Gold III </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/12/RankIcon_Gold_3.png/128px-RankIcon_Gold_3.png"/> </td>
+	</tr>
+	<tr>
+		<td> 14 </td>
+		<td> Gold II </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/2/21/RankIcon_Gold_2.png/128px-RankIcon_Gold_2.png"/> </td>
+	</tr>
+	<tr>
+		<td> 15 </td>
+		<td> Gold I </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/e/ed/RankIcon_Gold_1.png/128px-RankIcon_Gold_1.png"/> </td>
+	</tr>
+	<tr>
+		<td> 16 </td>
+		<td> Platinum V </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/0/05/RankIcon_Platinum_5.png/128px-RankIcon_Platinum_5.png"/> </td>
+	</tr>
+	<tr>
+		<td> 17 </td>
+		<td> Platinum IV </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/e/e1/RankIcon_Platinum_4.png/128px-RankIcon_Platinum_4.png"/> </td>
+	</tr>
+	<tr>
+		<td> 18 </td>
+		<td> Platinum III </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/3/3c/RankIcon_Platinum_3.png/128px-RankIcon_Platinum_3.png"/> </td>
+	</tr>
+	<tr>
+		<td> 19 </td>
+		<td> Platinum II </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/9a/RankIcon_Platinum_2.png/192px-RankIcon_Platinum_2.png"/> </td>
+	</tr>
+	<tr>
+		<td> 20 </td>
+		<td> Platinum I </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/c/c3/RankIcon_Platinum_1.png/128px-RankIcon_Platinum_1.png"/> </td>
+	</tr>
+	<tr>
+		<td> 21 </td>
+		<td> Diamond V </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/0/03/RankIcon_Diamond_5.png/128px-RankIcon_Diamond_5.png"/> </td>
+	</tr>
+	<tr>
+		<td> 22 </td>
+		<td> Diamond IV </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/8a/RankIcon_Diamond_4.png/128px-RankIcon_Diamond_4.png"/> </td>
+	</tr>
+	<tr>
+		<td> 23 </td>
+		<td> Diamond III </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/84/RankIcon_Diamond_3.png/128px-RankIcon_Diamond_3.png"/> </td>
+	</tr>
+	<tr>
+		<td> 24 </td>
+		<td> Diamond II </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/4/4d/RankIcon_Diamond_2.png/128px-RankIcon_Diamond_2.png"/> </td>
+	</tr>
+	<tr>
+		<td> 25 </td>
+		<td> Diamond I </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/f/f1/RankIcon_Diamond_1.png/128px-RankIcon_Diamond_1.png"/> </td>
+	</tr>
+	<tr>
+		<td> 26 </td>
+		<td> Master </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/9c/RankIcon_Master.png/128px-RankIcon_Master.png"/> </td>
+	</tr>
+	<tr>
+		<td> 27 </td>
+		<td> Grandmaster </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/86/RankIcon_Grandmaster.png/128px-RankIcon_Grandmaster.png"/> </td>
 	</tr>
 </table>

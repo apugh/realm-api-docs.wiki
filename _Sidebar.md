@@ -1,4 +1,4 @@
-![](https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/8e/RealmRoyale_Logo.png/400px-RealmRoyale_Logo.png)
+![](https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/8e/RealmRoyale_Logo.png/1000px-RealmRoyale_Logo.png)
 
 [Home](https://github.com/apugh/realm-api-proposal/wiki)
 

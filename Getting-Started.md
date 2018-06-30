@@ -171,38 +171,44 @@ To retrieve all information from the Realm Royale API, you will need to append a
 
 ***
 
-## Class IDs and names
+## Classes IDs
 
 <table>
 	<tr>
 		<th> ID </th>
-		<th> Description </th>
 		<th> Class Name </th>
+		<th> Description </th>
+		<th> Image </th>
 	</tr>
 	<tr>
 		<td> 2285 </td>
-		<td> Male Tank </td>
 		<td> Warrior </td>
+		<td> Male Tank </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/c/c4/Icon_Class_Warrior.png"></img> </td>
 	</tr>
 	<tr>
 		<td> 2493 </td>
-		<td> Female Damage </td>
 		<td> Hunter </td>
+		<td> Female Damage </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/7/7e/Icon_Class_Hunter.png"></img> </td>
 	</tr>
 	<tr>
 		<td> 2494 </td>
-		<td> Female Support </td>
 		<td> Mage </td>
+		<td> Female Support </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/07/Icon_Class_Mage"> </td>
 	</tr>
 	<tr>
 		<td> 2495 </td>
-		<td> Male Utility </td>
 		<td> Engineer </td>
+		<td> Male Utility </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/9/96/Icon_Class_Engineer.png"> </td>
 	</tr>
 	<tr>
 		<td> 2496 </td>
-		<td> Male Flank </td>
 		<td> Assassin </td>
+		<td> Male Flank </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/00/Icon_Class_Assassin.png"> </td>
 	</tr>
 </table>
 

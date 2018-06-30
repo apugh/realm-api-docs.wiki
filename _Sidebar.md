@@ -26,6 +26,8 @@
 
 + [Queue IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids)
 
++ [Ranking Criteria](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ranking-criteria)
+
 [Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters)
 
 * [Connectivity](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#connectivity)

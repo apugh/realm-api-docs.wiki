@@ -2,7 +2,7 @@
 To register to become developer, go [here](https://fs12.formsite.com/HiRez/form48/secure_index.html) to register.
 
 If your application is accepted you will receive custom credentials to access the API.
-
+***
 ## Credentials
 ><i>To access the API you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey). The process of [obtaining credentials](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#registration) should be a one-time activity.</i>
 
@@ -23,7 +23,7 @@ Here are the credentials for a sample account:
 Use your personal credentials to access the api via a <i>Representational State Transfer</i> (<b>REST</b>) web service hosted at http://api.realmroyale.com.
 
 Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsAPI and RealmRoyaleAPI, across all supported platforms.
-
+***
 ## Calling API Methods
 ><i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i><br/>The url format for calling a method from the api
 
@@ -51,6 +51,7 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
 </table>
 
 ##### URI example: http://api.realmroyale.com/realmapi.svc/CreateSessionJSON/{devID}/{signature}/{timestamp}
+***
 ## Sessions
 ><i>To begin using the API, you will first need to establish a valid Session.</i>
 
@@ -59,7 +60,7 @@ To do so you will start a session (via the [``CreateSession``](https://github.co
 Once you obtain a <i>``Session``</i>, you will pass it to other methods for authentication.
 
 Each session only lasts for 15 minutes and must be recreated afterward.
-
+***
 ## Signature
 ><i>A MD5 hash of (devID + method + authKey + timestamp)</i>
 
@@ -102,7 +103,7 @@ def generateSignature (devId, method, authKey, timestamp):
 	return getMD5Hash (__encode__ (devId) + __encode__ (method) + __encode__ (authKey) + __encode__ (timestamp)).hexdigest ()
 signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
 ```
-
+***
 ## Timestamp
 ><i>The current UTC timestamp formatted to '``YYYYMMDDHHmmss``'.</i>
 
@@ -130,7 +131,7 @@ def getTimeStamp (format = "%Y%m%d%H%M%S"):
 	return datetime.utcnow ().strftime (format)
 timeStamp = getTimeStamp ()
 ```
-
+***
 ## API Access Limits
 To throttle API Developer access various limits have been setup to prevent over use of the API (either intentional, more likely unintentional “over use”).
 
@@ -149,7 +150,7 @@ Here are the default initial limitations for API Developers:
 		<td> 7500 </td>
 	</tr>
 </table>
-
+***
 ## Platform Endpoint Base URLs
 To retrieve all information from the Realm Royale API, you will need to append all requests to the Realm Royale API endpoint, and all requests must begin with the method you're wanting to access concatenated with the response type you're wanting.
    
@@ -165,7 +166,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> No yet </td>
 	</tr>
 </table>
-
+***
 ## Class IDs and names
 
 <table>
@@ -200,7 +201,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> Assassin </td>
 	</tr>
 </table>
-
+***
 ## Queue IDs
 
 <table>
@@ -221,8 +222,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> Quad </td>
 	</tr>
 </table>
-
-
+***
 ## Ranking Criteria
 
 <table>
@@ -245,5 +245,38 @@ To retrieve all information from the Realm Royale API, you will need to append a
 	<tr>
 		<td> 4 </td>
 		<td> Winrate </td>
+	</tr>
+</table>
+***
+## Player Status
+
+<table>
+	<tr>
+		<th> ID </th>
+		<th> Description </th>
+	</tr>
+	<tr>
+		<td> 0 </td>
+		<td> Offline </td>
+	</tr>
+	<tr>
+		<td> 1 </td>
+		<td> In Lobby (basically anywhere except god selection or in game) </td>
+	</tr>
+	<tr>
+		<td> 2 </td>
+		<td> god Selection (player has accepted match and is selecting god before start of game) </td>
+	</tr>
+	<tr>
+		<td> 3 </td>
+		<td> In Game (match has started) </td>
+	</tr>
+	<tr>
+		<td> 4 </td>
+		<td> Online (player is logged in, but may be blocking broadcast of player state) </td>
+	</tr>
+	<tr>
+		<td> 5 </td>
+		<td> Unknown (player not found) </td>
 	</tr>
 </table>

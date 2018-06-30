@@ -310,7 +310,9 @@ There are currently 5 playable classes:
 ***
 
 #### Rank tiers & divisions
-> Ranking is based on the player's placement in their top 50 matches (even if they haven't played 50 matches, they will still receive a rank based on the placement in all of the current matches).<br/><br/>Players can only work their way up the ranks by placing higher and higher in matches, and can't fall over time.<br/>Once a player has reached 50 wins, the game will also track the total number of eliminations they have made within those top 50 games.<br/><br/>Each queue (solo, duo and squad) has its own separate ranking. 
+> Ranking is based on the player's placement in their top 50 matches (even if they haven't played 50 matches, they will still receive a rank based on the placement in all of the current matches).
+
+Players can only work their way up the ranks by placing higher and higher in matches, and can't fall over time.<br/>Once a player has reached 50 wins, the game will also track the total number of eliminations they have made within those top 50 games.<br/><br/>Each queue (solo, duo and squad) has its own separate ranking. 
 
 ##### Tiers
 > Ranked has several tiers that players can be placed in, from Bronze to Grandmaster. Players without a tier will be set as Unranked.

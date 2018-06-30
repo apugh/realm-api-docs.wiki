@@ -36,22 +36,22 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 * [Realm Royale](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Game")
 
-* [Realm Royale - Official Forums](https://steamcommunity.com/app/813820/discussions)
+* [Realm Royale - Discord](https://discord.gg/WdfhRBz "Discord Server")
 
-* [Realm Royale - Official Twitter](https://twitter.com/RealmRoyale)
-
-* [Realm Royale - Official Youtube](https://www.youtube.com/channel/UCBaD9cZNKU45752JomHfIBw)
-
-* [Realm Royale - Official Twitch](https://www.twitch.tv/realmroyale)
-
-* [Realm Royale - Discord Server](https://discord.gg/WdfhRBz "Discord Server")
+* [Realm Royale - Forums](https://steamcommunity.com/app/813820/discussions)
 
 * [Realm Royale - Reddit](https://www.reddit.com/r/RealmRoyale "Reddit")
+
+* [Realm Royale - Twitch](https://www.twitch.tv/realmroyale)
+
+* [Realm Royale - Twitter](https://twitter.com/RealmRoyale)
+
+* [Realm Royale - Wiki](https://realmroyale.gamepedia.com/Realm_Royale)
+
+* [Realm Royale - Youtube](https://www.youtube.com/channel/UCBaD9cZNKU45752JomHfIBw)
 
 * [Realm Royale - Creator Kit](https://hirezstudios.app.box.com/s/s8o9y27h9ptl68dsiazkddgpiru15aoz "Creator Kit")
 
 * [Realm Royale - Content Creator / Community Kit](https://hirezstudios.box.com/s/172g3kaflixopgcw6zsn1hw364sr90s2 "Content Creator / Community Kit")
-
-* [Realm Royale - Wiki](https://realmroyale.gamepedia.com/Realm_Royale)
 
 * [JSON Formatter](https://jsonformatter.curiousconcept.com "JSON Formatter & Validator")

@@ -112,7 +112,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 ```
 ***
 ### Get Hi-Rez Server Status
-><i>/**GetHiRezServerStatus**[ResponseFormat]/{devID}/{signature}/{session}/{timestamp}</i><br/>Returns UP/DOWN status for the primary game/platform environments. Data is cached once a minute.
+><i>/**GetHiRezServerStatus**[ResponseFormat]/{devID}/{signature}/{session}/{timestamp}</i><br/>Returns UP/DOWN status for the primary game/platform environments.<br/><br/>DATA IS CACHED ONCE A MINUTE.
 
 <table>
 	<tr>
@@ -161,7 +161,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 ```
 ***
 ### Get Patch Info
-><i>/**GetPatchInfo**[ResponseFormat]/{devID}/{signature}/{session}/{timestamp}</i><br/>Returns information about current deployed patch. Currently, this information only includes patch version.
+><i>/**GetPatchInfo**[ResponseFormat]/{devID}/{signature}/{session}/{timestamp}</i><br/>Returns information about current deployed patch.<br/><br/>CURRENTLY, THIS INFORMATION ONLY INCLUDES PATCH VERSION.
 
 <table>
 	<tr>
@@ -210,7 +210,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 ```
 ***
 ### Ping
-><i>/**Ping**[ResponseFormat]<br/>A quick way of validating access to the Realm Royale API.</i>
+><i>/**Ping**[ResponseFormat]</i><br/>A quick way of validating access to the Realm Royale API.
 <table>
 	<tr>
 		<th> Parameter </th>
@@ -341,7 +341,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 
 ### Get Player Stats
-><i>/**GetPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player stats for each [match_queue_id (solo 474, duo 475, quad 476), class (Warrior, Hunter, Mage, Engineer, Assassin)] combination. <b>average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
+><i>/**GetPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player stats for each [Queue Id(https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids) and [Class (https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names)] combination.<br/><br/><b>Average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
 
 <table>
 	<tr>
@@ -520,7 +520,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Player Match History
-><i>/**GetPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns high level data regarding matches played in the past 30 days. Limited to the 50 most recent matches.
+><i>/**GetPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns high level data regarding matches played in the past 30 days.<br/><br/>LIMITED TO THE 50 MOST RECENT MATCHES.
 
 <table>
 	<tr>
@@ -736,7 +736,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Match Details
-><i>/**GetMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}</i><br/>Returns end of match stats for a particular match. <b>Intra-match stats aren't available</b>.
+><i>/**GetMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}</i><br/>Returns end of match stats for a particular match.<br/><br/><b>INTRA-MATCH STATS AREN'T AVAILABLE</b>.
 
 <table>
 	<tr>

@@ -165,3 +165,38 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> No yet </td>
 	</tr>
 </table>
+
+## Class Ids and names
+
+<table>
+	<tr>
+		<th> ID </th>
+		<th> Description </th>
+		<th> Class Name </th>
+	</tr>
+	<tr>
+		<td> 2285 </td>
+		<td> Male Tank </td>
+		<td> Warrior </td>
+	</tr>
+	<tr>
+		<td> 2493 </td>
+		<td> Female Damage </td>
+		<td> Hunter </td>
+	</tr>
+	<tr>
+		<td> 2494 </td>
+		<td> Female Support </td>
+		<td> Mage </td>
+	</tr>
+	<tr>
+		<td> 2495 </td>
+		<td> Male Utility </td>
+		<td> Engineer </td>
+	</tr>
+	<tr>
+		<td> 2496 </td>
+		<td> Male Flank </td>
+		<td> Assassin </td>
+	</tr>
+</table>

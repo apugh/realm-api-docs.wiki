@@ -144,6 +144,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 
 ***
 ## Ret_msg
+>Except when using the [``CreateSession``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method, the ret_msg will not be null when you catch an error.
 
 <table>
 	<tr>

@@ -894,22 +894,39 @@ There are currently 5 playable classes:
 
 ## Date
 
+Date - a string in the format “20171231” (for Dec 31, 2017, as an example)
+
 ***
 
 ## Hour
+
+To avoid HTTP timeouts in the ``GetMatchIdsByQueue ()`` method, you can now specify a 10-minute window within the specified {hour} field to lessen the size of data returned by appending a “,mm” value to the end of {hour}. For example, to get the match Ids for the first 10 minutes of hour 3, you would specify {hour} as “3,00”.  This would only return the Ids between the time 3:00 to 3:09.  Rules below:
+			Only valid values for mm are “00”, “10”, “20”, “30”, “40”, “50”
+			To get the entire third hour worth of Match Ids, call ``GetMatchIdsByQueue ()`` 6 times, specifying the following values for {hour}: “3,00”, “3,10”, “3,20”, “3,30”, “3,40”, “3,50”. 
+			The standard, full hour format of {hour} = “hh” is still supported.
 
 ***
 
 ## Language
 
+The language Id that you want results returned in. Default is 1.
+		1 - English, 2 - German, 3 - French, 5 - Chinese, 7 - Spanish, 9 - Spanish (Latin America), 10 - Portuguese, 11 - Russian, 12 - Polish, 13 - Turkish
+
 ***
 
 ## Match ID
+
+match_id - The id of the match. Can be obtained from ``/GetMatchHistory`` & ``/GetMatchidsByQueue``.
 
 ***
 
 
 ## Player
+
+This may either be a,) the Player Name, or b.) the Hirez internally stored player_id (available to API developers via the /getplayer API method).
+		PlayerId  (int)- This is the Player ID.
+		Player Name (string) - This is the Player Name.
+		SteamID (int) - This is the Player Steam ID.
 
 ***
 
@@ -950,7 +967,7 @@ Returns Player Status as follows:
 ***
 
 ### Queue
-
+The id of the game mode (last updated 2018-06-30):
 <table>
 	<tr>
 		<th> ID </th>

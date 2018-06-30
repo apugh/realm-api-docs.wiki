@@ -172,7 +172,9 @@ To retrieve all information from the Realm Royale API, you will need to append a
 ***
 
 ## Classes IDs
+> There are multiple Classes in Realm Royale. Each one has its own unique abilities and fighting style.<br/><br/>Each class has a unique passive bonus, movement ability, and 4 special abilities.<br/>Additionally each class can craft a unique weapon at the forge.
 
+There are currently 5 playable classes: 
 <table>
 	<tr>
 		<th> ID </th>
@@ -307,7 +309,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 > Ranking is based on the player's placement in their top 50 matches (even if they haven't played 50 matches, they will still receive a rank based on the placement in all of the current matches).<br/><br/>Players can only work their way up the ranks by placing higher and higher in matches, and can't fall over time.<br/>Once a player has reached 50 wins, the game will also track the total number of eliminations they have made within those top 50 games.<br/><br/>Each queue (solo, duo and squad) has its own separate ranking. 
 
 ### Tiers
-
+> Ranked has several tiers that players can be placed in, from Bronze to Grandmaster. Players without a tier will be set as Unranked.
 <table>
 	<tr>
 		<td> ID </td>
@@ -316,7 +318,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 	</tr>
 	<tr>
 		<td> 0 </td>
-		<td> Unranked / Qualifying </td>
+		<td> Unranked </td>
 		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/8e/RankIcon_Qualifying.png/128px-RankIcon_Qualifying.png"/> </td>
 	</tr>
 	<tr>
@@ -357,6 +359,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 </table>
 
 ### Divisions
+>Each tier except for Master and Grandmaster is divided in 5 divisions.
 
 <table>
 	<tr>

@@ -150,7 +150,9 @@ Here are the default initial limitations for API Developers:
 		<td> 7500 </td>
 	</tr>
 </table>
+
 ***
+
 ## Platform Endpoint Base URLs
 To retrieve all information from the Realm Royale API, you will need to append all requests to the Realm Royale API endpoint, and all requests must begin with the method you're wanting to access concatenated with the response type you're wanting.
    

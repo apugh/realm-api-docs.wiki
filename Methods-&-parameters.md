@@ -646,6 +646,12 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
+``
+DON'T SPAM THE CALLS!
+
+EXPECT THIS DATA TO BE CACHED ON AN HOURLY BASIS BECAUSE THE QUERY TO ACQUIRE THE DATA WILL BE EXPENSIVE
+``
+
 **Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetLeaderboardJSON/1004/ed37a2923b453df1d90f3c3b821da12d/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/476/1
 
 **Response**: JSON

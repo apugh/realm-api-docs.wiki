@@ -409,7 +409,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 	<tr>
 		<td> 19 </td>
 		<td> Platinum II </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/9a/RankIcon_Platinum_2.png/192px-RankIcon_Platinum_2.png"/> </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/9a/RankIcon_Platinum_2.png/128px-RankIcon_Platinum_2.png"/> </td>
 	</tr>
 	<tr>
 		<td> 20 </td>

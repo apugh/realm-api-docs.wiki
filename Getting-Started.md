@@ -153,7 +153,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 	</tr>
 	<tr>
 		<td> Approved </td>
-		<td> When you got a Session (session_id) </td>
+		<td> When you got a [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions) </td>
 	</tr>
 	<tr>
 		<td> Error while comparing Server and Client timestamp </td>
@@ -189,15 +189,15 @@ To retrieve all information from the Realm Royale API, you will need to append a
 	</tr>
 	<tr>
 		<td> Maximum number of active sessions reached </td>
-		<td> You've 25 Sessions active actually </td>
+		<td> You've 25 [``Sessions``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions) active actually </td>
 	</tr>
 	<tr>
 		<td> Exception while validating developer access </td>
 		<td> You've submit a wrong devID and/or authKey </td>
 	</tr>
 	<tr>
-		<td> Invalid session id </td>
-		<td> You've an invalid or "died" session_id </td>
+		<td> Invalid session id. </td>
+		<td> You've an invalid or "died" [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions) </td>
 	</tr>
 </table>
 Or if the ret_msg is containing: dailylimit (7500 requests reached) / 404

@@ -153,7 +153,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 **Response**: JSON
 ``` json
 {
-	"entry_datetime": "2018-06-29 14:31:35.315",
+	"entry_datetime": "2018-06-28 01:26:12.315",
 	"status": "UP",
 	"version": "0.3.225.0",
 	"ret_msg": null

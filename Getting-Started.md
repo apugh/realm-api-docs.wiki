@@ -141,3 +141,55 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> No yet </td>
 	</tr>
 </table>
+
+***
+## Ret_msg
+
+<table>
+	<tr>
+		<th> Message Error </th>
+		<th> Description </th>
+	</tr>
+	<tr>
+		<td> Error while comparing Server and Client timestamp </td>
+		<td>  </td>
+	</tr>
+	<tr>
+		<td> Exception - Timestamp </td>
+		<td>  </td>
+	</tr>
+	<tr>
+		<td> Failed to validate DeveloperId </td>
+		<td>  </td>
+	</tr>
+	<tr>
+		<td> Invalid date format </td>
+		<td>  </td>
+	</tr>
+	<tr>
+		<td> Exception - Timestamp Your signature: {signature} Your timestamp: {timestamp} Your session ID: {session_id} </td>
+		<td>  </td>
+	</tr>
+	<tr>
+		<td> Unauthorized Developer Id </td>
+		<td>  </td>
+	</tr>
+	<tr>
+		<td> Invalid signature </td>
+		<td>  </td>
+	</tr>
+	<tr>
+		<td> No Match Details:{match_id} </td>
+		<td>  </td>
+	</tr>
+	<tr>
+		<td> Maximum number of active sessions reached </td>
+		<td> You've 25 Sessions active actually </td>
+	</tr>
+	<tr>
+		<td> Exception while validating developer access </td>
+		<td> You've submit a wrong devID and/or authKey </td>
+	</tr>
+</table>
+Or if the ret_msg is containing: dailylimit (7500 requests reached) / 404
+""

@@ -220,60 +220,6 @@ There are currently 5 playable classes:
 
 ***
 
-#### Queue IDs
-
-<table>
-	<tr>
-		<th> ID </th>
-		<th> Name </th>
-		<th> In-game name </th>
-	</tr>
-	<tr>
-		<td> 474 </td>
-		<td> Solo </td>
-		<td> LIVE Solo </td>
-	</tr>
-	<tr>
-		<td> 475 </td>
-		<td> Duo </td>
-		<td> LIVE Duo </td>
-	</tr>
-	<tr>
-		<td> 476 </td>
-		<td> Quad </td>
-		<td> LIVE Quad </td>
-	</tr>
-</table>
-
-***
-
-#### Ranking Criteria
-
-<table>
-	<tr>
-		<th> ID </th>
-		<th> Description </th>
-	</tr>
-	<tr>
-		<td> 1 </td>
-		<td> Team Wins </td>
-	</tr>
-	<tr>
-		<td> 2 </td>
-		<td> Team Average Placement (shown below) </td>
-	</tr>
-	<tr>
-		<td> 3 </td>
-		<td> Individual Average Kills </td>
-	</tr>
-	<tr>
-		<td> 4 </td>
-		<td> Winrate </td>
-	</tr>
-</table>
-
-***
-
 #### Player Status
 
 <table>
@@ -304,6 +250,33 @@ There are currently 5 playable classes:
 	<tr>
 		<td> 5 </td>
 		<td> Unknown (player not found) </td>
+	</tr>
+</table>
+
+***
+
+#### Queue IDs
+
+<table>
+	<tr>
+		<th> ID </th>
+		<th> Name </th>
+		<th> In-game name </th>
+	</tr>
+	<tr>
+		<td> 474 </td>
+		<td> Solo </td>
+		<td> LIVE Solo </td>
+	</tr>
+	<tr>
+		<td> 475 </td>
+		<td> Duo </td>
+		<td> LIVE Duo </td>
+	</tr>
+	<tr>
+		<td> 476 </td>
+		<td> Quad </td>
+		<td> LIVE Quad </td>
 	</tr>
 </table>
 
@@ -497,5 +470,31 @@ Players can only work their way up the ranks by placing higher and higher in mat
 		<td> 25 </td>
 		<td> Diamond I </td>
 		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/f/f1/RankIcon_Diamond_1.png/128px-RankIcon_Diamond_1.png"/> </td>
+	</tr>
+</table>
+***
+
+#### Ranking Criteria
+
+<table>
+	<tr>
+		<th> ID </th>
+		<th> Description </th>
+	</tr>
+	<tr>
+		<td> 1 </td>
+		<td> Team Wins </td>
+	</tr>
+	<tr>
+		<td> 2 </td>
+		<td> Team Average Placement (shown below) </td>
+	</tr>
+	<tr>
+		<td> 3 </td>
+		<td> Individual Average Kills </td>
+	</tr>
+	<tr>
+		<td> 4 </td>
+		<td> Winrate </td>
 	</tr>
 </table>

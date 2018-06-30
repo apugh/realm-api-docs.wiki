@@ -1,6 +1,6 @@
 Welcome to the Realm Royale API wiki!
 
-![](https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/32920656/b3960f5edb83a7024345b7615b6daf9d0dfe1c2a.jpg)
+![Realm Royale](https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/32920656/b3960f5edb83a7024345b7615b6daf9d0dfe1c2a.jpg)
 
 # Introduction
 
@@ -32,14 +32,24 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 * [API Press package](http://www.hirezstudios.com/press)
 
+* [Hi-Rez Website](https://www.hirezstudios.com)
+
 * [Realm Royale](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Game")
+
+* [Realm Royale - Official Forums](https://steamcommunity.com/app/813820/discussions)
+
+* [Realm Royale - Official Twitter](https://twitter.com/RealmRoyale)
+
+* [Realm Royale - Official Youtube](https://www.youtube.com/channel/UCBaD9cZNKU45752JomHfIBw)
+
+* [Realm Royale - Official Twitch](https://www.twitch.tv/realmroyale)
+
+* [Realm Royale - Discord Server](https://discord.gg/WdfhRBz "Discord Server")
+
+* [Realm Royale - Reddit](https://www.reddit.com/r/RealmRoyale "Reddit")
 
 * [Realm Royale Creator Kit](https://hirezstudios.app.box.com/s/s8o9y27h9ptl68dsiazkddgpiru15aoz "Creator Kit")
 
 * [Realm Royale Content Creator / Community Kit](https://hirezstudios.box.com/s/172g3kaflixopgcw6zsn1hw364sr90s2 "Content Creator / Community Kit")
-
-* [Realm Royale Discord Server](https://discord.gg/WdfhRBz "Discord Server")
-
-* [Realm Royale Reddit](https://www.reddit.com/r/RealmRoyale "Reddit")
 
 * [JSON Formatter](https://jsonformatter.curiousconcept.com "JSON Formatter & Validator")

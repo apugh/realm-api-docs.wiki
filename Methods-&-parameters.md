@@ -277,6 +277,222 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 # APIs
 
+### Get Leaderboard
+><i>/**GetLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}</i><br/>Returns leaderboard information for a particular queue.<br/><br/>DON'T SPAM THE CALLS!<br/>EXPECT THIS DATA TO BE CACHED ON AN HOURLY BASIS BECAUSE THE QUERY TO ACQUIRE THE DATA WILL BE EXPENSIVE
+
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetLeaderboard"</b> method </td>
+		<td> ed37a2923b453df1d90f3c3b821da12d </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
+		<td> 20180628012612 </td>
+	</tr>
+	<tr>
+		<td> queue </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids" title="Queue ID">Queue ID</a> </td>
+		<td> 476 </td>
+	</tr>
+	<tr>
+		<td> ranking_criteria </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ranking-criteria" title="Ranking Criteria">Ranking Criteria</a> </td>
+		<td> 1 </td>
+	</tr>
+</table>
+
+
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetLeaderboardJSON/1004/ed37a2923b453df1d90f3c3b821da12d/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/476/1
+
+**Response**: JSON
+```json
+{
+	"queue_id": 476,
+	"queue": "Quad",
+	"last_updated": "3\/18\/2018 5:14:27 PM",
+	"leaderboard": [{
+		"rank": 1,
+		"player_name": "BestPlayer",
+		"player_id": 1242243,
+		"matches": 234,
+		"team_wins": 15,
+		"team_avg_placement": 5
+	},
+	{
+		"rank": 2,
+		"player_name": "2ndBestPlayer",
+		"player_id": 1242244,
+		"matches": 423,
+		"team_wins": 16,
+		"team_avg_placement": 5.1
+	}],
+}
+```
+***
+### Get Match Details
+><i>/**GetMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}</i><br/>Returns end of match stats for a particular match.<br/><br/><b>INTRA-MATCH STATS AREN'T AVAILABLE</b>.
+
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetMatchDetails"</b> method </td>
+		<td> 5a20182894eff801b627cfe89681f6ac </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
+		<td> 20180628012612 </td>
+	</tr>
+	<tr>
+		<td> matchId </td>
+		<td> A valid match_id </td>
+		<td> 1793874 </td>
+	</tr>
+</table>
+
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetMatchDetailsJSON/1004/5a20182894eff801b627cfe89681f6ac/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/1793874
+
+**Response**: JSON
+```json
+{
+	"match_id": 1793874,
+	"region": "Europe",
+	"queue_id": 476,
+	"queue": "Quad",
+	"duration_secs": 1805,
+	"teams": [{
+		"id": 383773,
+		"placement": 1,
+		"players": [{
+			"name": "1stPlayer",
+			"id": 3987123,
+			"level": 22,
+			"kills_player": 2,
+			"kills_bot": 1,
+			"assists": 1,
+			"deaths": 1,
+			"damage_player": 3361,
+			"healing_player": 249.999985,
+			"duration_secs": 1422,
+			"damage_taken": 344,
+			"killing_spree_max": 11,
+			"dropped_out_flag": 0,
+			"healing_player_self": 284,
+			"damage_mitigated": 450,
+			"class_name": "Warrior",
+			"class_id": 2594,
+			"damage_done_in_hand": 1231,
+			"mines_wards_placed": 96,
+			"earned_xp": 27100,
+			"earned_tokens": 177
+		}],
+	}],
+}
+```
+***
+### Get Match IDs By Queue
+><i>/**GetMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}</i><br/>Returns all matchID values for a queue for a particular timeframe.
+
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetMatchIdsByQueue"</b> method </td>
+		<td> f5710889f18d346e6a8924fba9866074 </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
+		<td> 20180628012612 </td>
+	</tr>
+	<tr>
+		<td> queue </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids" title="Queue ID">Queue ID</a> </td>
+		<td> 476 </td>
+	</tr>
+	<tr>
+		<td> date </td>
+		<td>  </td>
+		<td>  </td>
+	</tr>
+	<tr>
+		<td> hour </td>
+		<td>  </td>
+		<td>  </td>
+	</tr>
+</table>
+
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetMatchIDsByQueueJSON/1004/f5710889f18d346e6a8924fba9866074/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/{queue}/{date}/{hour}
+
+**Response**: JSON
+```json
+{
+	"active_flag": "n",
+	"match": 1793874
+}
+```
+***
 ### Get Player
 ><i>/**GetPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}</i><br/>Returns basic player information.
 
@@ -596,223 +812,6 @@ This was a successful test with the following parameters added: developer: 1004 
 		"damage_done_in_hand": 300,
 		"wards_mines_placed": 94
 	}]
-}
-```
-***
-
-### Get Leaderboard
-><i>/**GetLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}</i><br/>Returns leaderboard information for a particular queue.<br/><br/>DON'T SPAM THE CALLS!<br/>EXPECT THIS DATA TO BE CACHED ON AN HOURLY BASIS BECAUSE THE QUERY TO ACQUIRE THE DATA WILL BE EXPENSIVE
-
-<table>
-	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
-	</tr>
-	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
-	</tr>
-	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
-	</tr>
-	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetLeaderboard"</b> method </td>
-		<td> ed37a2923b453df1d90f3c3b821da12d </td>
-	</tr>
-	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
-	</tr>
-	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
-	</tr>
-	<tr>
-		<td> queue </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids" title="Queue ID">Queue ID</a> </td>
-		<td> 476 </td>
-	</tr>
-	<tr>
-		<td> ranking_criteria </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ranking-criteria" title="Ranking Criteria">Ranking Criteria</a> </td>
-		<td> 1 </td>
-	</tr>
-</table>
-
-
-**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetLeaderboardJSON/1004/ed37a2923b453df1d90f3c3b821da12d/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/476/1
-
-**Response**: JSON
-```json
-{
-	"queue_id": 476,
-	"queue": "Quad",
-	"last_updated": "3\/18\/2018 5:14:27 PM",
-	"leaderboard": [{
-		"rank": 1,
-		"player_name": "BestPlayer",
-		"player_id": 1242243,
-		"matches": 234,
-		"team_wins": 15,
-		"team_avg_placement": 5
-	},
-	{
-		"rank": 2,
-		"player_name": "2ndBestPlayer",
-		"player_id": 1242244,
-		"matches": 423,
-		"team_wins": 16,
-		"team_avg_placement": 5.1
-	}],
-}
-```
-***
-### Get Match IDs By Queue
-><i>/**GetMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}</i><br/>Returns all matchID values for a queue for a particular timeframe.
-
-<table>
-	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
-	</tr>
-	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
-	</tr>
-	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
-	</tr>
-	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetMatchIdsByQueue"</b> method </td>
-		<td> f5710889f18d346e6a8924fba9866074 </td>
-	</tr>
-	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
-	</tr>
-	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
-	</tr>
-	<tr>
-		<td> queue </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids" title="Queue ID">Queue ID</a> </td>
-		<td> 476 </td>
-	</tr>
-	<tr>
-		<td> date </td>
-		<td>  </td>
-		<td>  </td>
-	</tr>
-	<tr>
-		<td> hour </td>
-		<td>  </td>
-		<td>  </td>
-	</tr>
-</table>
-
-**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetMatchIDsByQueueJSON/1004/f5710889f18d346e6a8924fba9866074/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/{queue}/{date}/{hour}
-
-**Response**: JSON
-```json
-{
-	"active_flag": "n",
-	"match": 1793874
-}
-```
-***
-### Get Match Details
-><i>/**GetMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}</i><br/>Returns end of match stats for a particular match.<br/><br/><b>INTRA-MATCH STATS AREN'T AVAILABLE</b>.
-
-<table>
-	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
-	</tr>
-	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
-	</tr>
-	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
-	</tr>
-	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetMatchDetails"</b> method </td>
-		<td> 5a20182894eff801b627cfe89681f6ac </td>
-	</tr>
-	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
-	</tr>
-	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
-	</tr>
-	<tr>
-		<td> matchId </td>
-		<td> A valid match_id </td>
-		<td> 1793874 </td>
-	</tr>
-</table>
-
-**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetMatchDetailsJSON/1004/5a20182894eff801b627cfe89681f6ac/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/1793874
-
-**Response**: JSON
-```json
-{
-	"match_id": 1793874,
-	"region": "Europe",
-	"queue_id": 476,
-	"queue": "Quad",
-	"duration_secs": 1805,
-	"teams": [{
-		"id": 383773,
-		"placement": 1,
-		"players": [{
-			"name": "1stPlayer",
-			"id": 3987123,
-			"level": 22,
-			"kills_player": 2,
-			"kills_bot": 1,
-			"assists": 1,
-			"deaths": 1,
-			"damage_player": 3361,
-			"healing_player": 249.999985,
-			"duration_secs": 1422,
-			"damage_taken": 344,
-			"killing_spree_max": 11,
-			"dropped_out_flag": 0,
-			"healing_player_self": 284,
-			"damage_mitigated": 450,
-			"class_name": "Warrior",
-			"class_id": 2594,
-			"damage_done_in_hand": 1231,
-			"mines_wards_placed": 96,
-			"earned_xp": 27100,
-			"earned_tokens": 177
-		}],
-	}],
 }
 ```
 ***

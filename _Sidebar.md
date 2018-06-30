@@ -22,19 +22,20 @@
 
 + [Calling API Methods](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#calling-api-methods)
 
-	+ [Classes IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names)
+	+ [Parameters](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#parameters)
+		+ [Classes IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names)
 
-	+ [Queue IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids)
+		+ [Queue IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids)
 
-	+ [Ranking Criteria](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ranking-criteria)
+		+ [Ranking Criteria](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ranking-criteria)
 
-	+ [Player Status](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#player-status)
+		+ [Player Status](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#player-status)
 
-	+ [Rank tiers & divisions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#rank-tiers--divisions)
+		+ [Rank tiers & divisions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#rank-tiers--divisions)
 
-		+ [Tiers](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#tiers)
+			+ [Tiers](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#tiers)
 
-		+ [Divisions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#divisions)
+			+ [Divisions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#divisions)
 
 [Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters)
 

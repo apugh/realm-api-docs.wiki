@@ -221,3 +221,29 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> Quad </td>
 	</tr>
 </table>
+
+
+## Ranking Criteria
+
+<table>
+	<tr>
+		<th> ID </th>
+		<th> Description </th>
+	</tr>
+	<tr>
+		<td> 1 </td>
+		<td> Team Wins </td>
+	</tr>
+	<tr>
+		<td> 2 </td>
+		<td> Team Average Placement (shown below) </td>
+	</tr>
+	<tr>
+		<td> 3 </td>
+		<td> Individual Average Kills </td>
+	</tr>
+	<tr>
+		<td> 4 </td>
+		<td> Winrate </td>
+	</tr>
+</table>

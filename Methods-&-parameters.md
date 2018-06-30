@@ -341,7 +341,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 
 ### Get Player Stats
-><i>/**GetPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player stats for each [Queue Id(https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids) and [Class (https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names)] combination.<br/><br/><b>Average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
+><i>/**GetPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player stats for each [Queue Id](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids) and [Class] (https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names) combination.<br/><br/><b>Average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
 
 <table>
 	<tr>

@@ -306,16 +306,63 @@ To retrieve all information from the Realm Royale API, you will need to append a
 ## Rank tiers & divisions
 > Ranking is based on the player's placement in their top 50 matches (even if they haven't played 50 matches, they will still receive a rank based on the placement in all of the current matches).<br/><br/>Players can only work their way up the ranks by placing higher and higher in matches, and can't fall over time.<br/>Once a player has reached 50 wins, the game will also track the total number of eliminations they have made within those top 50 games.<br/><br/>Each queue (solo, duo and squad) has its own separate ranking. 
 
+### Tiers
+
 <table>
 	<tr>
-		<th> ID </th>
-		<th> Name </th>
-		<th> Image </th>
+		<td> ID </td>
+		<td> Name </td>
+		<td> Image </td>
 	</tr>
 	<tr>
 		<td> 0 </td>
 		<td> Unranked / Qualifying </td>
 		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/8e/RankIcon_Qualifying.png/128px-RankIcon_Qualifying.png"/> </td>
+	</tr>
+	<tr>
+		<td> 1-5 </td>
+		<td> Bronze </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/6/6e/RankIcon_Bronze_1.png/128px-RankIcon_Bronze_1.png"/> </td>
+	</tr>
+	<tr>
+		<td> 6-10 </td>
+		<td> Silver </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/17/RankIcon_Silver_1.png/128px-RankIcon_Silver_1.png"/> </td>
+	</tr>
+	<tr>
+		<td> 11-15 </td>
+		<td> Gold </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/e/ed/RankIcon_Gold_1.png/128px-RankIcon_Gold_1.png"/> </td>
+	</tr>
+	<tr>
+		<td> 15-20 </td>
+		<td> Platinum </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/c/c3/RankIcon_Platinum_1.png/128px-RankIcon_Platinum_1.png"/> </td>
+	</tr>
+	<tr>
+		<td> 20-25 </td>
+		<td> Diamond </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/f/f1/RankIcon_Diamond_1.png/128px-RankIcon_Diamond_1.png"/> </td>
+	</tr>
+	<tr>
+		<td> 26 </td>
+		<td> Master </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/9c/RankIcon_Master.png/128px-RankIcon_Master.png"/> </td>
+	</tr>
+	<tr>
+		<td> 27 </td>
+		<td> Grandmaster </td>
+		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/86/RankIcon_Grandmaster.png/128px-RankIcon_Grandmaster.png"/> </td>
+	</tr>
+</table>
+
+### Divisions
+
+<table>
+	<tr>
+		<th> ID </th>
+		<th> Name </th>
+		<th> Image </th>
 	</tr>
 	<tr>
 		<td> 1 </td>
@@ -441,15 +488,5 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> 25 </td>
 		<td> Diamond I </td>
 		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/f/f1/RankIcon_Diamond_1.png/128px-RankIcon_Diamond_1.png"/> </td>
-	</tr>
-	<tr>
-		<td> 26 </td>
-		<td> Master </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/9c/RankIcon_Master.png/128px-RankIcon_Master.png"/> </td>
-	</tr>
-	<tr>
-		<td> 27 </td>
-		<td> Grandmaster </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/86/RankIcon_Grandmaster.png/128px-RankIcon_Grandmaster.png"/> </td>
 	</tr>
 </table>

@@ -174,7 +174,6 @@ To retrieve all information from the Realm Royale API, you will need to append a
 
 ### Parameters
 
-***
 #### Classes IDs
 > There are multiple Classes in Realm Royale. Each one has its own unique abilities and fighting style.<br/><br/>Each class has a unique passive bonus, movement ability, and 4 special abilities.<br/>Additionally each class can craft a unique weapon at the forge.
 
@@ -472,6 +471,7 @@ Players can only work their way up the ranks by placing higher and higher in mat
 		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/f/f1/RankIcon_Diamond_1.png/128px-RankIcon_Diamond_1.png"/> </td>
 	</tr>
 </table>
+
 ***
 
 #### Ranking Criteria

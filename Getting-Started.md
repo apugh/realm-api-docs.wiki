@@ -151,6 +151,10 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<th> Description </th>
 	</tr>
 	<tr>
+		<td> Approved </td>
+		<td> When you got a Session (session_id) </td>
+	</tr>
+	<tr>
 		<td> Error while comparing Server and Client timestamp </td>
 		<td>  </td>
 	</tr>

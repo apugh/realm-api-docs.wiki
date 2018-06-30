@@ -194,6 +194,10 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> Exception while validating developer access </td>
 		<td> You've submit a wrong devID and/or authKey </td>
 	</tr>
+	<tr>
+		<td> Invalid session id </td>
+		<td> You've an invalid or "died" session_id </td>
+	</tr>
 </table>
 Or if the ret_msg is containing: dailylimit (7500 requests reached) / 404
 ""

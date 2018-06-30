@@ -220,18 +220,22 @@ To retrieve all information from the Realm Royale API, you will need to append a
 	<tr>
 		<th> ID </th>
 		<th> Name </th>
+		<th> In-game name </th>
 	</tr>
 	<tr>
 		<td> 474 </td>
 		<td> Solo </td>
+		<td> LIVE Solo </td>
 	</tr>
 	<tr>
 		<td> 475 </td>
 		<td> Duo </td>
+		<td> LIVE Duo </td>
 	</tr>
 	<tr>
 		<td> 476 </td>
 		<td> Quad </td>
+		<td> LIVE Quad </td>
 	</tr>
 </table>
 

@@ -164,6 +164,14 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td>  </td>
 	</tr>
 	<tr>
+		<td> Exception - Timestamp Your signature: {signature} Your timestamp: {timestamp} Your session ID: {session_id} </td>
+		<td>  </td>
+	</tr>
+	<tr>
+		<td> Exception while validating developer access </td>
+		<td> You've submit a wrong devID and/or authKey </td>
+	</tr>
+	<tr>
 		<td> Failed to validate DeveloperId </td>
 		<td>  </td>
 	</tr>
@@ -172,19 +180,11 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td>  </td>
 	</tr>
 	<tr>
-		<td> Exception - Timestamp Your signature: {signature} Your timestamp: {timestamp} Your session ID: {session_id} </td>
-		<td>  </td>
-	</tr>
-	<tr>
-		<td> Unauthorized Developer Id </td>
-		<td>  </td>
+		<td> Invalid session id. </td>
+		<td> You've an invalid or "died" <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions" title="Session">Session</a> </td>
 	</tr>
 	<tr>
 		<td> Invalid signature </td>
-		<td>  </td>
-	</tr>
-	<tr>
-		<td> No Match Details:{match_id} </td>
 		<td>  </td>
 	</tr>
 	<tr>
@@ -192,12 +192,12 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> You've 25 <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions" title="Session">Sessions</a> active actually </td>
 	</tr>
 	<tr>
-		<td> Exception while validating developer access </td>
-		<td> You've submit a wrong devID and/or authKey </td>
+		<td> No Match Details:{match_id} </td>
+		<td>  </td>
 	</tr>
 	<tr>
-		<td> Invalid session id. </td>
-		<td> You've an invalid or "died" <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions" title="Session">Session</a> </td>
+		<td> Unauthorized Developer Id </td>
+		<td>  </td>
 	</tr>
 </table>
 Or if the ret_msg is containing: dailylimit (7500 requests reached) / 404

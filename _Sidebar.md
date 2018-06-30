@@ -10,8 +10,6 @@
 
 + [Credentials](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials)
 
-+ [Calling API Methods](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#calling-api-methods)
-
 + [Sessions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions)
 
 + [Signature](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature)
@@ -22,19 +20,21 @@
 
 + [Platform Endpoint Base URLs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls)
 
-+ [Classes IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names)
++ [Calling API Methods](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#calling-api-methods)
 
-+ [Queue IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids)
+	+ [Classes IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names)
 
-+ [Ranking Criteria](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ranking-criteria)
+	+ [Queue IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids)
 
-+ [Player Status](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#player-status)
+	+ [Ranking Criteria](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ranking-criteria)
 
-+ [Rank tiers & divisions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#rank-tiers--divisions)
+	+ [Player Status](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#player-status)
 
-	+ [Tiers](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#tiers)
+	+ [Rank tiers & divisions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#rank-tiers--divisions)
 
-	+ [Divisions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#divisions)
+		+ [Tiers](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#tiers)
+
+		+ [Divisions](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#divisions)
 
 [Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters)
 

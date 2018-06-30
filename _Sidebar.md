@@ -26,23 +26,30 @@
 
 	+ [Create Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session)
 
-	+ [Get Data Used](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-data-used)
-
 	+ [Get Hi-Rez Server Status](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-hi-rez-server-status)
-
-	+ [Get Patch Info](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-patch-info)
 
 	+ [Ping](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ping)
 
 	+ [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
 
-* [APIs](https://github.com/apugh/realm-api-proposal/wiki/Methods-%26-parameters/_edit#apis)
+* [General information](https://github.com/apugh/realm-api-proposal/wiki/Methods-%26-parameters#apis)
+	+ [Get Data Used](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-data-used)
+
+	+ Get Gods
+
+	+ Get Items
 
 	+ [Get Leaderboard](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-leaderboard)
 
+	+ [Get Patch Info](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-patch-info)
+
+* [Match information](https://github.com/apugh/realm-api-proposal/wiki/Methods-%26-parameters#apis)
 	+ [Get Match Details](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-details)
 
 	+ [Get Match Ids By Queue](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue)
+
+* [Player Information](https://github.com/apugh/realm-api-proposal/wiki/Methods-%26-parameters)
+	+ Get Friends
 
 	+ [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
 

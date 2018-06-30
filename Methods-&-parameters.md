@@ -210,7 +210,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 ```
 ***
 ### Ping
-><i>/**Ping**[ResponseFormat]</i><br/>A quick way of validating access to the Realm Royale API.
+><i>/**Ping**[ResponseFormat]</i><br/>A quick way of validating availabiltiy of the Realm Royale API.
 <table>
 	<tr>
 		<th> Parameter </th>

@@ -559,7 +559,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> player </td>
-		<td> playerId (int), playerName (string) or steamId (int) </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a> </td>
 		<td> RealmHero </td>
 	</tr>
 	<tr>
@@ -621,7 +621,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> player </td>
-		<td> playerId (int) </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a> </td>
 		<td> 123 </td>
 	</tr>
 </table>
@@ -701,7 +701,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> player </td>
-		<td> playerId (int) or playerName (string) </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a> </td>
 		<td> 123 </td>
 	</tr>
 </table>
@@ -826,7 +826,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> player </td>
-		<td> playerId (int) or playerName (string) </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a> </td>
 		<td> RealmHero </td>
 	</tr>
 </table>

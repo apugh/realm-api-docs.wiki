@@ -555,7 +555,86 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
+### Get Player Match History
+><i>/**GetPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns high level data regarding matches played in the past 30 days.<br/><br/>LIMITED TO THE 50 MOST RECENT MATCHES.
 
+<table>
+	<tr>
+		<th> Parameter </th>
+		<th> Description </th>
+		<th> Example </th>
+	</tr>
+	<tr>
+		<td> ResponseFormat </td>
+		<td> JSON or XML </td>
+		<td> json </td>
+	</tr>
+	<tr>
+		<td> devID </td>
+		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
+		<td> 1004 </td>
+	</tr>
+	<tr>
+		<td> signature </td>
+		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerMatchHistory"</b> method </td>
+		<td> 0eae1e63636000af32bf350606d8f0cf </td>
+	</tr>
+	<tr>
+		<td> session_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
+		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+	</tr>
+	<tr>
+		<td> timestamp </td>
+		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
+		<td> 20180628012612 </td>
+	</tr>
+	<tr>
+		<td> player </td>
+		<td> playerId (int) </td>
+		<td> 123 </td>
+	</tr>
+</table>
+
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPlayerMatchHistoryJSON/1004/0eae1e63636000af32bf350606d8f0cf/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
+
+**Response**: JSON
+```json
+{
+	"name": "RealmHero",
+	"id": 123,
+	"matches": [{
+		"match_id": 526153,
+		"match_datetime": "6\/14\/2018 5:14:27 PM",
+		"match_duration_secs": 1243,
+		"map_game": "LIVE Royale Map",
+		"match_queue_name": "Duo",
+		"match_queue_id": 475,
+		"class_name": "Mage",
+		"class_id": 2285,
+		"team_id": 123828,
+		"region": "Brazil",
+		"gold": 0,
+		"kills": 1,
+		"creeps": 1,
+		"assists": 0,
+		"deaths": 1,
+		"minutes": 8,
+		"time_in_match_seconds": 513,
+		"placement": 17,
+		"damage": 2295,
+		"damage_taken": 1949,
+		"healing_player": 325,
+		"healing_player_self": 308,
+		"healing_bot": 0,
+		"killing_spree_max": 1,
+		"damage_mitigated": 1500,
+		"damage_done_in_hand": 300,
+		"wards_mines_placed": 94
+	}]
+}
+```
+***
 ### Get Player Stats
 ><i>/**GetPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player stats for each [Queue Id](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids) and [Class](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names) combination.<br/><br/><b>Average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
 
@@ -732,86 +811,6 @@ This was a successful test with the following parameters added: developer: 1004 
 	"status_id": 3,
 	"status": "In Game",
 	"ret_msg": null
-}
-```
-***
-### Get Player Match History
-><i>/**GetPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns high level data regarding matches played in the past 30 days.<br/><br/>LIMITED TO THE 50 MOST RECENT MATCHES.
-
-<table>
-	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
-	</tr>
-	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
-	</tr>
-	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
-	</tr>
-	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerMatchHistory"</b> method </td>
-		<td> 0eae1e63636000af32bf350606d8f0cf </td>
-	</tr>
-	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
-	</tr>
-	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
-	</tr>
-	<tr>
-		<td> player </td>
-		<td> playerId (int) </td>
-		<td> 123 </td>
-	</tr>
-</table>
-
-**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPlayerMatchHistoryJSON/1004/0eae1e63636000af32bf350606d8f0cf/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123
-
-**Response**: JSON
-```json
-{
-	"name": "RealmHero",
-	"id": 123,
-	"matches": [{
-		"match_id": 526153,
-		"match_datetime": "6\/14\/2018 5:14:27 PM",
-		"match_duration_secs": 1243,
-		"map_game": "LIVE Royale Map",
-		"match_queue_name": "Duo",
-		"match_queue_id": 475,
-		"class_name": "Mage",
-		"class_id": 2285,
-		"team_id": 123828,
-		"region": "Brazil",
-		"gold": 0,
-		"kills": 1,
-		"creeps": 1,
-		"assists": 0,
-		"deaths": 1,
-		"minutes": 8,
-		"time_in_match_seconds": 513,
-		"placement": 17,
-		"damage": 2295,
-		"damage_taken": 1949,
-		"healing_player": 325,
-		"healing_player_self": 308,
-		"healing_bot": 0,
-		"killing_spree_max": 1,
-		"damage_mitigated": 1500,
-		"damage_done_in_hand": 300,
-		"wards_mines_placed": 94
-	}]
 }
 ```
 ***

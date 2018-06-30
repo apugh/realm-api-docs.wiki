@@ -791,7 +791,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ## Get Player Status
-><i>/**GetPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player online/offline status.
+><i>/**GetPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns [``player online/offline status``](https://github.com/apugh/realm-api-proposal/wiki/Methods-%26-parameters#player-status).
 
 <table>
 	<tr>
@@ -893,7 +893,7 @@ There are currently 5 playable classes:
 ***
 
 ## Player Status
-
+Returns Player Status as follows:
 <table>
 	<tr>
 		<th> ID </th>

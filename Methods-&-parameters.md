@@ -1,4 +1,4 @@
-## Calling API Methods
+# Calling API Methods
 ><i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i><br/>The url format for calling a method from the api
 
 <table>
@@ -30,7 +30,7 @@
 
 # Connectivity
 
-### Create Session
+## Create Session
 ><i>/**CreateSession**[ResponseFormat]/{devID}/{signature}/{timestamp}</i><br/>A required step to Authenticate the developerId/signature for further API use.
 
 <table>
@@ -141,7 +141,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 }
 ```
 ***
-### Get Hi-Rez Server Status
+## Get Hi-Rez Server Status
 ><i>/**GetHiRezServerStatus**[ResponseFormat]/{devID}/{signature}/{session}/{timestamp}</i><br/>Returns UP/DOWN status for the primary game/platform environments.<br/><br/>DATA IS CACHED ONCE A MINUTE.
 
 <table>
@@ -190,7 +190,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 }
 ```
 ***
-### Get Patch Info
+## Get Patch Info
 ><i>/**GetPatchInfo**[ResponseFormat]/{devID}/{signature}/{session}/{timestamp}</i><br/>Returns information about current deployed patch.<br/><br/>CURRENTLY, THIS INFORMATION ONLY INCLUDES PATCH VERSION.
 
 <table>
@@ -239,7 +239,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 }
 ```
 ***
-### Ping
+## Ping
 ><i>/**Ping**[ResponseFormat]</i><br/>A quick way of validating availabiltiy of the Realm Royale API.
 <table>
 	<tr>
@@ -262,7 +262,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 RealmAPI (ver 1.0.0.0) [PATCH - 0.3.225.0] - Ping successful. Server Date:6/28/2018 1:26:12 AM
 ````
 ***
-### Test Session
+## Test Session
 ><i>/**TestSession**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}</i><br/>A means of validating that a session is established.
 <table>
 	<tr>
@@ -305,9 +305,9 @@ RealmAPI (ver 1.0.0.0) [PATCH - 0.3.225.0] - Ping successful. Server Date:6/28/2
 This was a successful test with the following parameters added: developer: 1004 time: 6/28/2018 1:26:12 AM signature: 776593aeca54002ea815a1b6ea4c7c7e session: 1465AFCA32DBDB800CEF8C72F296C52C
 ````
 ***
-# APIs
+# General informations
 
-### Get Leaderboard
+## Get Leaderboard
 ><i>/**GetLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}</i><br/>Returns leaderboard information for a particular queue.<br/><br/>DON'T SPAM THE CALLS!<br/>EXPECT THIS DATA TO BE CACHED ON AN HOURLY BASIS BECAUSE THE QUERY TO ACQUIRE THE DATA WILL BE EXPENSIVE
 
 <table>
@@ -381,7 +381,7 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
-### Get Match Details
+## Get Match Details
 ><i>/**GetMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}</i><br/>Returns end of match stats for a particular match.<br/><br/><b>INTRA-MATCH STATS AREN'T AVAILABLE</b>.
 
 <table>
@@ -462,7 +462,7 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
-### Get Match IDs By Queue
+## Get Match IDs By Queue
 ><i>/**GetMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}</i><br/>Returns all matchID values for a queue for a particular timeframe.
 
 <table>
@@ -585,7 +585,7 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
-### Get Player Match History
+## Get Player Match History
 ><i>/**GetPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns high level data regarding matches played in the past 30 days.<br/><br/>LIMITED TO THE 50 MOST RECENT MATCHES.
 
 <table>
@@ -665,7 +665,7 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
-### Get Player Stats
+## Get Player Stats
 ><i>/**GetPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player stats for each [Queue Id](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids) and [Class](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names) combination.<br/><br/><b>Average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
 
 <table>
@@ -790,7 +790,7 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
-### Get Player Status
+## Get Player Status
 ><i>/**GetPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player online/offline status.
 
 <table>
@@ -845,9 +845,9 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 
-### Parameters
+# API Parameters Details
 
-#### Classes IDs
+## Classes IDs
 > There are multiple Classes in Realm Royale. Each one has its own unique abilities and fighting style.<br/><br/>Each class has a unique passive bonus, movement ability, and 4 special abilities.<br/>Additionally each class can craft a unique weapon at the forge.
 
 There are currently 5 playable classes: 
@@ -892,7 +892,7 @@ There are currently 5 playable classes:
 
 ***
 
-#### Player Status
+## Player Status
 
 <table>
 	<tr>
@@ -927,7 +927,7 @@ There are currently 5 playable classes:
 
 ***
 
-#### Queue IDs
+### Queue IDs
 
 <table>
 	<tr>
@@ -954,12 +954,12 @@ There are currently 5 playable classes:
 
 ***
 
-#### Rank tiers & divisions
+## Rank tiers & divisions
 > Ranking is based on the player's placement in their top 50 matches (even if they haven't played 50 matches, they will still receive a rank based on the placement in all of the current matches).
 
 Players can only work their way up the ranks by placing higher and higher in matches, and can't fall over time.<br/>Once a player has reached 50 wins, the game will also track the total number of eliminations they have made within those top 50 games.<br/><br/>Each queue (solo, duo and squad) has its own separate ranking. 
 
-##### Tiers
+### Tiers
 > Ranked has several tiers that players can be placed in, from Bronze to Grandmaster. Players without a tier will be set as Unranked.
 <table>
 	<tr>
@@ -1009,7 +1009,7 @@ Players can only work their way up the ranks by placing higher and higher in mat
 	</tr>
 </table>
 
-##### Divisions
+### Divisions
 >Each tier except for Master and Grandmaster is divided in 5 divisions.
 
 <table>
@@ -1147,7 +1147,7 @@ Players can only work their way up the ranks by placing higher and higher in mat
 
 ***
 
-#### Ranking Criteria
+## Ranking Criteria
 
 <table>
 	<tr>

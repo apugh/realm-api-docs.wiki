@@ -36,7 +36,7 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 * [Realm Royale](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Game")
 
-* [Realm Royale - Discord](https://discord.gg/WdfhRBz "Discord Server")
+* [Realm Royale - Discord](http://www.discord.gg/realmroyale "Discord Server")
 
 * [Realm Royale - Forums](https://steamcommunity.com/app/813820/discussions)
 

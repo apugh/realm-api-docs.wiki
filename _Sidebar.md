@@ -22,6 +22,10 @@
 
 + [Platform Endpoint Base URLs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls)
 
++ [Class IDs and names](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names)
+
++ [Queue IDs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids)
+
 [Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters)
 
 * [Connectivity](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#connectivity)

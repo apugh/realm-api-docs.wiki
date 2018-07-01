@@ -9,8 +9,8 @@ namespace RealmRoyaleAPIWrapper {
 			public string ret_msg { get; set; }
 			public string session_id { get; set; }
 			public string timestamp { get; set; }
-			public override string ToString() {
-				return string.Format("[Session Ret_msg={0}, Session_id={1}, Timestamp={2}]", ret_msg, session_id, timestamp);
+			public override string ToString () {
+				return string.Format ("[Session Ret_msg={0}, Session_id={1}, Timestamp={2}]", this.ret_msg, this.session_id, this.timestamp);
 			}
 		}
 		public class RealmAPI {
@@ -27,8 +27,8 @@ namespace RealmRoyaleAPIWrapper {
 			
 			public void CreateSession () {
 				string url = string.Format ("{0}/createsessionjson/{1}/{2}/{3}", baseEndpoint, this.devID, this.GenerateSignature ("createsession"), this.GetTimeStamp ());
-				currentSession = this.Deserialize <Session> (this.RequestURL (url));
-				System.Console.WriteLine (currentSession);
+				this.currentSession = this.Deserialize <Session> (this.RequestURL (url));
+				System.Console.WriteLine (this.currentSession);
 			}
 			
 			private string RequestURL (string url) {
@@ -65,7 +65,7 @@ namespace RealmRoyaleAPIWrapper {
 			}
 			public string GenerateSignature (string method, string timestamp = "") {
 				if (string.IsNullOrEmpty (method)) return string.Empty;
-				return GetMD5Hash (this.devID + method + this.authKey + (string.IsNullOrEmpty (timestamp) ? GetTimeStamp () : timestamp));
+				return GetMD5Hash (this.devID + method + this.authKey + (string.IsNullOrEmpty (timestamp) ? this.GetTimeStamp () : timestamp));
 			}
 			
 			public string GetTimeStamp (string format = "yyyyMMddHHmmss") {

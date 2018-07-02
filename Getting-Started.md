@@ -31,8 +31,9 @@ Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsA
 To do so you will start a session (via the [``CreateSession``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method) and receive a <i>``Session``</i>. Sessions are used for authentication, security, monitoring, and throttling.
 
 Once you obtain a <i>``Session``</i>, you will pass it to other methods for authentication.
-
 Each session only lasts for 15 minutes and must be recreated afterward.
+
+More details regarding Session creation are provided later in this document.
 ***
 ## Signature
 ><i>A MD5 hash of (devID + method + authKey + timestamp)</i>

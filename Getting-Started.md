@@ -59,6 +59,33 @@ public string generateSignature (devId, method, authKey, timestamp) {
 var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
 ```
 
+##### Java Sample:
+```java
+private static String generateSignature(String devId, String authKey, String endpoint, String timestamp) {
+  String templateSignature = devId + endpoint + authKey + timestamp;
+  StringBuilder signatureBuilder = new StringBuilder();
+  try {
+    MessageDigest md = MessageDigest.getInstance("MD5");
+    md.update(templateSignature.getBytes());
+    byte[] bytes = md.digest();
+
+    for (byte b : bytes) {
+      String hex = Integer.toHexString(0xff & b);
+      if (hex.length() == 1) {
+        signatureBuilder.append("0");
+      }
+      signatureBuilder.append(hex);
+    }
+  } catch (NoSuchAlgorithmException e) {
+    e.printStackTrace();
+  }
+
+  return signatureBuilder.toString();
+}
+
+public final String signature = generateSignature(1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimestamp());
+```
+
 ##### Javascript Sample:
 ```js
 const md5 = require ('md5');
@@ -87,6 +114,17 @@ public static string getTimeStamp (string format = "yyyyMMddHHmmss") {
 	return System.DateTime.UtcNow.ToString (format); 
 }
 var timestamp = getTimeStamp ();
+```
+
+##### Java Sample:
+```java
+private static String getTimestamp() {
+  SimpleDateFormat sdf = new SimpleDateFormat("yyyyMMddHHmmss");
+  sdf.setTimeZone(new SimpleTimeZone(SimpleTimeZone.UTC_TIME, "UTC"));
+  return sdf.format(new Date());
+}
+
+public final String timestamp = getTimestamp();
 ```
 
 ##### Javascript Sample:

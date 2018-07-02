@@ -157,6 +157,10 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td> When you got a <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions" title="Session">Session</a> </td>
 	</tr>
 	<tr>
+		<td> Daily request limit reached </td>
+		<td>  </td>
+	</tr>
+	<tr>
 		<td> Error while comparing Server and Client timestamp </td>
 		<td>  </td>
 	</tr>
@@ -169,7 +173,7 @@ To retrieve all information from the Realm Royale API, you will need to append a
 		<td>  </td>
 	</tr>
 	<tr>
-		<td> Exception while validating developer access </td>
+		<td> Exception while validating developer access.Invalid signature. </td>
 		<td> You've submit a wrong devID and/or authKey </td>
 	</tr>
 	<tr>

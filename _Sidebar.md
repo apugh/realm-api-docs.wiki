@@ -89,4 +89,6 @@
 
 + [C#](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples#csharp)
 
++ [Java](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples#java)
+
 + [Python](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples#python)

@@ -45,7 +45,7 @@
 
 	+ [Get Patch Info](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-patch-info)
 
-* [Match information](https://github.com/apugh/realm-api-proposal/wiki/Methods-%26-parameters#apis)
+* Match Information
 	+ [Get Match Details](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-details)
 
 	+ [Get Match Ids By Queue](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue)

@@ -187,8 +187,9 @@ To retrieve all information from the Realm Royale API, you will need to append a
 
 <table>
 	<tr>
-		<th> Message Error </th>
+		<th> Message </th>
 		<th> Description </th>
+		<th> Where it can be returned </th>
 	</tr>
 	<tr>
 		<td> Approved </td>

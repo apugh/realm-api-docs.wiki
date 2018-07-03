@@ -32,7 +32,7 @@
 
 	+ [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
 
-* General information
+* [General Information](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#general-informations)
 	+ [Get Data Used](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-data-used)
 
 	+ Get Gods
@@ -61,29 +61,29 @@
 
 	+ [Get Player Status](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-status)
 
-* API Parameters Details
-	+ Classes
+* [API Parameters Details](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#api-parameters-details)
+	+ [Classes](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#classes)
 
-	+ Date
+	+ [Date](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#date)
 
-	+ Hour
+	+ [Hour](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#hour)
 
-	+ Language
+	+ [Language](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#language)
 
-	+ Match ID
+	+ [Match ID](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#match-id)
 
-	+ Player
+	+ [Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player)
 
-	+ Player Status
+	+ [Player Status](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player-status)
 
-	+ Queue
+	+ [Queue](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#queue)
 
-	+ Rank tier & division
-		+ Tier
+	+ [Rank tier & division](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#rank-tier--division)
+		+ [Tier](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#tier)
 
-		+ Division
+		+ [Division](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#division)
 
-	+ Ranking Criteria
+	+ [Ranking Criteria](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ranking-criteria)
 
 [Codes examples](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples)
 

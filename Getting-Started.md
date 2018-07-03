@@ -42,6 +42,8 @@ Actually the authKey isn't passed directly, but instead embedded and hashed in a
 
 It's a combination of devID, authKey, method (without the response format), and the [``Timestamp``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp).
 
+string: {devid}{method}{authKey}{timestamp} - converted to MD5 - for example strings will be like: 1004createsession23DF3C7E9BD14D84BF892AD206B6755C20170804143735 -> MD5 -> cbda2611f11b4e229ea1db6838de0ac5
+
 ##### C# Sample:
 ```csharp
 private static string GetMD5Hash (string input) {
@@ -61,29 +63,29 @@ var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892
 
 ##### Java Sample:
 ```java
-private static String generateSignature(String devId, String authKey, String endpoint, String timestamp) {
-  String templateSignature = devId + endpoint + authKey + timestamp;
-  StringBuilder signatureBuilder = new StringBuilder();
+private static String generateSignature (String devId, String authKey, String method, String timestamp) {
+  String templateSignature = devId + method + authKey + timestamp;
+  StringBuilder signatureBuilder = new StringBuilder ();
   try {
-    MessageDigest md = MessageDigest.getInstance("MD5");
-    md.update(templateSignature.getBytes());
-    byte[] bytes = md.digest();
+    MessageDigest md = MessageDigest.getInstance ("MD5");
+    md.update (templateSignature.getBytes ());
+    byte [] bytes = md.digest ();
 
     for (byte b : bytes) {
-      String hex = Integer.toHexString(0xff & b);
-      if (hex.length() == 1) {
-        signatureBuilder.append("0");
+      String hex = Integer.toHexString (0xff & b);
+      if (hex.length () == 1) {
+        signatureBuilder.append ("0");
       }
-      signatureBuilder.append(hex);
+      signatureBuilder.append (hex);
     }
   } catch (NoSuchAlgorithmException e) {
-    e.printStackTrace();
+    e.printStackTrace ();
   }
 
-  return signatureBuilder.toString();
+  return signatureBuilder.toString ();
 }
 
-public final String signature = generateSignature(1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimestamp());
+public final String signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimestamp ());
 ```
 
 ##### Javascript Sample:
@@ -97,16 +99,16 @@ var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892
 
 ##### Python Sample:
 ```python
-from hashlib import md5 as getMD5Hash
+from hashlib import md5 as GetMD5Hash
 def __encode__ (_input, encodeType: str = "utf-8"):
 	return str (_input).encode (encodeType)
 def generateSignature (devId, method, authKey, timestamp):
-	return getMD5Hash (__encode__ (devId) + __encode__ (method) + __encode__ (authKey) + __encode__ (timestamp)).hexdigest ()
+	return GetMD5Hash (__encode__ (devId) + __encode__ (method) + __encode__ (authKey) + __encode__ (timestamp)).hexdigest ()
 signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
 ```
 ***
 ## Timestamp
-><i>The current UTC timestamp formatted to '``YYYYMMDDHHmmss``'.</i>
+><i>The current UTC UTC time (GMT +0) formatted to '``YYYYMMDDHHmmss``'.</i><br/>Will be like 20170804143735 - for 08.04.2017 2:37:35 PM (UTC)
 
 ##### C# Sample:
 ```csharp
@@ -118,13 +120,13 @@ var timestamp = getTimeStamp ();
 
 ##### Java Sample:
 ```java
-private static String getTimestamp() {
-  SimpleDateFormat sdf = new SimpleDateFormat("yyyyMMddHHmmss");
-  sdf.setTimeZone(new SimpleTimeZone(SimpleTimeZone.UTC_TIME, "UTC"));
-  return sdf.format(new Date());
+private static String getTimestamp () {
+  SimpleDateFormat sdf = new SimpleDateFormat ("yyyyMMddHHmmss");
+  sdf.setTimeZone (new SimpleTimeZone (SimpleTimeZone.UTC_TIME, "UTC"));
+  return sdf.format (new Date ());
 }
 
-public final String timestamp = getTimestamp();
+public final String timestamp = getTimestamp ();
 ```
 
 ##### Javascript Sample:
@@ -187,9 +189,8 @@ To retrieve all information from the Realm Royale API, you will need to append a
 
 <table>
 	<tr>
-		<th> Message </th>
+		<th> Message Error </th>
 		<th> Description </th>
-		<th> Where it can be returned </th>
 	</tr>
 	<tr>
 		<td> Approved </td>

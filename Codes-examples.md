@@ -1,6 +1,6 @@
 ## CSharp
 #### Requeriments:
-* [System.Web.Extensions.dll](https://msdn.microsoft.com/pt-br/library/system.web.script.serialization.javascriptserializer(v=vs.110).aspx)
+* [System.Web.Extensions.dll](https://msdn.microsoft.com/pt-br/library/system.web.script.serialization.javascriptserializer(v=vs.110).aspx) - JSON Serializing
 
 ```csharp
 namespace RealmRoyaleAPIWrapper {
@@ -201,10 +201,10 @@ class Program {
 ```
 ## Python
 #### Requeriments:
-* [Requests](https://pypi.org/project/requests)
+* [Requests](https://pypi.org/project/requests) - Http Client
 ```python
 import requests
-from hashlib import md5 as getMD5Hash
+from hashlib import md5 as GetMD5Hash
 from sys import version_info as pythonVersion
 from datetime import datetime
 
@@ -222,7 +222,7 @@ class RealmAPI:
             return r.json ()
     def generateSignature (self, method: str, timestamp = None):
         time = self.getTimeStamp () if timestamp is None else timestamp
-        return getMD5Hash (self.__encode__ (self.devId) + self.__encode__ (method.lower ()) + self.__encode__ (self.authKey) + self.__encode__ (time)).hexdigest ()
+        return GetMD5Hash (self.__encode__ (self.devId) + self.__encode__ (method.lower ()) + self.__encode__ (self.authKey) + self.__encode__ (time)).hexdigest ()
     def getTimeStamp (self, format = "%Y%m%d%H%M%S"):
         return datetime.utcnow ().strftime (format)
     def createSession (self):

@@ -185,7 +185,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 {
 	"entry_datetime": "2018-06-28 01:26:12.315",
 	"status": "UP",
-	"version": "0.3.225.0",
+	"version": "0.4.232.2",
 	"ret_msg": null
 }
 ```
@@ -232,9 +232,9 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 **Response**: JSON
 ``` json
 {
-	"version": "0.3.225.0",
-	"version_id": 196833,
-	"version_code":  "OB3",
+	"version": "0.4.232.2",
+	"version_id": 262376,
+	"version_code":  "OB4",
 	"ret_msg": null
 }
 ```
@@ -259,7 +259,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 
 **Response**: TEXT PLAIN
 ````
-RealmAPI (ver 1.0.0.0) [PATCH - 0.3.225.0] - Ping successful. Server Date:6/28/2018 1:26:12 AM
+RealmAPI (ver 1.0.0.0) [PATCH - 0.4.232.2] - Ping successful. Server Date:6/28/2018 1:26:12 AM
 ````
 ***
 ## Test Session

@@ -343,12 +343,12 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> queue </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids" title="Queue ID">Queue ID</a> </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#queue" title="Queue ID">Queue ID</a> </td>
 		<td> 476 </td>
 	</tr>
 	<tr>
 		<td> ranking_criteria </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ranking-criteria" title="Ranking Criteria">Ranking Criteria</a> </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ranking-criteria" title="Ranking Criteria">Ranking Criteria</a> </td>
 		<td> 1 </td>
 	</tr>
 </table>
@@ -417,7 +417,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> matchId </td>
-		<td> A valid match_id </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#match-id" title="Match ID">Match ID</a> </td>
 		<td> 1793874 </td>
 	</tr>
 </table>
@@ -503,12 +503,12 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td> date </td>
-		<td>  </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#date" title="Date">Date</a> </td>
 		<td>  </td>
 	</tr>
 	<tr>
 		<td> hour </td>
-		<td>  </td>
+		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#hour" title="Hour">Hour</a> </td>
 		<td>  </td>
 	</tr>
 </table>

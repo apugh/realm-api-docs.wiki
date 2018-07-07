@@ -569,6 +569,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
+<br/><br/>
 **Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPlayerJSON/1004/b2dbe06013c94040b739775776c780a6/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero/hirez
 
 **Response**: JSON
@@ -578,13 +579,32 @@ This was a successful test with the following parameters added: developer: 1004 
 	"id": 123,
 	"last_login_datetime": "6\/12\/2018 7:51:11 PM",
 	"level": 22,
-	"name": "RealmHero",
+	"name": "Europe",
 	"region": "Europe",
 	"ret_msg": null,
 	"steam_id": 76561198199559770
 }
 ```
+
+**Requesting XML**: http://api.realmroyale.com/realmapi.svc/GetPlayerXML/1004/b2dbe06013c94040b739775776c780a6/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero/hirez
+
+
+**Response**: XML
+``` XML
+<player xmlns="http://schemas.datacontract.org/2004/07/RealmApi" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<created_datetime>3/18/2018 5:14:27 PM</created_datetime>
+	<id>123</id>
+	<last_login_datetime>6/12/2018 7:51:11 PM</last_login_datetime>
+	<level>22</level>
+	<name>Europe</name>
+	<region>Europe</region>
+	<ret_msg i:nil="true"/>
+	<steam_id>76561198199559770</steam_id>
+</player>
+
+```
 ***
+
 ## Get Player Match History
 ><i>/**GetPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns high level data regarding matches played in the past 30 days.<br/><br/>LIMITED TO THE 50 MOST RECENT MATCHES.
 

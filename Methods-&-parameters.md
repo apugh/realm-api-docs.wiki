@@ -71,7 +71,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 {
 	"ret_msg": "Approved",
 	"session_id": "1465AFCA32DBDB800CEF8C72F296C52C",
-	"timestamp": "6/28/2018 1:26:12 AM"
+	"timestamp": "6\/28\/2018 1:26:12 AM"
 }
 ```
 

@@ -80,7 +80,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 
 **Response**: XML
 ``` XML
-<Session>
+<Session xmlns="http://schemas.datacontract.org/2004/07/RealmApi" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
 	<ret_msg>Approved</ret_msg>
 	<session_id>1465AFCA32DBDB800CEF8C72F296C52C</session_id>
 	<timestamp>6/28/2018 1:26:12 AM</timestamp>

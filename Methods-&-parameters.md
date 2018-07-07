@@ -722,6 +722,7 @@ This was a successful test with the following parameters added: developer: 1004 
 		"duration_secs": 5210000,
 		"damage_player": 220190,
 		"damage_taken": 43790,
+		"damage_inhand": 210932,
 		"damage_mitigated": 5942,
 		"healing_player": 249.999985,
 		"healing_player_self": 6635,
@@ -747,6 +748,7 @@ This was a successful test with the following parameters added: developer: 1004 
 			"assists": 214,
 			"duration_secs": 52100,
 			"damage_player": 22019,
+			"damage_inhand": 21832,
 			"damage_taken": 4379,
 			"damage_mitigated": 942,
 			"healing_player": 249.999985,
@@ -774,6 +776,7 @@ This was a successful test with the following parameters added: developer: 1004 
 			"assists": 214,
 			"duration_secs": 52100,
 			"damage_player": 22019,
+			"damage_inhand": 21423,
 			"damage_taken": 4379,
 			"damage_mitigated": 942,
 			"healing_player": 249.999985,
@@ -831,6 +834,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
+<br/><br/>
 **Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPlayerStatusJSON/1004/7eb731fd427f950cd89b5a993decd9cb/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero
 
 **Response**: JSON
@@ -838,10 +842,23 @@ This was a successful test with the following parameters added: developer: 1004 
 {
 	"match_id": 1181882,
 	"personal_status_message": null,
-	"status_id": 3,
+	"ret_msg": null,
 	"status": "In Game",
-	"ret_msg": null
+	"status_id": 3
 }
+```
+
+**Requesting XML**: http://api.realmroyale.com/realmapi.svc/GetPlayerStatusXML/1004/7eb731fd427f950cd89b5a993decd9cb/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero
+
+**Response**: XML
+```XML
+<playerStatus xmlns="http://schemas.datacontract.org/2004/07/RealmApi" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<match_id>1181882</match_id>
+	<personal_status_message i:nil="true"/>
+	<ret_msg i:nil="true"/>
+	<status>In Game</status>
+	<status_id>3</status_id>
+</playerStatus>
 ```
 ***
 

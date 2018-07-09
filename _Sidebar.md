@@ -63,6 +63,8 @@
 
 	+ [Get Player Status](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-status)
 
+	+ [Search Players](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#search-players)
+
 * [API Parameters Details](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#api-parameters-details)
 	+ [Classes](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#classes)
 

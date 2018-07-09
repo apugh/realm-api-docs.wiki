@@ -3,24 +3,24 @@
 
 <table>
 	<tr>
-		<th> Name </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Name</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> BaseURLEndpoint </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls" title="Endpoint">Endpoint</a> that you want to use </td>
-		<td> http://api.realmroyale.com/realmapi.svc </td>
+		<td>BaseURLEndpoint</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls" title="Endpoint">Endpoint</a> that you want to use</td>
+		<td>http://api.realmroyale.com/realmapi.svc</td>
 	</tr>
 	<tr>
-		<td> <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#connectivity" title="MethodPattern">MethodPattern</a> </td>
-		<td> The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML). </td>
-		<td> /CreateSessionJSON </td>
+		<td><a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#connectivity" title="MethodPattern">MethodPattern</a></td>
+		<td>The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML).</td>
+		<td>/CreateSessionJSON</td>
 	</tr>
 	<tr>
-		<td> Params </td>
-		<td> The method params </td>
-		<td> /{devID}/{signature}/{timestamp} </td>
+		<td>Params</td>
+		<td>The method params</td>
+		<td>/{devID}/{signature}/{timestamp}</td>
 	</tr>
 </table>
 
@@ -35,29 +35,29 @@
 
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"CreateSession"</b> method </td>
-		<td> de9a8114c56e02abd057a0f2d9671b7d </td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"CreateSession"</b> method</td>
+		<td>de9a8114c56e02abd057a0f2d9671b7d</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 </table>
 
@@ -92,34 +92,34 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetDataUsed"</b> method </td>
-		<td> 373607841571123d501d6febfb43d5e7 </td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetDataUsed"</b> method</td>
+		<td>373607841571123d501d6febfb43d5e7</td>
 	</tr>
 	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 </table>
 
@@ -146,34 +146,34 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetHiRezServerStatus"</b> method </td>
-		<td> f44fe20c2678a76d0eb861b071cacc2f</td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetHiRezServerStatus"</b> method</td>
+		<td>f44fe20c2678a76d0eb861b071cacc2f</td>
 	</tr>
 	<tr>
-		<td> session </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+		<td>session</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 </table>
 
@@ -195,34 +195,34 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPatchInfo"</b> method </td>
-		<td> a4b47cbe1a5f9488c2ba760c50f30cf1 </td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPatchInfo"</b> method</td>
+		<td>a4b47cbe1a5f9488c2ba760c50f30cf1 </td>
 	</tr>
 	<tr>
-		<td> session </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+		<td>session</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 </table>
 
@@ -243,14 +243,14 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 ><i>/**Ping**[ResponseFormat]</i><br/>A quick way of validating availabiltiy of the Realm Royale API.
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 </table>
 <br/><br/>
@@ -266,34 +266,34 @@ RealmAPI (ver 1.0.0.0) [PATCH - 0.4.232.2] - Ping successful. Server Date:6/28/2
 ><i>/**TestSession**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}</i><br/>A means of validating that a session is established.
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"TestSession"</b> method </td>
-		<td> 776593aeca54002ea815a1b6ea4c7c7e </td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"TestSession"</b> method</td>
+		<td>776593aeca54002ea815a1b6ea4c7c7e</td>
 	</tr>
 	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 </table>
 <br/><br/>
@@ -312,44 +312,44 @@ This was a successful test with the following parameters added: developer: 1004 
 
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetLeaderboard"</b> method </td>
-		<td> ed37a2923b453df1d90f3c3b821da12d </td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetLeaderboard"</b> method</td>
+		<td>ed37a2923b453df1d90f3c3b821da12d</td>
 	</tr>
 	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td> queue </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#queue" title="Queue ID">Queue ID</a> </td>
-		<td> 476 </td>
+		<td>queue</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#queue" title="Queue ID">Queue ID</a></td>
+		<td>476</td>
 	</tr>
 	<tr>
-		<td> ranking_criteria </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ranking-criteria" title="Ranking Criteria">Ranking Criteria</a> </td>
-		<td> 1 </td>
+		<td>ranking_criteria</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ranking-criteria" title="Ranking Criteria">Ranking Criteria</a></td>
+		<td>1</td>
 	</tr>
 </table>
 
@@ -386,39 +386,39 @@ This was a successful test with the following parameters added: developer: 1004 
 
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetMatchDetails"</b> method </td>
-		<td> 5a20182894eff801b627cfe89681f6ac </td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetMatchDetails"</b> method</td>
+		<td>5a20182894eff801b627cfe89681f6ac</td>
 	</tr>
 	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td> matchId </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#match-id" title="Match ID">Match ID</a> </td>
-		<td> 1793874 </td>
+		<td>matchId</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#match-id" title="Match ID">Match ID</a></td>
+		<td>1793874</td>
 	</tr>
 </table>
 
@@ -467,49 +467,49 @@ This was a successful test with the following parameters added: developer: 1004 
 
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetMatchIdsByQueue"</b> method </td>
-		<td> f5710889f18d346e6a8924fba9866074 </td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetMatchIdsByQueue"</b> method</td>
+		<td>f5710889f18d346e6a8924fba9866074</td>
 	</tr>
 	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td> queue </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#queue" title="Queue ID">Queue ID</a> </td>
-		<td> 476 </td>
+		<td>queue</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#queue" title="Queue ID">Queue ID</a></td>
+		<td>476</td>
 	</tr>
 	<tr>
-		<td> date </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#date" title="Date">Date</a> </td>
-		<td>  </td>
+		<td>date</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#date" title="Date">Date</a></td>
+		<td></td>
 	</tr>
 	<tr>
-		<td> hour </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#hour" title="Hour">Hour</a> </td>
-		<td>  </td>
+		<td>hour</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#hour" title="Hour">Hour</a></td>
+		<td></td>
 	</tr>
 </table>
 
@@ -528,44 +528,44 @@ This was a successful test with the following parameters added: developer: 1004 
 
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayer"</b> method </td>
-		<td> b2dbe06013c94040b739775776c780a6 </td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayer"</b> method</td>
+		<td>b2dbe06013c94040b739775776c780a6</td>
 	</tr>
 	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td> player </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a> </td>
-		<td> RealmHero </td>
+		<td>player</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
+		<td>RealmHero</td>
 	</tr>
 	<tr>
-		<td> platform </td>
-		<td> HIREZ or STEAM </td>
-		<td> hirez </td>
+		<td>platform</td>
+		<td>HIREZ or STEAM</td>
+		<td>hirez</td>
 	</tr>
 </table>
 
@@ -610,39 +610,39 @@ This was a successful test with the following parameters added: developer: 1004 
 
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerMatchHistory"</b> method </td>
-		<td> 0eae1e63636000af32bf350606d8f0cf </td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerMatchHistory"</b> method</td>
+		<td>0eae1e63636000af32bf350606d8f0cf</td>
 	</tr>
 	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td> player </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a> </td>
-		<td> 123 </td>
+		<td>player</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
+		<td>123</td>
 	</tr>
 </table>
 
@@ -690,39 +690,39 @@ This was a successful test with the following parameters added: developer: 1004 
 
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerStats"</b> method </td>
-		<td> f7bd9ee8e379d848bee953f64e3848c3 </td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerStats"</b> method</td>
+		<td>f7bd9ee8e379d848bee953f64e3848c3</td>
 	</tr>
 	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td> player </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a> </td>
-		<td> 123 </td>
+		<td>player</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
+		<td>123</td>
 	</tr>
 </table>
 
@@ -742,7 +742,7 @@ This was a successful test with the following parameters added: developer: 1004 
 		"duration_secs": 5210000,
 		"damage_player": 220190,
 		"damage_taken": 43790,
-		"damage_inhand": 210932,
+		"damage_done_in_hand": 210932,
 		"damage_mitigated": 5942,
 		"healing_player": 249.999985,
 		"healing_player_self": 6635,
@@ -768,7 +768,7 @@ This was a successful test with the following parameters added: developer: 1004 
 			"assists": 214,
 			"duration_secs": 52100,
 			"damage_player": 22019,
-			"damage_inhand": 21832,
+			"damage_done_in_hand": 21832,
 			"damage_taken": 4379,
 			"damage_mitigated": 942,
 			"healing_player": 249.999985,
@@ -796,7 +796,7 @@ This was a successful test with the following parameters added: developer: 1004 
 			"assists": 214,
 			"duration_secs": 52100,
 			"damage_player": 22019,
-			"damage_inhand": 21423,
+			"damage_done_in_hand": 21423,
 			"damage_taken": 4379,
 			"damage_mitigated": 942,
 			"healing_player": 249.999985,
@@ -818,39 +818,39 @@ This was a successful test with the following parameters added: developer: 1004 
 
 <table>
 	<tr>
-		<th> Parameter </th>
-		<th> Description </th>
-		<th> Example </th>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
 	</tr>
 	<tr>
-		<td> ResponseFormat </td>
-		<td> JSON or XML </td>
-		<td> json </td>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
 	</tr>
 	<tr>
-		<td> devID </td>
-		<td> The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a> </td>
-		<td> 1004 </td>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
 	</tr>
 	<tr>
-		<td> signature </td>
-		<td> The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerStatus"</b> method </td>
-		<td> 7eb731fd427f950cd89b5a993decd9cb </td>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerStatus"</b> method</td>
+		<td>7eb731fd427f950cd89b5a993decd9cb</td>
 	</tr>
 	<tr>
-		<td> session_id </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a> </td>
-		<td> 1465AFCA32DBDB800CEF8C72F296C52C </td>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td> timestamp </td>
-		<td> The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a> </td>
-		<td> 20180628012612 </td>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td> player </td>
-		<td> A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a> </td>
-		<td> RealmHero </td>
+		<td>player</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
+		<td>RealmHero</td>
 	</tr>
 </table>
 
@@ -882,6 +882,69 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 
+## Search Players
+><i>/**SearchPlayers**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns up to 500 players with playerName <i>starting with</i> parameter provided.
+
+<table>
+	<tr>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
+	</tr>
+	<tr>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
+	</tr>
+	<tr>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
+	</tr>
+	<tr>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"SearchPlayers"</b> method</td>
+		<td>3ac7acf3cfb324d8da4c79a9e40730e7</td>
+	</tr>
+	<tr>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
+	</tr>
+	<tr>
+		<td>timestamp </td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
+	</tr>
+	<tr>
+		<td>player</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
+		<td>RealmHero</td>
+	</tr>
+</table>
+
+<br/><br/>
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/searchPlayersJSON/1004/3ac7acf3cfb324d8da4c79a9e40730e7/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/RealmHero
+
+**Response**: JSON
+```json
+[
+	{
+		"id": 53198,
+		"name": "EonicBoom",
+		"ret_msg": null,
+		"steam_id": 76561198132255826
+	},
+	{
+		"id": 1741198,
+		"name": "Eonic",
+		"ret_msg": null,
+		"steam_id": 76561198117389412
+	}
+]
+```
+
+***
 # API Parameters Details
 
 ## Classes
@@ -890,40 +953,40 @@ This was a successful test with the following parameters added: developer: 1004 
 There are currently 5 playable classes: 
 <table>
 	<tr>
-		<th> ID </th>
-		<th> Name </th>
-		<th> In-Game Name </th>
-		<th> Image </th>
+		<th>ID</th>
+		<th>Name</th>
+		<th>In-Game Name</th>
+		<th>Image</th>
 	</tr>
 	<tr>
-		<td> 2285 </td>
-		<td> Male Tank </td>
-		<td> Warrior </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/c/c4/Icon_Class_Warrior.png"/> </td>
+		<td>2285</td>
+		<td>Male Tank</td>
+		<td>Warrior</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/c/c4/Icon_Class_Warrior.png"/></td>
 	</tr>
 	<tr>
-		<td> 2493 </td>
-		<td> Female Damage </td>
-		<td> Hunter </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/7/7e/Icon_Class_Hunter.png"/> </td>
+		<td>2493</td>
+		<td>Female Damage</td>
+		<td>Hunter</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/7/7e/Icon_Class_Hunter.png"/></td>
 	</tr>
 	<tr>
-		<td> 2494 </td>
-		<td> Female Support </td>
-		<td> Mage </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/07/Icon_Class_Mage.png"/></td>
+		<td>2494</td>
+		<td>Female Support</td>
+		<td>Mage</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/07/Icon_Class_Mage.png"/></td>
 	</tr>
 	<tr>
-		<td> 2495 </td>
-		<td> Male Utility </td>
-		<td> Engineer </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/9/96/Icon_Class_Engineer.png"/> </td>
+		<td>2495</td>
+		<td>Male Utility</td>
+		<td>Engineer</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/9/96/Icon_Class_Engineer.png"/></td>
 	</tr>
 	<tr>
-		<td> 2496 </td>
-		<td> Male Flank </td>
-		<td> Assassin </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/00/Icon_Class_Assassin.png"/> </td>
+		<td>2496</td>
+		<td>Male Flank</td>
+		<td>Assassin</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/0/00/Icon_Class_Assassin.png"/></td>
 	</tr>
 </table>
 
@@ -972,32 +1035,32 @@ This may either be a,) the Player Name, or b.) the Hirez internally stored playe
 Returns Player Status as follows:
 <table>
 	<tr>
-		<th> ID </th>
-		<th> Description </th>
+		<th>ID</th>
+		<th>Description</th>
 	</tr>
 	<tr>
-		<td> 0 </td>
-		<td> Offline </td>
+		<td>0</td>
+		<td>Offline</td>
 	</tr>
 	<tr>
-		<td> 1 </td>
-		<td> In Lobby (basically anywhere except god selection or in game) </td>
+		<td>1</td>
+		<td>In Lobby (basically anywhere except god selection or in game)</td>
 	</tr>
 	<tr>
-		<td> 2 </td>
-		<td> god Selection (player has accepted match and is selecting god before start of game) </td>
+		<td>2</td>
+		<td>god Selection (player has accepted match and is selecting god before start of game)</td>
 	</tr>
 	<tr>
-		<td> 3 </td>
-		<td> In Game (match has started) </td>
+		<td>3</td>
+		<td>In Game (match has started)</td>
 	</tr>
 	<tr>
-		<td> 4 </td>
-		<td> Online (player is logged in, but may be blocking broadcast of player state) </td>
+		<td>4</td>
+		<td>Online (player is logged in, but may be blocking broadcast of player state)</td>
 	</tr>
 	<tr>
-		<td> 5 </td>
-		<td> Unknown (player not found) </td>
+		<td>5</td>
+		<td>Unknown (player not found)</td>
 	</tr>
 </table>
 
@@ -1007,24 +1070,24 @@ Returns Player Status as follows:
 The id of the game mode (last updated 2018-06-30):
 <table>
 	<tr>
-		<th> ID </th>
-		<th> Name </th>
-		<th> In-game name </th>
+		<th>ID</th>
+		<th>Name</th>
+		<th>In-game name</th>
 	</tr>
 	<tr>
-		<td> 474 </td>
-		<td> Solo </td>
-		<td> LIVE Solo </td>
+		<td>474</td>
+		<td>Solo</td>
+		<td>LIVE Solo</td>
 	</tr>
 	<tr>
-		<td> 475 </td>
-		<td> Duo </td>
-		<td> LIVE Duo </td>
+		<td>475</td>
+		<td>Duo</td>
+		<td>LIVE Duo</td>
 	</tr>
 	<tr>
-		<td> 476 </td>
-		<td> Quad </td>
-		<td> LIVE Quad </td>
+		<td>476</td>
+		<td>Quad</td>
+		<td>LIVE Quad</td>
 	</tr>
 </table>
 
@@ -1039,49 +1102,49 @@ Players can only work their way up the ranks by placing higher and higher in mat
 > Ranked has several tiers that players can be placed in, from Bronze to Grandmaster. Players without a tier will be set as Unranked.
 <table>
 	<tr>
-		<td> ID </td>
-		<td> Name </td>
-		<td> Image </td>
+		<td>ID</td>
+		<td>Name</td>
+		<td>Image</td>
 	</tr>
 	<tr>
-		<td> 0 </td>
-		<td> Unranked </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/8e/RankIcon_Qualifying.png/128px-RankIcon_Qualifying.png"/> </td>
+		<td>0</td>
+		<td>Unranked</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/8e/RankIcon_Qualifying.png/128px-RankIcon_Qualifying.png"/></td>
 	</tr>
 	<tr>
-		<td> 1-5 </td>
-		<td> Bronze </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/6/6e/RankIcon_Bronze_1.png/128px-RankIcon_Bronze_1.png"/> </td>
+		<td>1-5</td>
+		<td>Bronze</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/6/6e/RankIcon_Bronze_1.png/128px-RankIcon_Bronze_1.png"/></td>
 	</tr>
 	<tr>
-		<td> 6-10 </td>
-		<td> Silver </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/17/RankIcon_Silver_1.png/128px-RankIcon_Silver_1.png"/> </td>
+		<td>6-10</td>
+		<td>Silver</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/17/RankIcon_Silver_1.png/128px-RankIcon_Silver_1.png"/></td>
 	</tr>
 	<tr>
-		<td> 11-15 </td>
-		<td> Gold </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/e/ed/RankIcon_Gold_1.png/128px-RankIcon_Gold_1.png"/> </td>
+		<td>11-15</td>
+		<td>Gold</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/e/ed/RankIcon_Gold_1.png/128px-RankIcon_Gold_1.png"/></td>
 	</tr>
 	<tr>
-		<td> 15-20 </td>
-		<td> Platinum </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/c/c3/RankIcon_Platinum_1.png/128px-RankIcon_Platinum_1.png"/> </td>
+		<td>15-20</td>
+		<td>Platinum</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/c/c3/RankIcon_Platinum_1.png/128px-RankIcon_Platinum_1.png"/></td>
 	</tr>
 	<tr>
-		<td> 20-25 </td>
-		<td> Diamond </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/f/f1/RankIcon_Diamond_1.png/128px-RankIcon_Diamond_1.png"/> </td>
+		<td>20-25</td>
+		<td>Diamond</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/f/f1/RankIcon_Diamond_1.png/128px-RankIcon_Diamond_1.png"/></td>
 	</tr>
 	<tr>
-		<td> 26 </td>
-		<td> Master </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/9c/RankIcon_Master.png/128px-RankIcon_Master.png"/> </td>
+		<td>26</td>
+		<td>Master</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/9c/RankIcon_Master.png/128px-RankIcon_Master.png"/></td>
 	</tr>
 	<tr>
-		<td> 27 </td>
-		<td> Grandmaster </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/86/RankIcon_Grandmaster.png/128px-RankIcon_Grandmaster.png"/> </td>
+		<td>27</td>
+		<td>Grandmaster</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/86/RankIcon_Grandmaster.png/128px-RankIcon_Grandmaster.png"/></td>
 	</tr>
 </table>
 
@@ -1090,134 +1153,134 @@ Players can only work their way up the ranks by placing higher and higher in mat
 
 <table>
 	<tr>
-		<th> ID </th>
-		<th> Name </th>
-		<th> Image </th>
+		<th>ID</th>
+		<th>Name</th>
+		<th>Image</th>
 	</tr>
 	<tr>
-		<td> 1 </td>
-		<td> Bronze V </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/d/d0/RankIcon_Bronze_5.png/128px-RankIcon_Bronze_5.png"/> </td>
+		<td>1</td>
+		<td>Bronze V</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/d/d0/RankIcon_Bronze_5.png/128px-RankIcon_Bronze_5.png"/></td>
 	</tr>
 	<tr>
-		<td> 2 </td>
-		<td> Bronze IV </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/d/d2/RankIcon_Bronze_4.png/128px-RankIcon_Bronze_4.png"/> </td>
+		<td>2</td>
+		<td>Bronze IV</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/d/d2/RankIcon_Bronze_4.png/128px-RankIcon_Bronze_4.png"/></td>
 	</tr>
 	<tr>
-		<td> 3 </td>
-		<td> Bronze III </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/5/55/RankIcon_Bronze_3.png/128px-RankIcon_Bronze_3.png"/> </td>
+		<td>3</td>
+		<td>Bronze III</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/5/55/RankIcon_Bronze_3.png/128px-RankIcon_Bronze_3.png"/></td>
 	</tr>
 	<tr>
-		<td> 4 </td>
-		<td> Bronze II </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/5/5b/RankIcon_Bronze_2.png/128px-RankIcon_Bronze_2.png"/> </td>
+		<td>4</td>
+		<td>Bronze II</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/5/5b/RankIcon_Bronze_2.png/128px-RankIcon_Bronze_2.png"/></td>
 	</tr>
 	<tr>
-		<td> 5 </td>
-		<td> Bronze I </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/6/6e/RankIcon_Bronze_1.png/128px-RankIcon_Bronze_1.png"/> </td>
+		<td>5</td>
+		<td>Bronze I</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/6/6e/RankIcon_Bronze_1.png/128px-RankIcon_Bronze_1.png"/></td>
 	</tr>
 	<tr>
-		<td> 6 </td>
-		<td> Silver V </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/1c/RankIcon_Silver_5.png/128px-RankIcon_Silver_5.png"/> </td>
+		<td>6</td>
+		<td>Silver V</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/1c/RankIcon_Silver_5.png/128px-RankIcon_Silver_5.png"/></td>
 	</tr>
 	<tr>
-		<td> 7 </td>
-		<td> Silver IV </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/13/RankIcon_Silver_4.png/128px-RankIcon_Silver_4.png"/> </td>
+		<td>7</td>
+		<td>Silver IV</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/13/RankIcon_Silver_4.png/128px-RankIcon_Silver_4.png"/></td>
 	</tr>
 	<tr>
-		<td> 8 </td>
-		<td> Silver III </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/95/RankIcon_Silver_3.png/128px-RankIcon_Silver_3.png"/> </td>
+		<td>8</td>
+		<td>Silver III</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/95/RankIcon_Silver_3.png/128px-RankIcon_Silver_3.png"/></td>
 	</tr>
 	<tr>
-		<td> 9 </td>
-		<td> Silver II </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/7/77/RankIcon_Silver_2.png/128px-RankIcon_Silver_2.png"/> </td>
+		<td>9</td>
+		<td>Silver II</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/7/77/RankIcon_Silver_2.png/128px-RankIcon_Silver_2.png"/></td>
 	</tr>
 	<tr>
-		<td> 10 </td>
-		<td> Silver I </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/17/RankIcon_Silver_1.png/128px-RankIcon_Silver_1.png"/> </td>
+		<td>10</td>
+		<td>Silver I</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/17/RankIcon_Silver_1.png/128px-RankIcon_Silver_1.png"/></td>
 	</tr>
 	<tr>
-		<td> 11 </td>
-		<td> Gold V </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/4/48/RankIcon_Gold_5.png/128px-RankIcon_Gold_5.png"/> </td>
+		<td>11</td>
+		<td>Gold V</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/4/48/RankIcon_Gold_5.png/128px-RankIcon_Gold_5.png"/></td>
 	</tr>
 	<tr>
-		<td> 12 </td>
-		<td> Gold IV </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/6/6d/RankIcon_Gold_4.png/128px-RankIcon_Gold_4.png"/> </td>
+		<td>12</td>
+		<td>Gold IV</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/6/6d/RankIcon_Gold_4.png/128px-RankIcon_Gold_4.png"/></td>
 	</tr>
 	<tr>
-		<td> 13 </td>
-		<td> Gold III </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/12/RankIcon_Gold_3.png/128px-RankIcon_Gold_3.png"/> </td>
+		<td>13</td>
+		<td>Gold III</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/1/12/RankIcon_Gold_3.png/128px-RankIcon_Gold_3.png"/></td>
 	</tr>
 	<tr>
-		<td> 14 </td>
-		<td> Gold II </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/2/21/RankIcon_Gold_2.png/128px-RankIcon_Gold_2.png"/> </td>
+		<td>14</td>
+		<td>Gold II</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/2/21/RankIcon_Gold_2.png/128px-RankIcon_Gold_2.png"/></td>
 	</tr>
 	<tr>
-		<td> 15 </td>
-		<td> Gold I </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/e/ed/RankIcon_Gold_1.png/128px-RankIcon_Gold_1.png"/> </td>
+		<td>15</td>
+		<td>Gold I</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/e/ed/RankIcon_Gold_1.png/128px-RankIcon_Gold_1.png"/></td>
 	</tr>
 	<tr>
-		<td> 16 </td>
-		<td> Platinum V </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/0/05/RankIcon_Platinum_5.png/128px-RankIcon_Platinum_5.png"/> </td>
+		<td>16</td>
+		<td>Platinum V</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/0/05/RankIcon_Platinum_5.png/128px-RankIcon_Platinum_5.png"/></td>
 	</tr>
 	<tr>
-		<td> 17 </td>
-		<td> Platinum IV </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/e/e1/RankIcon_Platinum_4.png/128px-RankIcon_Platinum_4.png"/> </td>
+		<td>17</td>
+		<td>Platinum IV</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/e/e1/RankIcon_Platinum_4.png/128px-RankIcon_Platinum_4.png"/></td>
 	</tr>
 	<tr>
-		<td> 18 </td>
-		<td> Platinum III </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/3/3c/RankIcon_Platinum_3.png/128px-RankIcon_Platinum_3.png"/> </td>
+		<td>18</td>
+		<td>Platinum III</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/3/3c/RankIcon_Platinum_3.png/128px-RankIcon_Platinum_3.png"/></td>
 	</tr>
 	<tr>
-		<td> 19 </td>
-		<td> Platinum II </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/9a/RankIcon_Platinum_2.png/128px-RankIcon_Platinum_2.png"/> </td>
+		<td>19</td>
+		<td>Platinum II</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/9/9a/RankIcon_Platinum_2.png/128px-RankIcon_Platinum_2.png"/></td>
 	</tr>
 	<tr>
-		<td> 20 </td>
-		<td> Platinum I </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/c/c3/RankIcon_Platinum_1.png/128px-RankIcon_Platinum_1.png"/> </td>
+		<td>20</td>
+		<td>Platinum I</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/c/c3/RankIcon_Platinum_1.png/128px-RankIcon_Platinum_1.png"/></td>
 	</tr>
 	<tr>
-		<td> 21 </td>
-		<td> Diamond V </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/0/03/RankIcon_Diamond_5.png/128px-RankIcon_Diamond_5.png"/> </td>
+		<td>21</td>
+		<td>Diamond V</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/0/03/RankIcon_Diamond_5.png/128px-RankIcon_Diamond_5.png"/></td>
 	</tr>
 	<tr>
-		<td> 22 </td>
-		<td> Diamond IV </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/8a/RankIcon_Diamond_4.png/128px-RankIcon_Diamond_4.png"/> </td>
+		<td>22</td>
+		<td>Diamond IV</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/8a/RankIcon_Diamond_4.png/128px-RankIcon_Diamond_4.png"/></td>
 	</tr>
 	<tr>
-		<td> 23 </td>
-		<td> Diamond III </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/84/RankIcon_Diamond_3.png/128px-RankIcon_Diamond_3.png"/> </td>
+		<td>23</td>
+		<td>Diamond III</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/8/84/RankIcon_Diamond_3.png/128px-RankIcon_Diamond_3.png"/></td>
 	</tr>
 	<tr>
-		<td> 24 </td>
-		<td> Diamond II </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/4/4d/RankIcon_Diamond_2.png/128px-RankIcon_Diamond_2.png"/> </td>
+		<td>24</td>
+		<td>Diamond II</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/4/4d/RankIcon_Diamond_2.png/128px-RankIcon_Diamond_2.png"/></td>
 	</tr>
 	<tr>
-		<td> 25 </td>
-		<td> Diamond I </td>
-		<td> <img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/f/f1/RankIcon_Diamond_1.png/128px-RankIcon_Diamond_1.png"/> </td>
+		<td>25</td>
+		<td>Diamond I</td>
+		<td><img src="https://d1u5p3l4wpay3k.cloudfront.net/realmroyale_gamepedia_en/thumb/f/f1/RankIcon_Diamond_1.png/128px-RankIcon_Diamond_1.png"/></td>
 	</tr>
 </table>
 
@@ -1227,24 +1290,24 @@ Players can only work their way up the ranks by placing higher and higher in mat
 
 <table>
 	<tr>
-		<th> ID </th>
-		<th> Description </th>
+		<th>ID</th>
+		<th>Description</th>
 	</tr>
 	<tr>
-		<td> 1 </td>
-		<td> Team Wins </td>
+		<td>1</td>
+		<td>Team Wins</td>
 	</tr>
 	<tr>
-		<td> 2 </td>
-		<td> Team Average Placement (shown below) </td>
+		<td>2</td>
+		<td>Team Average Placement (shown below)</td>
 	</tr>
 	<tr>
-		<td> 3 </td>
-		<td> Individual Average Kills </td>
+		<td>3</td>
+		<td>Individual Average Kills</td>
 	</tr>
 	<tr>
-		<td> 4 </td>
-		<td> Winrate </td>
+		<td>4</td>
+		<td>Winrate</td>
 	</tr>
 </table>
 

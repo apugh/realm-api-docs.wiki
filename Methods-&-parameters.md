@@ -931,13 +931,13 @@ This was a successful test with the following parameters added: developer: 1004 
 [
 	{
 		"id": 53198,
-		"name": "EonicBoom",
+		"name": "RealmHeroine",
 		"ret_msg": null,
 		"steam_id": 76561198132255826
 	},
 	{
 		"id": 1741198,
-		"name": "Eonic",
+		"name": "RealmHero",
 		"ret_msg": null,
 		"steam_id": 76561198117389412
 	}

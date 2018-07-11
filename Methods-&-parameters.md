@@ -1,33 +1,3 @@
-# Calling API Methods
-><i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i><br/>The url format for calling a method from the api
-
-<table>
-	<tr>
-		<th>Name</th>
-		<th>Description</th>
-		<th>Example</th>
-	</tr>
-	<tr>
-		<td>BaseURLEndpoint</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls" title="Endpoint">Endpoint</a> that you want to use</td>
-		<td>http://api.realmroyale.com/realmapi.svc</td>
-	</tr>
-	<tr>
-		<td><a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#connectivity" title="MethodPattern">MethodPattern</a></td>
-		<td>The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML).</td>
-		<td>/CreateSessionJSON</td>
-	</tr>
-	<tr>
-		<td>Params</td>
-		<td>The method params</td>
-		<td>/{devID}/{signature}/{timestamp}</td>
-	</tr>
-</table>
-
-##### URI example: http://api.realmroyale.com/realmapi.svc/CreateSessionJSON/{devID}/{signature}/{timestamp}
-
-***
-
 # Connectivity
 
 ## Create Session
@@ -87,60 +57,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 </Session>
 ```
 ***
-### Get Data Used
-><i>/**GetDataUsed**[ResponseFormat]/{devID}/{signature}/{session_Id}/{timestamp}</i><br/>Returns API Developer daily usage limits and the current status against those limits.
 
-<table>
-	<tr>
-		<th>Parameter</th>
-		<th>Description</th>
-		<th>Example</th>
-	</tr>
-	<tr>
-		<td>ResponseFormat</td>
-		<td>JSON or XML</td>
-		<td>json</td>
-	</tr>
-	<tr>
-		<td>devID</td>
-		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
-		<td>1004</td>
-	</tr>
-	<tr>
-		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetDataUsed”</b> method</td>
-		<td>373607841571123d501d6febfb43d5e7</td>
-	</tr>
-	<tr>
-		<td>session_id</td>
-		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
-		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
-	</tr>
-	<tr>
-		<td>timestamp</td>
-		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
-		<td>20180628012612</td>
-	</tr>
-</table>
-
-<br/><br/>
-**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetDataUsedJSON/1004/373607841571123d501d6febfb43d5e7/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
-
-
-**Response**: JSON
-``` json
-{
-	"Active_Sessions": 9,
-	"Concurrent_Sessions": 50,
-	"Request_Limit_Daily": 7500,
-	"Session_Cap": 500,
-	"Session_Time_Limit": 15,
-	"Total_Requests_Today": 51,
-	"Total_Sessions_Today": 29,
-	"ret_msg": null
-}
-```
-***
 ## Get Hi-Rez Server Status
 ><i>/**GetHiRezServerStatus**[ResponseFormat]/{devID}/{signature}/{session}/{timestamp}</i><br/>Returns UP/DOWN status for the primary game/platform environments.<br/><br/>DATA IS CACHED ONCE A MINUTE.
 
@@ -186,55 +103,6 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 	"entry_datetime": "2018-06-28 01:26:12.315",
 	"status": "UP",
 	"version": "0.4.232.2",
-	"ret_msg": null
-}
-```
-***
-## Get Patch Info
-><i>/**GetPatchInfo**[ResponseFormat]/{devID}/{signature}/{session}/{timestamp}</i><br/>Returns information about current deployed patch.<br/><br/>CURRENTLY, THIS INFORMATION ONLY INCLUDES PATCH VERSION.
-
-<table>
-	<tr>
-		<th>Parameter</th>
-		<th>Description</th>
-		<th>Example</th>
-	</tr>
-	<tr>
-		<td>ResponseFormat</td>
-		<td>JSON or XML</td>
-		<td>json</td>
-	</tr>
-	<tr>
-		<td>devID</td>
-		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
-		<td>1004</td>
-	</tr>
-	<tr>
-		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetPatchInfo”</b> method</td>
-		<td>a4b47cbe1a5f9488c2ba760c50f30cf1 </td>
-	</tr>
-	<tr>
-		<td>session</td>
-		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
-		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
-	</tr>
-	<tr>
-		<td>timestamp</td>
-		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
-		<td>20180628012612</td>
-	</tr>
-</table>
-
-<br/><br/>
-**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPatchInfoJSON/1004/a4b47cbe1a5f9488c2ba760c50f30cf1/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
-
-**Response**: JSON
-``` json
-{
-	"version": "0.4.232.2",
-	"version_id": 262376,
-	"version_code":  "OB4",
 	"ret_msg": null
 }
 ```
@@ -305,7 +173,62 @@ RealmAPI (ver 1.0.0.0) [PATCH - 0.4.232.2] - Ping successful. Server Date:6/28/2
 This was a successful test with the following parameters added: developer: 1004 time: 6/28/2018 1:26:12 AM signature: 776593aeca54002ea815a1b6ea4c7c7e session: 1465AFCA32DBDB800CEF8C72F296C52C
 ````
 ***
-# General informations
+# General Information
+
+### Get Data Used
+><i>/**GetDataUsed**[ResponseFormat]/{devID}/{signature}/{session_Id}/{timestamp}</i><br/>Returns API Developer daily usage limits and the current status against those limits.
+
+<table>
+	<tr>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
+	</tr>
+	<tr>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
+	</tr>
+	<tr>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
+	</tr>
+	<tr>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetDataUsed”</b> method</td>
+		<td>373607841571123d501d6febfb43d5e7</td>
+	</tr>
+	<tr>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
+	</tr>
+	<tr>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
+	</tr>
+</table>
+
+<br/><br/>
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetDataUsedJSON/1004/373607841571123d501d6febfb43d5e7/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
+
+
+**Response**: JSON
+``` json
+{
+	"Active_Sessions": 9,
+	"Concurrent_Sessions": 50,
+	"Request_Limit_Daily": 7500,
+	"Session_Cap": 500,
+	"Session_Time_Limit": 15,
+	"Total_Requests_Today": 51,
+	"Total_Sessions_Today": 29,
+	"ret_msg": null
+}
+```
+***
 
 ## Get Leaderboard
 ><i>/**GetLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue_id}/{ranking_criteria}</i><br/>Returns leaderboard information for a particular queue.<br/><br/>DON'T SPAM THE CALLS!<br/>EXPECT THIS DATA TO BE CACHED ON AN HOURLY BASIS BECAUSE THE QUERY TO ACQUIRE THE DATA WILL BE EXPENSIVE
@@ -381,6 +304,59 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
+
+## Get Patch Info
+><i>/**GetPatchInfo**[ResponseFormat]/{devID}/{signature}/{session}/{timestamp}</i><br/>Returns information about current deployed patch.<br/><br/>CURRENTLY, THIS INFORMATION ONLY INCLUDES PATCH VERSION.
+
+<table>
+	<tr>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
+	</tr>
+	<tr>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
+	</tr>
+	<tr>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
+	</tr>
+	<tr>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetPatchInfo”</b> method</td>
+		<td>a4b47cbe1a5f9488c2ba760c50f30cf1 </td>
+	</tr>
+	<tr>
+		<td>session</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
+	</tr>
+	<tr>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
+	</tr>
+</table>
+
+<br/><br/>
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPatchInfoJSON/1004/a4b47cbe1a5f9488c2ba760c50f30cf1/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612
+
+**Response**: JSON
+``` json
+{
+	"version": "0.4.232.2",
+	"version_id": 262376,
+	"version_code":  "OB4",
+	"ret_msg": null
+}
+```
+***
+
+# Match Information
+
 ## Get Match Details
 ><i>/**GetMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{match_id}</i><br/>Returns end of match stats for a particular match.<br/><br/><b>INTRA-MATCH STATS AREN'T AVAILABLE</b>.
 
@@ -523,6 +499,9 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
+
+# Player Information
+
 ### Get Player
 ><i>/**GetPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{playerId}/{platform}</i><br/>Returns basic player information.
 

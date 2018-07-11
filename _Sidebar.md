@@ -2,6 +2,14 @@
 
 [Home](https://github.com/apugh/realm-api-proposal/wiki)
 
++ [Getting help](https://github.com/apugh/realm-api-proposal/wiki#getting-help)
+
++ [Feedback](https://github.com/apugh/realm-api-proposal/wiki#feedback)
+
++ [Contribuiting](https://github.com/apugh/realm-api-proposal/wiki#contributing)
+
++ [FAQ](https://github.com/apugh/realm-api-proposal/wiki/faq)
+
 + [External links](https://github.com/apugh/realm-api-proposal/wiki#external-links)
 
 [Getting started](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started "Starting to use the Realm API")

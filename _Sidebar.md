@@ -37,12 +37,6 @@
 * [General Information](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#general-informations)
 	+ [Get Data Used](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-data-used)
 
-	+ Get Gods
-
-	+ Get Gods Skins
-
-	+ Get Items
-
 	+ [Get Leaderboard](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-leaderboard)
 
 	+ [Get Patch Info](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-patch-info)
@@ -53,8 +47,6 @@
 	+ [Get Match Ids By Queue](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue)
 
 * Player Information
-	+ Get Friends
-
 	+ [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
 
 	+ [Get Player Match History](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history)

@@ -1,7 +1,11 @@
 ## Registration
-To register to become developer, go [here](https://fs12.formsite.com/HiRez/form48/secure_index.html) to register.
+><i>A devId and authKey that will provide access to Realm API.</i>
 
-If your application is accepted you will receive custom credentials to access the API.
+If you don't already have a devId and authKey, [``click here``](https://fs12.formsite.com/HiRez/form48/secure_index.html "Register to become developer") to become developer.
+
+If your application is accepted, you'll receive an e-mail from Hi-Rez Studios containing your custom credentials within a few days.
+
+<i>**NOTE**</i>: If you already have a devId and authKey for PaladinsAPI / SmiteAPI, you don't need to request a new.
 ***
 ## Credentials
 ><i>To access the API you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey). The process of [obtaining credentials](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#registration) should be a one-time activity.</i>

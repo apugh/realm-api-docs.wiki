@@ -4,7 +4,7 @@
 
 + [External links](https://github.com/apugh/realm-api-proposal/wiki#external-links)
 
-[Getting started](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started)
+[Getting started](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started "Starting to use the Realm API")
 
 + [Registration](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#registration)
 

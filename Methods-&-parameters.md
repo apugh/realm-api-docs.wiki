@@ -308,7 +308,7 @@ This was a successful test with the following parameters added: developer: 1004 
 # General informations
 
 ## Get Leaderboard
-><i>/**GetLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{ranking_criteria}</i><br/>Returns leaderboard information for a particular queue.<br/><br/>DON'T SPAM THE CALLS!<br/>EXPECT THIS DATA TO BE CACHED ON AN HOURLY BASIS BECAUSE THE QUERY TO ACQUIRE THE DATA WILL BE EXPENSIVE
+><i>/**GetLeaderboard**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue_id}/{ranking_criteria}</i><br/>Returns leaderboard information for a particular queue.<br/><br/>DON'T SPAM THE CALLS!<br/>EXPECT THIS DATA TO BE CACHED ON AN HOURLY BASIS BECAUSE THE QUERY TO ACQUIRE THE DATA WILL BE EXPENSIVE
 
 <table>
 	<tr>
@@ -342,7 +342,7 @@ This was a successful test with the following parameters added: developer: 1004 
 		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td>queue</td>
+		<td>queue_id</td>
 		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#queue" title="Queue ID">Queue ID</a></td>
 		<td>476</td>
 	</tr>
@@ -382,7 +382,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ## Get Match Details
-><i>/**GetMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{matchId}</i><br/>Returns end of match stats for a particular match.<br/><br/><b>INTRA-MATCH STATS AREN'T AVAILABLE</b>.
+><i>/**GetMatchDetails**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{match_id}</i><br/>Returns end of match stats for a particular match.<br/><br/><b>INTRA-MATCH STATS AREN'T AVAILABLE</b>.
 
 <table>
 	<tr>
@@ -416,7 +416,7 @@ This was a successful test with the following parameters added: developer: 1004 
 		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td>matchId</td>
+		<td>match_id</td>
 		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#match-id" title="Match ID">Match ID</a></td>
 		<td>1793874</td>
 	</tr>
@@ -463,7 +463,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ## Get Match IDs By Queue
-><i>/**GetMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue}/{date}/{hour}</i><br/>Returns all matchID values for a queue for a particular timeframe.
+><i>/**GetMatchIDsByQueue**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{queue_id}/{date}/{hour}</i><br/>Returns all matchID values for a queue for a particular timeframe.
 
 <table>
 	<tr>
@@ -497,7 +497,7 @@ This was a successful test with the following parameters added: developer: 1004 
 		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td>queue</td>
+		<td>queue_id</td>
 		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#queue" title="Queue ID">Queue ID</a></td>
 		<td>476</td>
 	</tr>
@@ -513,7 +513,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 </table>
 
-**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetMatchIDsByQueueJSON/1004/f5710889f18d346e6a8924fba9866074/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/{queue}/{date}/{hour}
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetMatchIDsByQueueJSON/1004/f5710889f18d346e6a8924fba9866074/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/{queue_id}/{date}/{hour}
 
 **Response**: JSON
 ```json
@@ -524,7 +524,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ### Get Player
-><i>/**GetPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}/{platform}</i><br/>Returns basic player information.
+><i>/**GetPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{playerId}/{platform}</i><br/>Returns basic player information.
 
 <table>
 	<tr>
@@ -558,7 +558,7 @@ This was a successful test with the following parameters added: developer: 1004 
 		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td>player</td>
+		<td>playerId</td>
 		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
 		<td>RealmHero</td>
 	</tr>
@@ -606,7 +606,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 
 ## Get Player Match History
-><i>/**GetPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns high level data regarding matches played in the past 30 days.<br/><br/>LIMITED TO THE 50 MOST RECENT MATCHES.
+><i>/**GetPlayerMatchHistory**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{playerId}</i><br/>Returns high level data regarding matches played in the past 30 days.<br/><br/>LIMITED TO THE 50 MOST RECENT MATCHES.
 
 <table>
 	<tr>
@@ -640,7 +640,7 @@ This was a successful test with the following parameters added: developer: 1004 
 		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td>player</td>
+		<td>playerId</td>
 		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
 		<td>123</td>
 	</tr>
@@ -685,8 +685,93 @@ This was a successful test with the following parameters added: developer: 1004 
 }
 ```
 ***
+## Get Player Match History After Datetime
+><i>/**GetPlayerMatchHistoryAfterDatetime**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{playerId}/{startDatetime}</i><br/>Returns high level data regarding matches played in the past 30 days.<br/><br/>LIMITED TO THE 50 MOST RECENT MATCHES.
+
+<table>
+	<tr>
+		<th>Parameter</th>
+		<th>Description</th>
+		<th>Example</th>
+	</tr>
+	<tr>
+		<td>ResponseFormat</td>
+		<td>JSON or XML</td>
+		<td>json</td>
+	</tr>
+	<tr>
+		<td>devID</td>
+		<td>The devID from your <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials" title="Credentials">Credentials</a></td>
+		<td>1004</td>
+	</tr>
+	<tr>
+		<td>signature</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerMatchHistoryAfterDatetime"</b> method</td>
+		<td>0eae1e63636000af32bf350606d8f0cf</td>
+	</tr>
+	<tr>
+		<td>session_id</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#sessions">Session</a></td>
+		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
+	</tr>
+	<tr>
+		<td>timestamp</td>
+		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
+		<td>20180628012612</td>
+	</tr>
+	<tr>
+		<td>playerId</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
+		<td>123</td>
+	</tr>
+	<tr>
+		<td>startDatetime</td>
+		<td>The startDatetime format must be precisely '``yyyyMMddHHmmss``'</a></td>
+		<td>20180710113800</td>
+	</tr>
+</table>
+
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPlayerMatchHistoryAfterDatetimeJSON/1004/0eae1e63636000af32bf350606d8f0cf/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123/20180710113800
+
+**Response**: JSON
+```json
+{
+	"name": "RealmHero",
+	"id": 123,
+	"matches": [{
+		"match_id": 526153,
+		"match_datetime": "6\/14\/2018 5:14:27 PM",
+		"match_duration_secs": 1243,
+		"map_game": "LIVE Royale Map",
+		"match_queue_name": "Duo",
+		"match_queue_id": 475,
+		"class_name": "Mage",
+		"class_id": 2285,
+		"team_id": 123828,
+		"region": "Brazil",
+		"gold": 0,
+		"kills": 1,
+		"creeps": 1,
+		"assists": 0,
+		"deaths": 1,
+		"minutes": 8,
+		"time_in_match_seconds": 513,
+		"placement": 17,
+		"damage": 2295,
+		"damage_taken": 1949,
+		"healing_player": 325,
+		"healing_player_self": 308,
+		"healing_bot": 0,
+		"killing_spree_max": 1,
+		"damage_mitigated": 1500,
+		"damage_done_in_hand": 300,
+		"wards_mines_placed": 94
+	}]
+}
+```
+***
 ## Get Player Stats
-><i>/**GetPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns player stats for each [Queue Id](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids) and [Class](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names) combination.<br/><br/><b>Average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
+><i>/**GetPlayerStats**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{playerId}</i><br/>Returns player stats for each [Queue Id](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#queue-ids) and [Class](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#class-ids-and-names) combination.<br/><br/><b>Average_placement</b> and placements are TBD based on query performance and will likely be that for only the past 30 days due to purging of the source table.
 
 <table>
 	<tr>
@@ -720,7 +805,7 @@ This was a successful test with the following parameters added: developer: 1004 
 		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td>player</td>
+		<td>playerId</td>
 		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
 		<td>123</td>
 	</tr>
@@ -814,7 +899,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ## Get Player Status
-><i>/**GetPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns [``player online/offline status``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player-status).
+><i>/**GetPlayerStatus**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{playerId}</i><br/>Returns [``player online/offline status``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player-status).
 
 <table>
 	<tr>
@@ -848,7 +933,7 @@ This was a successful test with the following parameters added: developer: 1004 
 		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td>player</td>
+		<td>playerId</td>
 		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
 		<td>RealmHero</td>
 	</tr>
@@ -883,7 +968,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ***
 
 ## Search Players
-><i>/**SearchPlayers**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{player}</i><br/>Returns up to 500 players with playerName <i>starting with</i> parameter provided.
+><i>/**SearchPlayers**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{playerId}</i><br/>Returns up to 500 players with playerName <i>starting with</i> parameter provided.
 
 <table>
 	<tr>
@@ -912,12 +997,12 @@ This was a successful test with the following parameters added: developer: 1004 
 		<td>1465AFCA32DBDB800CEF8C72F296C52C</td>
 	</tr>
 	<tr>
-		<td>timestamp </td>
+		<td>timestamp</td>
 		<td>The current <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#timestamp" title="Timestamp">Timestamp</a></td>
 		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td>player</td>
+		<td>playerId</td>
 		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
 		<td>RealmHero</td>
 	</tr>
@@ -994,29 +1079,75 @@ There are currently 5 playable classes:
 
 ## Date
 
-Date - a string in the format “20171231” (for Dec 31, 2017, as an example)
+><i>A DateTime formatted to '``yyyyMMdd``'</i><br/><br/>Will be like “20180711” - for Jul 11, 2018
 
 ***
 
 ## Hour
 
-To avoid HTTP timeouts in the ``GetMatchIdsByQueue ()`` method, you can now specify a 10-minute window within the specified {hour} field to lessen the size of data returned by appending a “,mm” value to the end of {hour}. For example, to get the match Ids for the first 10 minutes of hour 3, you would specify {hour} as “3,00”.  This would only return the Ids between the time 3:00 to 3:09.  Rules below:
+To avoid HTTP timeouts in the [``GetMatchIdsByQueue``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue) method, you can now specify a 10-minute window within the specified {hour} field to lessen the size of data returned by appending a “,mm” value to the end of {hour}. For example, to get the match Ids for the first 10 minutes of hour 3, you would specify {hour} as “3,00”.  This would only return the Ids between the time 3:00 to 3:09.  Rules below:
 			Only valid values for mm are “00”, “10”, “20”, “30”, “40”, “50”
-			To get the entire third hour worth of Match Ids, call ``GetMatchIdsByQueue ()`` 6 times, specifying the following values for {hour}: “3,00”, “3,10”, “3,20”, “3,30”, “3,40”, “3,50”. 
+			To get the entire third hour worth of Match Ids, call [``GetMatchIdsByQueue``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue) 6 times, specifying the following values for {hour}: “3,00”, “3,10”, “3,20”, “3,30”, “3,40”, “3,50”. 
 			The standard, full hour format of {hour} = “hh” is still supported.
 
 ***
 
 ## Language
 
-The language Id that you want results returned in. Default is 1.
-		1 - English, 2 - German, 3 - French, 5 - Chinese, 7 - Spanish, 9 - Spanish (Latin America), 10 - Portuguese, 11 - Russian, 12 - Polish, 13 - Turkish
+><i>The language Id that you want results returned in. Default is 1.</i>
+
+<table>
+	<tr>
+		<th>ID</th>
+		<th>Language</th>
+	</tr>
+	<tr>
+		<td>1</td>
+		<td>English</td>
+	</tr>
+	<tr>
+		<td>2</td>
+		<td>German</td>
+	</tr>
+	<tr>
+		<td>3</td>
+		<td>French</td>
+	</tr>
+	<tr>
+		<td>5</td>
+		<td>Chinese</td>
+	</tr>
+	<tr>
+		<td>7</td>
+		<td>Spanish</td>
+	</tr>
+	<tr>
+		<td>9</td>
+		<td>Spanish (Latin America)</td>
+	</tr>
+	<tr>
+		<td>10</td>
+		<td>Portuguese</td>
+	</tr>
+	<tr>
+		<td>11</td>
+		<td>Russian</td>
+	</tr>
+	<tr>
+		<td>12</td>
+		<td>Polish</td>
+	</tr>
+	<tr>
+		<td>13</td>
+		<td>Turkish</td>
+	</tr>
+</table>
 
 ***
 
 ## Match ID
 
-match_id - The id of the match. Can be obtained from ``/GetMatchHistory`` & ``/GetMatchidsByQueue``.
+><i>The id of the match.</i><br/><br/>Can be obtained from [``GetPlayerMatchHistory``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history), [``GetPlayerMatchHistoryAfterDateTime``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history-after-date-time) & [``GetMatchIdsByQueue``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue).
 
 ***
 

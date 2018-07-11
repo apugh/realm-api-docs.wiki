@@ -51,7 +51,7 @@
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"CreateSession"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“CreateSession”</b> method</td>
 		<td>de9a8114c56e02abd057a0f2d9671b7d</td>
 	</tr>
 	<tr>
@@ -108,7 +108,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetDataUsed"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetDataUsed”</b> method</td>
 		<td>373607841571123d501d6febfb43d5e7</td>
 	</tr>
 	<tr>
@@ -162,7 +162,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetHiRezServerStatus"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetHiRezServerStatus”</b> method</td>
 		<td>f44fe20c2678a76d0eb861b071cacc2f</td>
 	</tr>
 	<tr>
@@ -211,7 +211,7 @@ The [``Session``](https://github.com/apugh/realm-api-proposal/wiki/Getting-Start
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPatchInfo"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetPatchInfo”</b> method</td>
 		<td>a4b47cbe1a5f9488c2ba760c50f30cf1 </td>
 	</tr>
 	<tr>
@@ -282,7 +282,7 @@ RealmAPI (ver 1.0.0.0) [PATCH - 0.4.232.2] - Ping successful. Server Date:6/28/2
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"TestSession"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“TestSession”</b> method</td>
 		<td>776593aeca54002ea815a1b6ea4c7c7e</td>
 	</tr>
 	<tr>
@@ -328,7 +328,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetLeaderboard"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetLeaderboard”</b> method</td>
 		<td>ed37a2923b453df1d90f3c3b821da12d</td>
 	</tr>
 	<tr>
@@ -402,7 +402,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetMatchDetails"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetMatchDetails”</b> method</td>
 		<td>5a20182894eff801b627cfe89681f6ac</td>
 	</tr>
 	<tr>
@@ -483,7 +483,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetMatchIdsByQueue"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetMatchIdsByQueue”</b> method</td>
 		<td>f5710889f18d346e6a8924fba9866074</td>
 	</tr>
 	<tr>
@@ -544,7 +544,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayer"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetPlayer”</b> method</td>
 		<td>b2dbe06013c94040b739775776c780a6</td>
 	</tr>
 	<tr>
@@ -626,7 +626,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerMatchHistory"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetPlayerMatchHistory”</b> method</td>
 		<td>0eae1e63636000af32bf350606d8f0cf</td>
 	</tr>
 	<tr>
@@ -706,8 +706,8 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerMatchHistoryAfterDatetime"</b> method</td>
-		<td>0eae1e63636000af32bf350606d8f0cf</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetPlayerMatchHistoryAfterDatetime”</b> method</td>
+		<td>1b67256b4acf15dc0b2fceec0cd7085b</td>
 	</tr>
 	<tr>
 		<td>session_id</td>
@@ -726,12 +726,12 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td>startDatetime</td>
-		<td>The startDatetime format must be precisely '``yyyyMMddHHmmss``'</a></td>
-		<td>20180710113800</td>
+		<td>The startDatetime format must be precisely <b>“yyyyMMddHHmmss”</b></a></td>
+		<td>20180711</td>
 	</tr>
 </table>
 
-**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPlayerMatchHistoryAfterDatetimeJSON/1004/0eae1e63636000af32bf350606d8f0cf/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123/20180710113800
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPlayerMatchHistoryAfterDatetimeJSON/1004/0eae1e63636000af32bf350606d8f0cf/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123/20180711
 
 **Response**: JSON
 ```json
@@ -791,7 +791,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerStats"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetPlayerStats”</b> method</td>
 		<td>f7bd9ee8e379d848bee953f64e3848c3</td>
 	</tr>
 	<tr>
@@ -919,7 +919,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"GetPlayerStatus"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“GetPlayerStatus”</b> method</td>
 		<td>7eb731fd427f950cd89b5a993decd9cb</td>
 	</tr>
 	<tr>
@@ -988,7 +988,7 @@ This was a successful test with the following parameters added: developer: 1004 
 	</tr>
 	<tr>
 		<td>signature</td>
-		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>"SearchPlayers"</b> method</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#signature" title="Signature">Signature</a> of <b>“SearchPlayers”</b> method</td>
 		<td>3ac7acf3cfb324d8da4c79a9e40730e7</td>
 	</tr>
 	<tr>
@@ -1079,7 +1079,7 @@ There are currently 5 playable classes:
 
 ## Date
 
-><i>A DateTime formatted to '``yyyyMMdd``'</i><br/><br/>Will be like “20180711” - for Jul 11, 2018
+><i>A DateTime formatted to ``yyyyMMdd``</i><br/><br/>Will be like “20180711” - for Jul 11, 2018
 
 ***
 
@@ -1147,7 +1147,7 @@ To avoid HTTP timeouts in the [``GetMatchIdsByQueue``](https://github.com/apugh/
 
 ## Match ID
 
-><i>The id of the match.</i><br/><br/>Can be obtained from [``GetPlayerMatchHistory``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history), [``GetPlayerMatchHistoryAfterDateTime``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history-after-date-time) & [``GetMatchIdsByQueue``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue).
+><i>The id of the match.</i><br/><br/>Can be obtained from [``GetPlayerMatchHistory``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history), [``GetPlayerMatchHistoryAfterDateTime``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history-after-datetime) & [``GetMatchIdsByQueue``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue).
 
 ***
 

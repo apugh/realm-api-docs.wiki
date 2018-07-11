@@ -2,7 +2,7 @@
 
 ![Realm Royale](https://steamcdn-a.akamaihd.net/steamcommunity/public/images/clans/32920656/b3960f5edb83a7024345b7615b6daf9d0dfe1c2a.jpg)
 
-RealmAPI is a REST API that provides datas about players, matches and others stats of the game [Realm Royale](https://github.com/apugh/realm-api-proposal/wiki/Home#about-the-game). The purpose of this Wiki is to provide RealmAPI Developers with the necessary information to access and utilize the API methods. This Wiki holds the methods documentation and source code examples.
+RealmAPI is a REST API that provides datas about players, matches and others stats of the game [Realm Royale](https://github.com/apugh/realm-api-proposal/wiki#about-the-game). The purpose of this Wiki is to provide RealmAPI Developers with the necessary information to access and utilize the API methods. This Wiki holds the methods documentation and source code examples.
 ### About the game
 
 <b>Realm Royale</b> is a battle royale video game developed by [Hi-Rez Studios](https://www.hirezstudios.com "Hi-Rez Studios Website"). This game is a spin-off of [Paladins](https://paladins.com "Paladins Game"), another game from the same developers.

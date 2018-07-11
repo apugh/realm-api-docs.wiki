@@ -10,7 +10,7 @@
 - The API don't require a specific programming language to be used, so feel free to choose a language that you're skilled to do ``Http Requests`` and read ``JSON`` / ``XML`` responses.
 
 ### I got Endpoint not Found when I go to http://api.realmroyale.com/realmapi.svc
-- You will receive ``Endpoint not Found`` if you are trying to access an non-existent endpoint, submitting a invalid [Method Pattern](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#calling-api-methods) or even trying to access it directly on your Web Browser.
+- You will receive ``Endpoint not Found`` if you are trying to access a non-existent endpoint, submitting a invalid [Method Pattern](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#calling-api-methods) or even trying to access it directly on your Web Browser.
 
 ### I'm getting successful responses for the calls but the JSON / XML responses is null. What is happening?
 - Did you already checked the ret_msg message. It's used to returned a message error when the server-side catch an issue. You can check the ret_msg messages [**here**](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ret_msg).

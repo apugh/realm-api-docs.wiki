@@ -502,7 +502,7 @@ This was a successful test with the following parameters added: developer: 1004 
 
 # Player Information
 
-### Get Player
+## Get Player
 ><i>/**GetPlayer**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{playerId}/{platform}</i><br/>Returns basic player information.
 
 <table>

@@ -8,7 +8,7 @@
 
 + [Contribuiting](https://github.com/apugh/realm-api-proposal/wiki#contributing)
 
-+ [FAQ](https://github.com/apugh/realm-api-proposal/wiki/FAQ)
++ [Frequently Asked Questions (FAQ)](https://github.com/apugh/realm-api-proposal/wiki/FAQ)
 
 + [External links](https://github.com/apugh/realm-api-proposal/wiki#external-links)
 

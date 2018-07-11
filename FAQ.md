@@ -16,7 +16,7 @@
 - Did you already checked the ret_msg message? It's used to returned a message error when the server-side catch an issue. You can check the ret_msg messages [**here**](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ret_msg).
 
 ### How I could increase my API Access Limit?
-- The first recommendation would be to use something like page caching or saving the data to a Database so you can poll it from your own database as oftne as needed. But if you already are doing it and think that is needed to increase your limit, drop an e-mail to [Aaron](mailto:apugh@hirezstudios.com).
+- The first recommendation would be to use something like page caching or saving the data to a Database so you can poll it from your own database as often as needed. But if you already are doing it and think that is needed to increase your limit, drop an e-mail to [Aaron](mailto:apugh@hirezstudios.com).
 
 ### I'm getting **Maximum number of active sessions reached**. Is there way to close those current Sessions?
 - Nop. Sessions only expire after 15 minutes without activity (In other words, only when idle for 15 minutes). Try to store the session_id and use it while is valid.

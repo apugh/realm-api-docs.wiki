@@ -184,6 +184,37 @@ To retrieve all information from the Realm Royale API, you will need to append a
 </table>
 
 ***
+
+# Calling API Methods
+><i>BaseURLEndpoint/MethodPattern[ResponseFormat]/Params</i><br/>The url format for calling a method from the api
+
+<table>
+	<tr>
+		<th>Name</th>
+		<th>Description</th>
+		<th>Example</th>
+	</tr>
+	<tr>
+		<td>BaseURLEndpoint</td>
+		<td>The <a href="https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls" title="Endpoint">Endpoint</a> that you want to use</td>
+		<td>http://api.realmroyale.com/realmapi.svc</td>
+	</tr>
+	<tr>
+		<td><a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#connectivity" title="MethodPattern">MethodPattern</a></td>
+		<td>The pattern for the method above, where [ResponseFormat] is replaced by the formatting that you want returned (either JSON or XML).</td>
+		<td>/CreateSessionJSON</td>
+	</tr>
+	<tr>
+		<td>Params</td>
+		<td>The method params</td>
+		<td>/{devID}/{signature}/{timestamp}</td>
+	</tr>
+</table>
+
+##### URI example: http://api.realmroyale.com/realmapi.svc/CreateSessionJSON/{devID}/{signature}/{timestamp}
+
+***
+
 ## Ret_msg
 >Except when using the [``CreateSession``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method, the ret_msg will not be null when you catch an error.
 

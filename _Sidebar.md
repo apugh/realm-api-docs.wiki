@@ -20,6 +20,8 @@
 
 + [Platform Endpoint Base URLs](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls)
 
++ [Calling API methods](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#calling-api-methods)
+
 + [ret_msg Strings](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#ret_msg)
 
 [Methods & parameters](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters)
@@ -34,19 +36,19 @@
 
 	+ [Test Session](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#test-session)
 
-* [General Information](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#general-informations)
+* [General Information](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#general-information)
 	+ [Get Data Used](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-data-used)
 
 	+ [Get Leaderboard](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-leaderboard)
 
 	+ [Get Patch Info](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-patch-info)
 
-* Match Information
+* [Match Information](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#match-information)
 	+ [Get Match Details](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-details)
 
 	+ [Get Match Ids By Queue](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-match-ids-by-queue)
 
-* Player Information
+* [Player Information](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player-information)
 	+ [Get Player](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player)
 
 	+ [Get Player Match History](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history)

@@ -59,6 +59,8 @@
 
 	+ [Get Player Match History](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history)
 
+	+ [Get Player Match History After Datetime](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-match-history-after-datetime)
+
 	+ [Get Player Stats](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-stats)
 
 	+ [Get Player Status](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#get-player-status)

@@ -14,7 +14,7 @@ This Wiki holds the Methods Documentation and Source Code Examples.
 The game is currently in alpha stage. The game is available for download through Steam: [**Realm Royale Game**](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Steam Store").
 
 # Getting Help
-- <b>Need help with your code?</b> Try to read the [**Getting Started**](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started), [**Methods Documentation**](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started), [**Source Code Examples**](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started), and the [**FAQ**](https://github.com/apugh/realm-api-proposal/wiki/faq) — Or ask your question on the [**Podio**](https://podio.com/hirezstudioscom/smite-api-developer-collaboration "SMITE, Paladins, & Realm API Developer Collaboration")!
+- <b>Need help with your code?</b> Try to read the [**Getting Started**](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started), [**Methods Documentation**](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started), [**Source Code Examples**](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started), and the [**FAQ**](https://github.com/apugh/realm-api-proposal/wiki/FAQ) — Or ask your question on the [**Podio**](https://podio.com/hirezstudioscom/smite-api-developer-collaboration "SMITE, Paladins, & Realm API Developer Collaboration")!
 
 - <b>Have a bug or issue to report</b>? Open an [issue](https://github.com/apugh/realm-api-proposal/issues).
 

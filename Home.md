@@ -8,9 +8,9 @@ The purpose of this document is to provide Realm Royale API Developers with the 
 
 ### About the game
 
-<b>Realm Royale</b> is a battle royale video game developed by [Hi-Rez Studios](https://www.hirezstudios.com "Hi-Rez Studios"). This game is a spin-off of [Paladins](https://paladins.gamepedia.com/Paladins "Paladins"), another game from the same developers.
+<b>Realm Royale</b> is a battle royale video game developed by [Hi-Rez Studios](https://www.hirezstudios.com "Hi-Rez Studios Website"). This game is a spin-off of [Paladins](https://paladins.com "Paladins Game"), another game from the same developers.
 
-The game is currently in its alpha stage. The game is available for download through Steam: [Realm Royale Steam Store](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Steam").
+The game is currently in alpha stage. The game is available for download through Steam: [Realm Royale Game](https://store.steampowered.com/app/813820/Realm_Royale "Realm Royale Steam Store").
 
 # Contributing
 
@@ -24,7 +24,7 @@ By contributing contents to this Wiki you shall implicitly accept that others mi
 
 * [Development Credentials Application Form](https://fs12.formsite.com/HiRez/form48/secure_index.html)
 
-* [Official Hi-Rez API Documentation](https://docs.google.com/document/d/1OFS-3ocSx-1Rvg4afAnEHlT3917MAK_6eJTR6rzr-BM/edit)
+* [Official Hi-Rez API Documentation](https://docs.google.com/document/d/1OFS-3ocSx-1Rvg4afAnEHlT3917MAK_6eJTR6rzr-BM "Smite / Paladins / Realm API Developer Guide")
 
 * [Hi-Rez API Terms of Use Agreement](http://www.hirezstudios.com/wp-content/themes/hi-rez-studios/pdf/api-terms-of-use-agreement.pdf)
 

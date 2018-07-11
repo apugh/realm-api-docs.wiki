@@ -25,7 +25,7 @@ Here are the Credentials for a sample account:
 
 Use your personal Credentials to access the API via a <i>Representational State Transfer</i> (<b>REST</b>) Web Service hosted at [http://api.realmroyale.com](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls).
 
-<i>**NOTE**</i>: The same devId/authKey combination should work for SmiteAPI, PaladinsAPI and RealmAPI, across all supported platforms. Do not request a new, If you already have a Credentials.
+<i>**NOTE**</i>: The same devId and authKey combination should work for SmiteAPI, PaladinsAPI and RealmAPI, across all supported platforms. Do not request a new, If you already have a Credentials.
 ***
 
 ## Sessions

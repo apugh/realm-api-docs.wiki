@@ -1,17 +1,16 @@
 ## Registration
-><i>A devId and authKey that will provide access to Realm API.</i>
+><i>A</i> [<b>``Credentials``</b>](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials) <i>that will provide access to Realm API.</i><br/>The process of obtaining [<b>``Credentials``</b>](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials) should be a one-time activity.
 
-If you don't already have a devId and authKey, [**click here**](https://fs12.formsite.com/HiRez/form48/secure_index.html "Register to become developer") to become developer.
+If you don't already have a devId and authKey, [<b>click here</b>](https://fs12.formsite.com/HiRez/form48/secure_index.html "Register to become developer") to become developer.
 
-If your application is accepted, you'll receive an e-mail from Hi-Rez Studios containing your custom credentials within a few days.
+If your application is accepted, you will receive an e-mail from Hi-Rez Studios containing your personal [<b>``Credentials``</b>](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#credentials) within a few days.
 
-<i>**NOTE**</i>: If you already have a devId and authKey for PaladinsAPI / SmiteAPI, you don't need to request a new.
 ***
 ## Credentials
-><i>To access the API you'll need your own set of credentials which consist of a developer id (devId) and an authentication key (authKey). The process of [obtaining credentials](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#registration) should be a one-time activity.</i>
+><i>To access the API you'll need your own set of Credentials which consist of a Developer ID (devId) and an Authentication Key (authKey).</i>
 
 
-Here are the credentials for a sample account:
+Here are the Credentials for a sample account:
 
 <table>
 	<tr>
@@ -24,15 +23,15 @@ Here are the credentials for a sample account:
 	</tr>
 </table>
 
-Use your personal credentials to access the api via a <i>Representational State Transfer</i> (<b>REST</b>) web service hosted at [http://api.realmroyale.com](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls).
+Use your personal Credentials to access the API via a <i>Representational State Transfer</i> (<b>REST</b>) Web Service hosted at [http://api.realmroyale.com](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls).
 
-Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsAPI and RealmRoyaleAPI, across all supported platforms.
+<i>**NOTE**</i>: The same devId/authKey combination should work for SmiteAPI, PaladinsAPI and RealmAPI, across all supported platforms. Do not request a new, If you already have a Credentials.
 ***
 
 ## Sessions
 ><i>To begin using the API, you will first need to establish a valid Session.</i>
 
-To do so you will start a session (via the [``CreateSession``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method) and receive a <i>``Session``</i>. Sessions are used for authentication, security, monitoring, and throttling.
+To do so you will start a Session (via the [``CreateSession``](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#create-session) method) and receive a <i>``session_id``</i>. Sessions are used for authentication, security, monitoring, and throttling.
 
 Once you obtain a <i>``Session``</i>, you will pass it to other methods for authentication.
 Each session only lasts for 15 minutes and must be recreated afterward.

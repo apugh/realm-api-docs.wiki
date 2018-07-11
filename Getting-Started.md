@@ -1,7 +1,7 @@
 ## Registration
 ><i>A devId and authKey that will provide access to Realm API.</i>
 
-If you don't already have a devId and authKey, [``click here``](https://fs12.formsite.com/HiRez/form48/secure_index.html "Register to become developer") to become developer.
+If you don't already have a devId and authKey, [**click here**](https://fs12.formsite.com/HiRez/form48/secure_index.html "Register to become developer") to become developer.
 
 If your application is accepted, you'll receive an e-mail from Hi-Rez Studios containing your custom credentials within a few days.
 
@@ -24,7 +24,7 @@ Here are the credentials for a sample account:
 	</tr>
 </table>
 
-Use your personal credentials to access the api via a <i>Representational State Transfer</i> (<b>REST</b>) web service hosted at http://api.realmroyale.com.
+Use your personal credentials to access the api via a <i>Representational State Transfer</i> (<b>REST</b>) web service hosted at [http://api.realmroyale.com](https://github.com/apugh/realm-api-proposal/wiki/Getting-Started#platform-endpoint-base-urls).
 
 Note that the same DevId/AuthKey combination should work for SmiteAPI, PaladinsAPI and RealmRoyaleAPI, across all supported platforms.
 ***

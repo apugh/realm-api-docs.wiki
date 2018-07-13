@@ -285,13 +285,14 @@ This was a successful test with the following parameters added: developer: 1004 
 	"queue_id": 476,
 	"queue": "Quad",
 	"last_updated": "3\/18\/2018 5:14:27 PM",
-	"leaderboard": [{
+	"leaderboard_details": [{
 		"rank": 1,
 		"player_name": "BestPlayer",
 		"player_id": 1242243,
 		"matches": 234,
 		"team_wins": 15,
-		"team_avg_placement": 5
+		"team_avg_placement": 5,
+                "win_percentage": 0.073101
 	},
 	{
 		"rank": 2,
@@ -299,7 +300,8 @@ This was a successful test with the following parameters added: developer: 1004 
 		"player_id": 1242244,
 		"matches": 423,
 		"team_wins": 16,
-		"team_avg_placement": 5.1
+		"team_avg_placement": 5.1,
+                "win_percentage": 0.08531
 	}],
 }
 ```

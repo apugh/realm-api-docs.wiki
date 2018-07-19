@@ -58,10 +58,10 @@ private static string GetMD5Hash (string input) {
 		return stringBuilder.ToString ();
 	}
 }
-public string generateSignature (devId, method, authKey, timestamp) {
+public string generateSignature (int devId, string method, string authKey, string timestamp) {
 	return GetMD5Hash (devKey + method + authKey + timestamp);
 }
-var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
+var signature = generateSignature (1004, "createsession", "23DF3C7E9BD14D84BF892AD206B6755C", getTimeStamp ());
 ```
 
 ##### Java Sample:

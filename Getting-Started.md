@@ -58,7 +58,7 @@ private static string GetMD5Hash (string input) {
 		return stringBuilder.ToString ();
 	}
 }
-public string generateSignature (string devId, string method, string authKey, string timestamp) {
+public string generateSignature (int devId, string method, string authKey, string timestamp) {
 	return GetMD5Hash (devKey + method + authKey + timestamp);
 }
 var signature = generateSignature ("1004", "createsession", "23DF3C7E9BD14D84BF892AD206B6755C", getTimeStamp ());
@@ -66,7 +66,7 @@ var signature = generateSignature ("1004", "createsession", "23DF3C7E9BD14D84BF8
 
 ##### Java Sample:
 ```java
-private static String generateSignature (String devId, String authKey, String method, String timestamp) {
+private static String generateSignature (int devId, String authKey, String method, String timestamp) {
   String templateSignature = devId + method + authKey + timestamp;
   StringBuilder signatureBuilder = new StringBuilder ();
   try {
@@ -88,7 +88,7 @@ private static String generateSignature (String devId, String authKey, String me
   return signatureBuilder.toString ();
 }
 
-public final String signature = generateSignature ("1004", "createsession", "23DF3C7E9BD14D84BF892AD206B6755C", getTimestamp ());
+public final String signature = generateSignature (1004, "createsession", "23DF3C7E9BD14D84BF892AD206B6755C", getTimestamp ());
 ```
 
 ##### Javascript Sample:
@@ -97,7 +97,7 @@ const md5 = require ('md5');
 function generateSignature (devId, method, authKey, timestamp) {
 	return md5 (`${devId}${method}${apiKey}${timestamp}`);
 }
-var signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
+var signature = generateSignature (1004, "createsession", "23DF3C7E9BD14D84BF892AD206B6755C", getTimeStamp ());
 ```
 
 ##### Python Sample:
@@ -107,7 +107,7 @@ def __encode__ (_input, encodeType: str = "utf-8"):
 	return str (_input).encode (encodeType)
 def generateSignature (devId, method, authKey, timestamp):
 	return GetMD5Hash (__encode__ (devId) + __encode__ (method) + __encode__ (authKey) + __encode__ (timestamp)).hexdigest ()
-signature = generateSignature (1004, 'createsession', '23DF3C7E9BD14D84BF892AD206B6755C', getTimeStamp ());
+signature = generateSignature (1004, "createsession", "23DF3C7E9BD14D84BF892AD206B6755C", getTimeStamp ());
 ```
 ***
 ## Timestamp

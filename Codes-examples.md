@@ -84,9 +84,9 @@ namespace RealmRoyaleAPIWrapper {
 ```
 ## Java
 #### Requeriments:
-* [OkHttp3](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.squareup.okhttp3%22%20AND%20a%3A%22okhttp%22) - Http Client
-* [Jackson Databind](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.fasterxml.jackson.core%22%20AND%20a%3A%22jackson-databind%22) - JSON Serializing
-* [Project Lombok](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22org.projectlombok%22%20AND%20a%3A%22lombok%22) - for annotation processing
+* [OkHttp3](https://search.maven.org/search?q=g:com.squareup.okhttp3%20AND%20a:okhttp) - Http Client
+* [Jackson Databind](https://search.maven.org/search?q=g:com.fasterxml.jackson.core%20AND%20a:jackson-databind) - JSON Serializing
+* [Project Lombok](https://search.maven.org/search?q=g:org.projectlombok%20AND%20a:lombok) - for annotation processing
 
 ```java
 import com.fasterxml.jackson.core.JsonGenerator;

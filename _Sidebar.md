@@ -86,11 +86,6 @@
 
 	+ [Queue](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#queue)
 
-	+ [Rank tier & division](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#rank-tier--division)
-		+ [Tier](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#tier)
-
-		+ [Division](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#division)
-
 	+ [Ranking Criteria](https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#ranking-criteria)
 
 [Codes examples](https://github.com/apugh/realm-api-proposal/wiki/Codes-examples)

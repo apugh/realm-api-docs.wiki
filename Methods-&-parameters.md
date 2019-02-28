@@ -667,7 +667,7 @@ This was a successful test with the following parameters added: developer: 1004 
 ```
 ***
 ## Get Player Match History After Datetime
-><i>/**GetPlayerMatchHistoryAfterDatetime**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{playerId}/{startDatetime}</i><br/>Returns high level data regarding matches played in the past 30 days.<br/><br/>LIMITED TO THE 50 MOST RECENT MATCHES.
+><i>/**GetPlayerMatchHistoryAfterDatetime**[ResponseFormat]/{devId}/{signature}/{session_id}/{timestamp}/{startDatetime}/{playerId}</i><br/>Returns high level data regarding matches played in the past 30 days.<br/><br/>LIMITED TO THE 50 MOST RECENT MATCHES.
 
 <table>
 	<tr>

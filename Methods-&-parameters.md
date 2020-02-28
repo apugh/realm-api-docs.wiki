@@ -701,18 +701,18 @@ This was a successful test with the following parameters added: developer: 1004 
 		<td>20180628012612</td>
 	</tr>
 	<tr>
-		<td>playerId</td>
-		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
-		<td>123</td>
-	</tr>
-	<tr>
 		<td>startDatetime</td>
 		<td>The startDatetime format must be precisely <b>“yyyyMMddHHmmss”</b></a></td>
 		<td>20180711</td>
 	</tr>
+        <tr>
+		<td>playerId</td>
+		<td>A valid <a href="https://github.com/apugh/realm-api-proposal/wiki/Methods-&-parameters#player" title="Player">Player</a></td>
+		<td>123</td>
+	</tr>
 </table>
 
-**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPlayerMatchHistoryAfterDatetimeJSON/1004/0eae1e63636000af32bf350606d8f0cf/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/123/20180711
+**Requesting JSON**: http://api.realmroyale.com/realmapi.svc/GetPlayerMatchHistoryAfterDatetimeJSON/1004/0eae1e63636000af32bf350606d8f0cf/1465AFCA32DBDB800CEF8C72F296C52C/20180628012612/20180711/123
 
 **Response**: JSON
 ```json
